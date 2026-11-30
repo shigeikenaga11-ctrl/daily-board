@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/11/30 19:47",
+  "updated_at": "2026/11/30 23:12",
   "weather": {
     "text": "雨",
     "max": 5.7,
     "min": -1.5,
-    "rain": 71
+    "rain": 90
   },
   "summary": {
     "label": "日本株評価額",
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1251330.08,
+    "total": 1260874.28,
     "purchaseTotal": 1117895.98,
-    "deltaYen": 8891.55,
-    "deltaPercent": 0.7156531116271804,
-    "unrealizedYen": -32874.89999999991,
-    "unrealizedPercent": -2.940783452857564,
+    "deltaYen": 17224.21,
+    "deltaPercent": 1.3849723821428321,
+    "unrealizedYen": -23330.699999999953,
+    "unrealizedPercent": -2.0870188655656454,
     "complete": true
   },
   "assets": [
@@ -419,11 +419,11 @@
       ],
       "news": [
         {
-          "title": "全面安で配当利回り5%台のマツダ、日本郵船など高配当割安株が増加。今週は「日本のAI株リバウンド上昇」の行方が焦点に - トウシル",
-          "description": "全面安で配当利回り5%台のマツダ、日本郵船など高配当割安株が増加。今週は「日本のAI株リバウンド上昇」の行方が焦点に",
-          "source": "トウシル",
-          "date": "2026/11/24",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tb0dkcklsNG1yNDZabkVYOENfRTVSNDBjRWRwVlQ0c244TlJwNDg4VkRyU0dTMGJNVnFDUW5hc3Rsbm5jcXd2eFo0NjhZNTlSc0VRNkpBZnhRQQ?oc=5"
+          "title": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引 - Car Watch",
+          "description": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引",
+          "source": "Car Watch",
+          "date": "2026/11/09",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTkpVeFdpVG5sY3g1el9GLWcyelNHdWd1S3BEWDZFUFZUdVN5NVUxd01aaGk0NTVXT0p4ZmZoUmN5cDJPSVJ0cUdoMFRldEdLLXFvVGZpMzFwbFdaSnZPVXF4OWs?oc=5"
         }
       ]
     },
@@ -1225,11 +1225,11 @@
       ],
       "news": [
         {
-          "title": "日産自動車[7201]：2026年3月期決算短信〔日本基準〕（連結） 2026年5月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "description": "日産自動車[7201]：2026年3月期決算短信〔日本基準〕（連結） 2026年5月13日(適時開示) ：日経会社情報DIGITAL",
-          "source": "日本経済新聞",
-          "date": "2026/05/13",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84V3VURGFzcEVTQkl6S0VJOV83ek5selpRang1X3VmeWRaLVZZRXBBTHJSUkdGYVU1Y2hHRGwtaHM0RldKN2M3dXpENWl5QVdZT1pCQ3YwMzRGZEZxc0JNWVRaZUNkMXgyRkE?oc=5"
+          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
+          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
+          "source": "Car Watch",
+          "date": "2026/11/11",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
         }
       ]
     },
@@ -1643,21 +1643,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 42219.0,
-      "previousClose": 42129.0,
-      "value": 568331.07,
-      "deltaYen": 1211.54,
-      "change": 0.21362956633197427,
-      "unrealizedYen": -31674.91,
-      "unrealizedPercent": -5.279098985910429,
-      "weekChange": 0.02843130286445117,
-      "monthChange": -6.37349477745992,
+      "price": 42928.0,
+      "previousClose": 42219.0,
+      "value": 577875.27,
+      "deltaYen": 9544.2,
+      "change": 1.6793386863734439,
+      "unrealizedYen": -22130.71,
+      "unrealizedPercent": -3.6884142510993456,
+      "weekChange": 1.2023197699090105,
+      "monthChange": -4.2127811495894285,
       "intraday": [],
       "week": [
-        {
-          "label": "11/20",
-          "value": 42207.0
-        },
         {
           "label": "11/24",
           "value": 42418.0
@@ -1673,13 +1669,13 @@
         {
           "label": "11/27",
           "value": 42219.0
+        },
+        {
+          "label": "11/30",
+          "value": 42928.0
         }
       ],
       "month": [
-        {
-          "label": "10/29",
-          "value": 45093.0
-        },
         {
           "label": "10/30",
           "value": 44816.0
@@ -1755,6 +1751,10 @@
         {
           "label": "11/27",
           "value": 42219.0
+        },
+        {
+          "label": "11/30",
+          "value": 42928.0
         }
       ],
       "news": [
