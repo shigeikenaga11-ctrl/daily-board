@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/11/30 23:12",
+  "updated_at": "2026/12/01 00:51",
   "weather": {
     "text": "雨",
-    "max": 5.7,
-    "min": -1.5,
-    "rain": 90
+    "max": 9.3,
+    "min": 1.4,
+    "rain": 100
   },
   "summary": {
     "label": "日本株評価額",
@@ -41,8 +41,8 @@
       "change": 1.24711316397228,
       "unrealizedYen": -4150.0,
       "unrealizedPercent": -3.6483516483516483,
-      "weekChange": 2.0484171322160183,
-      "monthChange": 1.2003693444136765,
+      "weekChange": 2.460955986748692,
+      "monthChange": -0.04616805170821747,
       "intraday": [
         {
           "label": "09:00",
@@ -315,6 +315,10 @@
       ],
       "week": [
         {
+          "label": "11/20",
+          "value": 1056.5
+        },
+        {
           "label": "11/24",
           "value": 1074.0
         },
@@ -329,10 +333,6 @@
         {
           "label": "11/27",
           "value": 1082.5
-        },
-        {
-          "label": "11/30",
-          "value": 1096.0
         }
       ],
       "month": [
@@ -411,10 +411,6 @@
         {
           "label": "11/27",
           "value": 1082.5
-        },
-        {
-          "label": "11/30",
-          "value": 1096.0
         }
       ],
       "news": [
@@ -442,8 +438,8 @@
       "change": 0.21870999445343653,
       "unrealizedYen": 740.0,
       "unrealizedPercent": 0.6250020619985219,
-      "weekChange": 1.8116624616978605,
-      "monthChange": 2.8132528660924194,
+      "weekChange": 2.9264111539502258,
+      "monthChange": 2.588884944416292,
       "intraday": [
         {
           "label": "09:00",
@@ -716,6 +712,10 @@
       ],
       "week": [
         {
+          "label": "11/20",
+          "value": 577.5
+        },
+        {
           "label": "11/24",
           "value": 585.1
         },
@@ -730,10 +730,6 @@
         {
           "label": "11/27",
           "value": 594.4
-        },
-        {
-          "label": "11/30",
-          "value": 595.7
         }
       ],
       "month": [
@@ -812,10 +808,6 @@
         {
           "label": "11/27",
           "value": 594.4
-        },
-        {
-          "label": "11/30",
-          "value": 595.7
         }
       ],
       "news": [
@@ -843,8 +835,8 @@
       "change": 4.459827838151176,
       "unrealizedYen": -2649.99,
       "unrealizedPercent": -1.9133529938515341,
-      "weekChange": 0.8537558881425378,
-      "monthChange": 1.8747655684839826,
+      "weekChange": -2.3281945075691146,
+      "monthChange": -2.4746928389310474,
       "intraday": [
         {
           "label": "09:00",
@@ -1121,6 +1113,10 @@
       ],
       "week": [
         {
+          "label": "11/20",
+          "value": 266.3
+        },
+        {
           "label": "11/24",
           "value": 269.4
         },
@@ -1135,10 +1131,6 @@
         {
           "label": "11/27",
           "value": 260.1
-        },
-        {
-          "label": "11/30",
-          "value": 271.7
         }
       ],
       "month": [
@@ -1217,10 +1209,6 @@
         {
           "label": "11/27",
           "value": 260.1
-        },
-        {
-          "label": "11/30",
-          "value": 271.7
         }
       ],
       "news": [
@@ -1248,8 +1236,8 @@
       "change": 0.1778304682868992,
       "unrealizedYen": 4860.0,
       "unrealizedPercent": 3.3007334963325183,
-      "weekChange": 1.6847190753136898,
-      "monthChange": -2.481248110811385,
+      "weekChange": 0.5963029327356706,
+      "monthChange": -2.6543600822336866,
       "intraday": [
         {
           "label": "09:00",
@@ -1522,6 +1510,10 @@
       ],
       "week": [
         {
+          "label": "11/20",
+          "value": 167.7
+        },
+        {
           "label": "11/24",
           "value": 166.2
         },
@@ -1536,10 +1528,6 @@
         {
           "label": "11/27",
           "value": 168.7
-        },
-        {
-          "label": "11/30",
-          "value": 169.0
         }
       ],
       "month": [
@@ -1618,19 +1606,15 @@
         {
           "label": "11/27",
           "value": 168.7
-        },
-        {
-          "label": "11/30",
-          "value": 169.0
         }
       ],
       "news": [
         {
-          "title": "【NTTの出世の仕組みが激変】同期の出世頭集団「最早組」に下剋上!?新・登竜門の経営幹部養成機関「NTTユニバーシティ」は倍率10倍超の狭き門、その実態と狙いとは？《再配信》 | 今だからこそ読みたい！注目特集 - ダイヤモンド・オンライン",
-          "description": "【NTTの出世の仕組みが激変】同期の出世頭集団「最早組」に下剋上!?新・登竜門の経営幹部養成機関「NTTユニバーシティ」は倍率10倍超の狭き門、その実態と狙いとは？《再配信》 | 今だからこそ読みたい！注目特集",
-          "source": "ダイヤモンド・オンライン",
+          "title": "【新NISAの残り枠】東京海上は分割で100株89万円台→「5万9570円」に。NTTなど10万円以下の大型株4銘柄（LIMO） - Yahoo!ニュース",
+          "description": "【新NISAの残り枠】東京海上は分割で100株89万円台→「5万9570円」に。NTTなど10万円以下の大型株4銘柄（LIMO）",
+          "source": "Yahoo!ニュース",
           "date": "2026/11/30",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pY3pKVk8tYmJHZnhRcF85UlNHaWJFbFhDY0NyNVZXVTh6Y3V6dnNIZWlldDFEZkpvM0hnR24zYnVsZGQ4ZGxsdEhaRG0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcVdOTkZqWTdfNEE2ZkhXZ21GVnFPZ0kwcjZqaGwzZDZudWdIc1hGMEI2SEItNUxRcm92ZjVHMmRpb1MtbDV2VFltMTNab2h4dXN1bkhOdnpFQUg0VDEtVUVQMlA3dnRpdTZuUUFqclV4SERyUFk2UnhUY2FjOTA?oc=5"
         }
       ]
     },
