@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/02 03:19",
+  "updated_at": "2026/12/02 06:49",
   "weather": {
-    "text": "くもり",
-    "max": 4.3,
-    "min": -1.6,
+    "text": "雪",
+    "max": 4.4,
+    "min": -1.7,
     "rain": 76
   },
   "summary": {
@@ -41,8 +41,8 @@
       "change": 0.45620437956204185,
       "unrealizedYen": -3650.0,
       "unrealizedPercent": -3.208791208791209,
-      "weekChange": 2.0484171322160183,
-      "monthChange": 1.434521055067095,
+      "weekChange": 1.6620498614958512,
+      "monthChange": 1.8972697825081042,
       "intraday": [
         {
           "label": "09:05",
@@ -282,7 +282,7 @@
         },
         {
           "label": "14:55",
-          "value": 1097.5
+          "value": 1098.0
         },
         {
           "label": "15:00",
@@ -311,10 +311,6 @@
       ],
       "week": [
         {
-          "label": "11/24",
-          "value": 1074.0
-        },
-        {
           "label": "11/25",
           "value": 1083.0
         },
@@ -329,6 +325,10 @@
         {
           "label": "11/30",
           "value": 1096.0
+        },
+        {
+          "label": "12/01",
+          "value": 1101.0
         }
       ],
       "month": [
@@ -407,6 +407,10 @@
         {
           "label": "11/30",
           "value": 1096.0
+        },
+        {
+          "label": "12/01",
+          "value": 1101.0
         }
       ],
       "news": [
@@ -434,8 +438,8 @@
       "change": 2.971298374024256,
       "unrealizedYen": 4280.0,
       "unrealizedPercent": 3.6148689888619088,
-      "weekChange": 1.8116624616978605,
-      "monthChange": 3.4920148494851366,
+      "weekChange": 2.643917247927141,
+      "monthChange": 6.567069220189947,
       "intraday": [
         {
           "label": "09:05",
@@ -704,10 +708,6 @@
       ],
       "week": [
         {
-          "label": "11/24",
-          "value": 585.1
-        },
-        {
           "label": "11/25",
           "value": 597.6
         },
@@ -722,6 +722,10 @@
         {
           "label": "11/30",
           "value": 595.7
+        },
+        {
+          "label": "12/01",
+          "value": 613.4
         }
       ],
       "month": [
@@ -800,6 +804,10 @@
         {
           "label": "11/30",
           "value": 595.7
+        },
+        {
+          "label": "12/01",
+          "value": 613.4
         }
       ],
       "news": [
@@ -827,8 +835,8 @@
       "change": -0.6993051921351578,
       "unrealizedYen": -3600.01,
       "unrealizedPercent": -2.5992823852098375,
-      "weekChange": 0.8537558881425378,
-      "monthChange": 3.465348778373012,
+      "weekChange": 5.390620231628418,
+      "monthChange": 2.74180560628583,
       "intraday": [
         {
           "label": "09:05",
@@ -1064,7 +1072,7 @@
         },
         {
           "label": "14:50",
-          "value": 266.8
+          "value": 266.9
         },
         {
           "label": "14:55",
@@ -1097,10 +1105,6 @@
       ],
       "week": [
         {
-          "label": "11/24",
-          "value": 269.4
-        },
-        {
           "label": "11/25",
           "value": 256.0
         },
@@ -1115,6 +1119,10 @@
         {
           "label": "11/30",
           "value": 271.7
+        },
+        {
+          "label": "12/01",
+          "value": 269.8
         }
       ],
       "month": [
@@ -1193,6 +1201,10 @@
         {
           "label": "11/30",
           "value": 271.7
+        },
+        {
+          "label": "12/01",
+          "value": 269.8
         }
       ],
       "news": [
@@ -1220,8 +1232,8 @@
       "change": -0.295857988165682,
       "unrealizedYen": 4410.0,
       "unrealizedPercent": 2.9951100244498776,
-      "weekChange": 1.6847190753136898,
-      "monthChange": -3.151862464183386,
+      "weekChange": 0.29761904761904656,
+      "monthChange": -3.4383954154727836,
       "intraday": [
         {
           "label": "09:05",
@@ -1490,10 +1502,6 @@
       ],
       "week": [
         {
-          "label": "11/24",
-          "value": 166.2
-        },
-        {
           "label": "11/25",
           "value": 168.0
         },
@@ -1508,6 +1516,10 @@
         {
           "label": "11/30",
           "value": 169.0
+        },
+        {
+          "label": "12/01",
+          "value": 168.5
         }
       ],
       "month": [
@@ -1586,15 +1598,19 @@
         {
           "label": "11/30",
           "value": 169.0
+        },
+        {
+          "label": "12/01",
+          "value": 168.5
         }
       ],
       "news": [
         {
-          "title": "【NTTの出世の仕組みが激変】同期の出世頭集団「最早組」に下剋上!?新・登竜門の経営幹部養成機関「NTTユニバーシティ」は倍率10倍超の狭き門、その実態と狙いとは？《再配信》 | 今だからこそ読みたい！注目特集 - ダイヤモンド・オンライン",
-          "description": "【NTTの出世の仕組みが激変】同期の出世頭集団「最早組」に下剋上!?新・登竜門の経営幹部養成機関「NTTユニバーシティ」は倍率10倍超の狭き門、その実態と狙いとは？《再配信》 | 今だからこそ読みたい！注目特集",
-          "source": "ダイヤモンド・オンライン",
-          "date": "2026/11/30",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pY3pKVk8tYmJHZnhRcF85UlNHaWJFbFhDY0NyNVZXVTh6Y3V6dnNIZWlldDFEZkpvM0hnR24zYnVsZGQ4ZGxsdEhaRG0?oc=5"
+          "title": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢 - 東洋経済オンライン",
+          "description": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢",
+          "source": "東洋経済オンライン",
+          "date": "2026/12/02",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5SmlZM3lBMEdzSEtGSFQxNjZ1cXZCT21OMTl0VV9wTzhZbGo3SW1wUUNQMHY2am1Pa0h1R3JEXzgwSUpSUzhQV0ljYmNCLWdTaUE?oc=5"
         }
       ]
     },
@@ -1723,11 +1739,11 @@
       ],
       "news": [
         {
-          "title": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-          "description": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/01",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMU9Tck5nc1F6c2FMaUVWSm52cXRNVUY1b0cwYXZHZlFpRHlQNlZtTHp2eGZBZFAzQTVhaW9LVlNhREtGT0dQNnl3X25HRlRaNUF4RA?oc=5"
+          "title": "米国株のバリュエーションに警報！シラーPERが40.7に急騰、156年間で6度目の30台突破 - BigGo ファイナンス",
+          "description": "米国株のバリュエーションに警報！シラーPERが40.7に急騰、156年間で6度目の30台突破",
+          "source": "BigGo ファイナンス",
+          "date": "2026/12/02",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qcThKT3BVbjd6WGJBbllNZHBOSFpxcGZhZ2UzOERoX01Mdjg2Z1pmX1cxZFNGbUU4ZXhfYzFiZzZIcHZ2Yk9LZXBDcjg4elc5MHlYSFZuR3F2Z1VvcXROTmV4S3dXcFg0ZkEwU19oTXB0eHJp?oc=5"
         }
       ]
     }
