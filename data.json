@@ -1,28 +1,28 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/02 12:21",
+  "updated_at": "2026/12/03 06:34",
   "weather": {
     "text": "雪",
-    "max": 4.6,
-    "min": -1.2,
-    "rain": 88
+    "max": 1.8,
+    "min": -0.3,
+    "rain": 100
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 504310.01,
+    "total": 501080.0,
     "purchaseTotal": 517890.0,
-    "deltaYen": -15019.99,
-    "deltaPercent": -2.8921860859183948,
+    "deltaYen": -18250.0,
+    "deltaPercent": -3.514143222998864,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1252613.5,
+    "total": 1258564.23,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -10900.77,
-    "deltaPercent": -0.8627342214346341,
-    "unrealizedYen": -31591.47999999998,
-    "unrealizedPercent": -2.825976706705751,
+    "deltaYen": -9069.26,
+    "deltaPercent": -0.7154481221539831,
+    "unrealizedYen": -25640.75,
+    "unrealizedPercent": -2.2936615265402422,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1069.5,
+      "price": 1063.5,
       "previousClose": 1101.0,
-      "value": 106950.0,
-      "deltaYen": -3150.0,
-      "change": -2.8610354223433276,
-      "unrealizedYen": -6800.0,
-      "unrealizedPercent": -5.978021978021978,
-      "weekChange": -0.04672897196261738,
-      "monthChange": -1.018047200370198,
+      "value": 106350.0,
+      "deltaYen": -3750.0,
+      "change": -3.4059945504087197,
+      "unrealizedYen": -7400.0,
+      "unrealizedPercent": -6.5054945054945055,
+      "weekChange": -0.6074766355140149,
+      "monthChange": -1.5733456732993978,
       "intraday": [
         {
           "label": "09:05",
@@ -163,6 +163,150 @@
         {
           "label": "11:30",
           "value": 1069.5
+        },
+        {
+          "label": "12:30",
+          "value": 1062.5
+        },
+        {
+          "label": "12:35",
+          "value": 1064.0
+        },
+        {
+          "label": "12:40",
+          "value": 1066.5
+        },
+        {
+          "label": "12:45",
+          "value": 1069.0
+        },
+        {
+          "label": "12:50",
+          "value": 1066.5
+        },
+        {
+          "label": "12:55",
+          "value": 1068.5
+        },
+        {
+          "label": "13:00",
+          "value": 1069.0
+        },
+        {
+          "label": "13:05",
+          "value": 1070.0
+        },
+        {
+          "label": "13:10",
+          "value": 1071.0
+        },
+        {
+          "label": "13:15",
+          "value": 1070.0
+        },
+        {
+          "label": "13:20",
+          "value": 1070.5
+        },
+        {
+          "label": "13:25",
+          "value": 1071.5
+        },
+        {
+          "label": "13:30",
+          "value": 1071.0
+        },
+        {
+          "label": "13:35",
+          "value": 1070.5
+        },
+        {
+          "label": "13:40",
+          "value": 1071.0
+        },
+        {
+          "label": "13:45",
+          "value": 1070.0
+        },
+        {
+          "label": "13:50",
+          "value": 1067.5
+        },
+        {
+          "label": "13:55",
+          "value": 1067.5
+        },
+        {
+          "label": "14:00",
+          "value": 1068.0
+        },
+        {
+          "label": "14:05",
+          "value": 1066.5
+        },
+        {
+          "label": "14:10",
+          "value": 1065.5
+        },
+        {
+          "label": "14:15",
+          "value": 1065.5
+        },
+        {
+          "label": "14:20",
+          "value": 1065.5
+        },
+        {
+          "label": "14:25",
+          "value": 1066.5
+        },
+        {
+          "label": "14:30",
+          "value": 1068.0
+        },
+        {
+          "label": "14:35",
+          "value": 1067.0
+        },
+        {
+          "label": "14:40",
+          "value": 1067.0
+        },
+        {
+          "label": "14:45",
+          "value": 1065.5
+        },
+        {
+          "label": "14:50",
+          "value": 1068.0
+        },
+        {
+          "label": "14:55",
+          "value": 1070.0
+        },
+        {
+          "label": "15:00",
+          "value": 1071.0
+        },
+        {
+          "label": "15:05",
+          "value": 1071.0
+        },
+        {
+          "label": "15:10",
+          "value": 1070.0
+        },
+        {
+          "label": "15:15",
+          "value": 1067.5
+        },
+        {
+          "label": "15:20",
+          "value": 1068.0
+        },
+        {
+          "label": "15:30",
+          "value": 1063.5
         }
       ],
       "week": [
@@ -184,7 +328,7 @@
         },
         {
           "label": "12/02",
-          "value": 1069.5
+          "value": 1063.5
         }
       ],
       "month": [
@@ -270,7 +414,7 @@
         },
         {
           "label": "12/02",
-          "value": 1069.5
+          "value": 1063.5
         }
       ],
       "news": [
@@ -291,15 +435,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 596.6,
+      "price": 597.8,
       "previousClose": 613.4,
-      "value": 119320.0,
-      "deltaYen": -3360.0,
-      "change": -2.7388367156932603,
-      "unrealizedYen": 920.0,
-      "unrealizedPercent": 0.7770229030299831,
-      "weekChange": 0.9304686562620956,
-      "monthChange": 3.6483670762186726,
+      "value": 119560.0,
+      "deltaYen": -3120.0,
+      "change": -2.5432038159490133,
+      "unrealizedYen": 1160.0,
+      "unrealizedPercent": 0.9797276677312079,
+      "weekChange": 1.1334820645847232,
+      "monthChange": 3.8568473156088245,
       "intraday": [
         {
           "label": "09:05",
@@ -420,6 +564,150 @@
         {
           "label": "11:30",
           "value": 596.6
+        },
+        {
+          "label": "12:30",
+          "value": 597.3
+        },
+        {
+          "label": "12:35",
+          "value": 598.4
+        },
+        {
+          "label": "12:40",
+          "value": 599.4
+        },
+        {
+          "label": "12:45",
+          "value": 599.1
+        },
+        {
+          "label": "12:50",
+          "value": 597.6
+        },
+        {
+          "label": "12:55",
+          "value": 597.4
+        },
+        {
+          "label": "13:00",
+          "value": 596.8
+        },
+        {
+          "label": "13:05",
+          "value": 598.4
+        },
+        {
+          "label": "13:10",
+          "value": 599.0
+        },
+        {
+          "label": "13:15",
+          "value": 598.4
+        },
+        {
+          "label": "13:20",
+          "value": 598.4
+        },
+        {
+          "label": "13:25",
+          "value": 597.7
+        },
+        {
+          "label": "13:30",
+          "value": 596.8
+        },
+        {
+          "label": "13:35",
+          "value": 598.1
+        },
+        {
+          "label": "13:40",
+          "value": 597.7
+        },
+        {
+          "label": "13:45",
+          "value": 598.0
+        },
+        {
+          "label": "13:50",
+          "value": 598.0
+        },
+        {
+          "label": "13:55",
+          "value": 598.1
+        },
+        {
+          "label": "14:00",
+          "value": 597.6
+        },
+        {
+          "label": "14:05",
+          "value": 597.6
+        },
+        {
+          "label": "14:10",
+          "value": 597.7
+        },
+        {
+          "label": "14:15",
+          "value": 598.3
+        },
+        {
+          "label": "14:20",
+          "value": 597.9
+        },
+        {
+          "label": "14:25",
+          "value": 597.8
+        },
+        {
+          "label": "14:30",
+          "value": 596.9
+        },
+        {
+          "label": "14:35",
+          "value": 597.5
+        },
+        {
+          "label": "14:40",
+          "value": 597.7
+        },
+        {
+          "label": "14:45",
+          "value": 597.5
+        },
+        {
+          "label": "14:50",
+          "value": 597.7
+        },
+        {
+          "label": "14:55",
+          "value": 598.3
+        },
+        {
+          "label": "15:00",
+          "value": 597.8
+        },
+        {
+          "label": "15:05",
+          "value": 598.1
+        },
+        {
+          "label": "15:10",
+          "value": 598.4
+        },
+        {
+          "label": "15:15",
+          "value": 598.3
+        },
+        {
+          "label": "15:20",
+          "value": 597.1
+        },
+        {
+          "label": "15:30",
+          "value": 597.8
         }
       ],
       "week": [
@@ -441,7 +729,7 @@
         },
         {
           "label": "12/02",
-          "value": 596.6
+          "value": 597.8
         }
       ],
       "month": [
@@ -527,16 +815,16 @@
         },
         {
           "label": "12/02",
-          "value": 596.6
+          "value": 597.8
         }
       ],
       "news": [
         {
-          "title": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal - ビジネス+IT",
-          "description": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal",
-          "source": "ビジネス+IT",
-          "date": "2026/11/28",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5"
+          "title": "東京海上ホールディングス[8766]：2027年3月期 第2四半期（中間期）決算参考資料 2026年11月19日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "description": "東京海上ホールディングス[8766]：2027年3月期 第2四半期（中間期）決算参考資料 2026年11月19日(適時開示) ：日経会社情報DIGITAL",
+          "source": "日本経済新聞",
+          "date": "2026/11/19",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SGZielR0VXdqTDJMMVBfVnJ1ajZZZlZJOTBLY252SjlVWFFDOFMtRm50TEs0Um1jR1NJVkpyamVocER0U3RvNm9NOHJreFpVMTFvTVNDeTNDNVoyZ1NUaFNJMlE3b25XWnc?oc=5"
         }
       ]
     },
@@ -548,15 +836,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 254.4,
+      "price": 248.3,
       "previousClose": 269.8,
-      "value": 127200.0,
-      "deltaYen": -7700.0,
-      "change": -5.707934063571396,
-      "unrealizedYen": -11300.0,
-      "unrealizedPercent": -8.158846968778203,
-      "weekChange": -0.35253002135333666,
-      "monthChange": -3.1226245302518607,
+      "value": 124150.0,
+      "deltaYen": -10750.0,
+      "change": -7.968864695419642,
+      "unrealizedYen": -14350.0,
+      "unrealizedPercent": -10.36100972860729,
+      "weekChange": -2.7418722743144164,
+      "monthChange": -5.445545590018308,
       "intraday": [
         {
           "label": "09:05",
@@ -677,6 +965,150 @@
         {
           "label": "11:30",
           "value": 254.4
+        },
+        {
+          "label": "12:30",
+          "value": 250.1
+        },
+        {
+          "label": "12:35",
+          "value": 250.3
+        },
+        {
+          "label": "12:40",
+          "value": 250.1
+        },
+        {
+          "label": "12:45",
+          "value": 251.6
+        },
+        {
+          "label": "12:50",
+          "value": 250.9
+        },
+        {
+          "label": "12:55",
+          "value": 249.8
+        },
+        {
+          "label": "13:00",
+          "value": 249.6
+        },
+        {
+          "label": "13:05",
+          "value": 249.6
+        },
+        {
+          "label": "13:10",
+          "value": 249.2
+        },
+        {
+          "label": "13:15",
+          "value": 248.2
+        },
+        {
+          "label": "13:20",
+          "value": 248.3
+        },
+        {
+          "label": "13:25",
+          "value": 248.0
+        },
+        {
+          "label": "13:30",
+          "value": 247.1
+        },
+        {
+          "label": "13:35",
+          "value": 247.1
+        },
+        {
+          "label": "13:40",
+          "value": 247.1
+        },
+        {
+          "label": "13:45",
+          "value": 247.7
+        },
+        {
+          "label": "13:50",
+          "value": 245.4
+        },
+        {
+          "label": "13:55",
+          "value": 245.2
+        },
+        {
+          "label": "14:00",
+          "value": 245.3
+        },
+        {
+          "label": "14:05",
+          "value": 245.0
+        },
+        {
+          "label": "14:10",
+          "value": 245.0
+        },
+        {
+          "label": "14:15",
+          "value": 245.2
+        },
+        {
+          "label": "14:20",
+          "value": 245.3
+        },
+        {
+          "label": "14:25",
+          "value": 245.4
+        },
+        {
+          "label": "14:30",
+          "value": 246.5
+        },
+        {
+          "label": "14:35",
+          "value": 246.5
+        },
+        {
+          "label": "14:40",
+          "value": 246.7
+        },
+        {
+          "label": "14:45",
+          "value": 247.7
+        },
+        {
+          "label": "14:50",
+          "value": 247.9
+        },
+        {
+          "label": "14:55",
+          "value": 249.2
+        },
+        {
+          "label": "15:00",
+          "value": 249.8
+        },
+        {
+          "label": "15:05",
+          "value": 250.0
+        },
+        {
+          "label": "15:10",
+          "value": 249.5
+        },
+        {
+          "label": "15:15",
+          "value": 248.8
+        },
+        {
+          "label": "15:20",
+          "value": 248.7
+        },
+        {
+          "label": "15:30",
+          "value": 248.3
         }
       ],
       "week": [
@@ -698,7 +1130,7 @@
         },
         {
           "label": "12/02",
-          "value": 254.4
+          "value": 248.3
         }
       ],
       "month": [
@@ -784,16 +1216,16 @@
         },
         {
           "label": "12/02",
-          "value": 254.4
+          "value": 248.3
         }
       ],
       "news": [
         {
-          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
-          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
-          "source": "Car Watch",
-          "date": "2026/11/11",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
+          "title": "【無料公開】日産、6つの「再建シナリオ」を大予想！ホンダと復縁なら“打倒トヨタ”の大逆転プランも浮上 - ダイヤモンド・オンライン",
+          "description": "【無料公開】日産、6つの「再建シナリオ」を大予想！ホンダと復縁なら“打倒トヨタ”の大逆転プランも浮上",
+          "source": "ダイヤモンド・オンライン",
+          "date": "2026/12/03",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TZm9abEg0bzBreWRZMFhoVVdYVEZjclVoZEZhbVNnT1AzT1pqdkFCVTdQUWhrcmxrNlptbkxRdVZPbjZkR0ZKWkpRcEs?oc=5"
         }
       ]
     },
@@ -805,15 +1237,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 167.6,
+      "price": 167.8,
       "previousClose": 168.5,
-      "value": 150840.01,
-      "deltaYen": -809.99,
-      "change": -0.5341210068156577,
-      "unrealizedYen": 3600.01,
-      "unrealizedPercent": 2.4449915058163967,
-      "weekChange": -1.0041328515053016,
-      "monthChange": -3.9541512300770076,
+      "value": 151020.0,
+      "deltaYen": -630.0,
+      "change": -0.41542845593007804,
+      "unrealizedYen": 3780.0,
+      "unrealizedPercent": 2.567239029191817,
+      "weekChange": -0.8860011653640809,
+      "monthChange": -3.839539798419589,
       "intraday": [
         {
           "label": "09:05",
@@ -934,6 +1366,150 @@
         {
           "label": "11:30",
           "value": 167.6
+        },
+        {
+          "label": "12:30",
+          "value": 168.0
+        },
+        {
+          "label": "12:35",
+          "value": 167.9
+        },
+        {
+          "label": "12:40",
+          "value": 168.0
+        },
+        {
+          "label": "12:45",
+          "value": 167.8
+        },
+        {
+          "label": "12:50",
+          "value": 167.5
+        },
+        {
+          "label": "12:55",
+          "value": 167.6
+        },
+        {
+          "label": "13:00",
+          "value": 167.6
+        },
+        {
+          "label": "13:05",
+          "value": 167.9
+        },
+        {
+          "label": "13:10",
+          "value": 167.7
+        },
+        {
+          "label": "13:15",
+          "value": 167.9
+        },
+        {
+          "label": "13:20",
+          "value": 167.9
+        },
+        {
+          "label": "13:25",
+          "value": 167.8
+        },
+        {
+          "label": "13:30",
+          "value": 167.7
+        },
+        {
+          "label": "13:35",
+          "value": 168.0
+        },
+        {
+          "label": "13:40",
+          "value": 168.1
+        },
+        {
+          "label": "13:45",
+          "value": 168.3
+        },
+        {
+          "label": "13:50",
+          "value": 168.4
+        },
+        {
+          "label": "13:55",
+          "value": 168.7
+        },
+        {
+          "label": "14:00",
+          "value": 168.5
+        },
+        {
+          "label": "14:05",
+          "value": 168.4
+        },
+        {
+          "label": "14:10",
+          "value": 168.4
+        },
+        {
+          "label": "14:15",
+          "value": 168.6
+        },
+        {
+          "label": "14:20",
+          "value": 168.5
+        },
+        {
+          "label": "14:25",
+          "value": 168.5
+        },
+        {
+          "label": "14:30",
+          "value": 168.6
+        },
+        {
+          "label": "14:35",
+          "value": 168.7
+        },
+        {
+          "label": "14:40",
+          "value": 168.6
+        },
+        {
+          "label": "14:45",
+          "value": 168.7
+        },
+        {
+          "label": "14:50",
+          "value": 168.7
+        },
+        {
+          "label": "14:55",
+          "value": 168.7
+        },
+        {
+          "label": "15:00",
+          "value": 168.8
+        },
+        {
+          "label": "15:05",
+          "value": 168.8
+        },
+        {
+          "label": "15:10",
+          "value": 168.8
+        },
+        {
+          "label": "15:15",
+          "value": 168.6
+        },
+        {
+          "label": "15:20",
+          "value": 168.6
+        },
+        {
+          "label": "15:30",
+          "value": 167.8
         }
       ],
       "week": [
@@ -955,7 +1531,7 @@
         },
         {
           "label": "12/02",
-          "value": 167.6
+          "value": 167.8
         }
       ],
       "month": [
@@ -1041,7 +1617,7 @@
         },
         {
           "label": "12/02",
-          "value": 167.6
+          "value": 167.8
         }
       ],
       "news": [
@@ -1063,21 +1639,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 43234.0,
-      "previousClose": 42928.0,
-      "value": 581994.49,
-      "deltaYen": 4119.22,
-      "change": 0.712821468505398,
-      "unrealizedYen": -18011.49,
-      "unrealizedPercent": -3.0018845912231833,
-      "weekChange": 2.1766360220263348,
-      "monthChange": -1.9125621072214494,
+      "price": 43916.0,
+      "previousClose": 43234.0,
+      "value": 591175.23,
+      "deltaYen": 9180.74,
+      "change": 1.5774621825415114,
+      "unrealizedYen": -8830.74,
+      "unrealizedPercent": -1.4717760028717493,
+      "weekChange": 4.241733722613872,
+      "monthChange": -0.7189040104896738,
       "intraday": [],
       "week": [
-        {
-          "label": "11/25",
-          "value": 42313.0
-        },
         {
           "label": "11/26",
           "value": 42129.0
@@ -1093,13 +1665,13 @@
         {
           "label": "12/01",
           "value": 43234.0
+        },
+        {
+          "label": "12/02",
+          "value": 43916.0
         }
       ],
       "month": [
-        {
-          "label": "11/02",
-          "value": 44077.0
-        },
         {
           "label": "11/04",
           "value": 44234.0
@@ -1175,15 +1747,19 @@
         {
           "label": "12/01",
           "value": 43234.0
+        },
+        {
+          "label": "12/02",
+          "value": 43916.0
         }
       ],
       "news": [
         {
-          "title": "S&P500今後の見通し｜中間選挙後の急落から7,200台へ戻るAI株相場 、12月FOMC利上げ前に見る戻りの壁 2026年11月30日 - 外為どっとコム",
-          "description": "S&P500今後の見通し｜中間選挙後の急落から7,200台へ戻るAI株相場 、12月FOMC利上げ前に見る戻りの壁 2026年11月30日",
-          "source": "外為どっとコム",
-          "date": "2026/11/30",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NTjRXZkRZZG9HcDhHUDUzVFJaRi1NblVvaTk0Y3RBaXE2ek1GdkdwZC1lZGpRTXZodC1tQkpUd3IzdVB2eC1LQkhSazVTZ3hsUWRiMlAtaUxaQWRUNm5vQ05DNA?oc=5"
+          "title": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+          "description": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/03",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMU9Tck5nc1F6c2FMaUVWSm52cXRNVUY1b0cwYXZHZlFpRHlQNlZtTHp2eGZBZFAzQTVhaW9LVlNhREtGT0dQNnl3X25HRlRaNUF4RA?oc=5"
         }
       ]
     }
