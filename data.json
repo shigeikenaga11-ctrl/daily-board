@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/03 11:55",
+  "updated_at": "2026/12/03 13:02",
   "weather": {
     "text": "雪",
     "max": 1.6,
@@ -9,20 +9,20 @@
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 499899.99,
+    "total": 500750.01,
     "purchaseTotal": 517890.0,
-    "deltaYen": -1180.0100000000002,
-    "deltaPercent": -0.235493334397701,
+    "deltaYen": -329.99,
+    "deltaPercent": -0.06585575157659457,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1257384.22,
+    "total": 1258234.24,
     "purchaseTotal": 1117895.98,
-    "deltaYen": 8000.73,
-    "deltaPercent": 0.6403742376970261,
-    "unrealizedYen": -26820.76000000001,
-    "unrealizedPercent": -2.399217859250197,
+    "deltaYen": 8850.75,
+    "deltaPercent": 0.7084093931799915,
+    "unrealizedYen": -25970.73999999999,
+    "unrealizedPercent": -2.3231803731864202,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1036.5,
+      "price": 1042.0,
       "previousClose": 1063.5,
-      "value": 103650.0,
-      "deltaYen": -2700.0,
-      "change": -2.538787023977429,
-      "unrealizedYen": -10100.0,
-      "unrealizedPercent": -8.87912087912088,
-      "weekChange": -4.249422632794452,
-      "monthChange": -4.733455882352944,
+      "value": 104200.0,
+      "deltaYen": -2150.0,
+      "change": -2.021626704278323,
+      "unrealizedYen": -9550.0,
+      "unrealizedPercent": -8.395604395604396,
+      "weekChange": -3.741339491916862,
+      "monthChange": -4.227941176470584,
       "intraday": [
         {
           "label": "09:05",
@@ -163,6 +163,26 @@
         {
           "label": "11:30",
           "value": 1036.5
+        },
+        {
+          "label": "12:30",
+          "value": 1041.5
+        },
+        {
+          "label": "12:35",
+          "value": 1041.0
+        },
+        {
+          "label": "12:40",
+          "value": 1042.0
+        },
+        {
+          "label": "12:45",
+          "value": 1041.5
+        },
+        {
+          "label": "12:47",
+          "value": 1042.0
         }
       ],
       "week": [
@@ -184,7 +204,7 @@
         },
         {
           "label": "12/03",
-          "value": 1036.5
+          "value": 1042.0
         }
       ],
       "month": [
@@ -270,7 +290,7 @@
         },
         {
           "label": "12/03",
-          "value": 1036.5
+          "value": 1042.0
         }
       ],
       "news": [
@@ -291,15 +311,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 597.7,
+      "price": 599.3,
       "previousClose": 597.8,
-      "value": 119540.0,
-      "deltaYen": -20.0,
-      "change": -0.016725960683960928,
-      "unrealizedYen": 1140.0,
-      "unrealizedPercent": 0.9628398998363599,
-      "weekChange": 0.5551796193517644,
-      "monthChange": 3.2832209433586,
+      "value": 119860.0,
+      "deltaYen": 300.0,
+      "change": 0.2509179981547094,
+      "unrealizedYen": 1460.0,
+      "unrealizedPercent": 1.2331060461095862,
+      "weekChange": 0.8243545049878565,
+      "monthChange": 3.559698488232943,
       "intraday": [
         {
           "label": "09:00",
@@ -424,6 +444,26 @@
         {
           "label": "11:30",
           "value": 597.7
+        },
+        {
+          "label": "12:30",
+          "value": 598.8
+        },
+        {
+          "label": "12:35",
+          "value": 599.2
+        },
+        {
+          "label": "12:40",
+          "value": 598.7
+        },
+        {
+          "label": "12:45",
+          "value": 599.2
+        },
+        {
+          "label": "12:47",
+          "value": 599.3
         }
       ],
       "week": [
@@ -445,7 +485,7 @@
         },
         {
           "label": "12/03",
-          "value": 597.7
+          "value": 599.3
         }
       ],
       "month": [
@@ -531,7 +571,7 @@
         },
         {
           "label": "12/03",
-          "value": 597.7
+          "value": 599.3
         }
       ],
       "news": [
@@ -552,15 +592,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 246.7,
+      "price": 248.1,
       "previousClose": 248.3,
-      "value": 123350.0,
-      "deltaYen": -800.0,
-      "change": -0.6443830252749971,
-      "unrealizedYen": -15150.0,
-      "unrealizedPercent": -10.938629260562386,
-      "weekChange": -5.151868066446896,
-      "monthChange": -6.870516182553876,
+      "value": 124050.0,
+      "deltaYen": -100.0,
+      "change": -0.08054526640530746,
+      "unrealizedYen": -14450.0,
+      "unrealizedPercent": -10.433210792954647,
+      "weekChange": -4.613610041679195,
+      "monthChange": -6.342011392999025,
       "intraday": [
         {
           "label": "09:05",
@@ -681,6 +721,26 @@
         {
           "label": "11:30",
           "value": 246.7
+        },
+        {
+          "label": "12:30",
+          "value": 248.6
+        },
+        {
+          "label": "12:35",
+          "value": 248.6
+        },
+        {
+          "label": "12:40",
+          "value": 248.6
+        },
+        {
+          "label": "12:45",
+          "value": 248.0
+        },
+        {
+          "label": "12:47",
+          "value": 248.1
         }
       ],
       "week": [
@@ -702,7 +762,7 @@
         },
         {
           "label": "12/03",
-          "value": 246.7
+          "value": 248.1
         }
       ],
       "month": [
@@ -788,7 +848,7 @@
         },
         {
           "label": "12/03",
-          "value": 246.7
+          "value": 248.1
         }
       ],
       "news": [
@@ -809,15 +869,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 170.4,
+      "price": 169.6,
       "previousClose": 167.8,
-      "value": 153359.99,
-      "deltaYen": 2339.99,
-      "change": 1.549460009823811,
-      "unrealizedYen": 6119.99,
-      "unrealizedPercent": 4.15647548684864,
-      "weekChange": 1.0077041962032407,
-      "monthChange": 3.902435302734375,
+      "value": 152640.01,
+      "deltaYen": 1620.01,
+      "change": 1.0727092392822435,
+      "unrealizedYen": 5400.01,
+      "unrealizedPercent": 3.6674853933469596,
+      "weekChange": 0.5334968414667962,
+      "monthChange": 3.414637867997339,
       "intraday": [
         {
           "label": "09:05",
@@ -938,6 +998,26 @@
         {
           "label": "11:30",
           "value": 170.4
+        },
+        {
+          "label": "12:30",
+          "value": 170.0
+        },
+        {
+          "label": "12:35",
+          "value": 169.9
+        },
+        {
+          "label": "12:40",
+          "value": 169.5
+        },
+        {
+          "label": "12:45",
+          "value": 169.6
+        },
+        {
+          "label": "12:47",
+          "value": 169.6
         }
       ],
       "week": [
@@ -959,7 +1039,7 @@
         },
         {
           "label": "12/03",
-          "value": 170.4
+          "value": 169.6
         }
       ],
       "month": [
@@ -1045,7 +1125,7 @@
         },
         {
           "label": "12/03",
-          "value": 170.4
+          "value": 169.6
         }
       ],
       "news": [
@@ -1183,11 +1263,11 @@
       ],
       "news": [
         {
-          "title": "S&P500今後の見通し｜中間選挙後の急落から7,200台へ戻るAI株相場 、12月FOMC利上げ前に見る戻りの壁 2026年11月30日 - 外為どっとコム",
-          "description": "S&P500今後の見通し｜中間選挙後の急落から7,200台へ戻るAI株相場 、12月FOMC利上げ前に見る戻りの壁 2026年11月30日",
-          "source": "外為どっとコム",
-          "date": "2026/11/30",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NTjRXZkRZZG9HcDhHUDUzVFJaRi1NblVvaTk0Y3RBaXE2ek1GdkdwZC1lZGpRTXZodC1tQkpUd3IzdVB2eC1LQkhSazVTZ3hsUWRiMlAtaUxaQWRUNm5vQ05DNA?oc=5"
+          "title": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+          "description": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/03",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMU9Tck5nc1F6c2FMaUVWSm52cXRNVUY1b0cwYXZHZlFpRHlQNlZtTHp2eGZBZFAzQTVhaW9LVlNhREtGT0dQNnl3X25HRlRaNUF4RA?oc=5"
         }
       ]
     }
