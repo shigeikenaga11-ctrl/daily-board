@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/04 13:41",
+  "updated_at": "2026/12/04 14:23",
   "weather": {
     "text": "雪",
     "max": 0.8,
@@ -9,20 +9,20 @@
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 503170.01,
+    "total": 502700.0,
     "purchaseTotal": 517890.0,
-    "deltaYen": -349.9899999999998,
-    "deltaPercent": -0.06950865904035586,
+    "deltaYen": -820.0,
+    "deltaPercent": -0.1628535112805847,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1260829.24,
+    "total": 1260359.23,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -174.98999999999978,
-    "deltaPercent": -0.013877035130960646,
-    "unrealizedYen": -23375.73999999999,
-    "unrealizedPercent": -2.0910478629684306,
+    "deltaYen": -645.0,
+    "deltaPercent": -0.05114970946608165,
+    "unrealizedYen": -23845.75,
+    "unrealizedPercent": -2.1330920252526537,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1041.0,
+      "price": 1040.5,
       "previousClose": 1039.0,
-      "value": 104100.0,
-      "deltaYen": 200.0,
-      "change": 0.19249278152069227,
-      "unrealizedYen": -9650.0,
-      "unrealizedPercent": -8.483516483516484,
-      "weekChange": -5.018248175182483,
-      "monthChange": -4.319852941176472,
+      "value": 104050.0,
+      "deltaYen": 150.0,
+      "change": 0.14436958614052475,
+      "unrealizedYen": -9700.0,
+      "unrealizedPercent": -8.527472527472527,
+      "weekChange": -5.063868613138689,
+      "monthChange": -4.365808823529416,
       "intraday": [
         {
           "label": "09:00",
@@ -217,8 +217,40 @@
           "value": 1041.0
         },
         {
-          "label": "13:26",
+          "label": "13:30",
+          "value": 1039.5
+        },
+        {
+          "label": "13:35",
+          "value": 1040.0
+        },
+        {
+          "label": "13:40",
+          "value": 1040.0
+        },
+        {
+          "label": "13:45",
+          "value": 1043.0
+        },
+        {
+          "label": "13:50",
+          "value": 1042.5
+        },
+        {
+          "label": "13:55",
+          "value": 1042.5
+        },
+        {
+          "label": "14:00",
           "value": 1041.0
+        },
+        {
+          "label": "14:05",
+          "value": 1040.5
+        },
+        {
+          "label": "14:08",
+          "value": 1040.5
         }
       ],
       "week": [
@@ -240,7 +272,7 @@
         },
         {
           "label": "12/04",
-          "value": 1041.0
+          "value": 1040.5
         }
       ],
       "month": [
@@ -330,7 +362,7 @@
         },
         {
           "label": "12/04",
-          "value": 1041.0
+          "value": 1040.5
         }
       ],
       "news": [
@@ -351,15 +383,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 609.9,
+      "price": 609.1,
       "previousClose": 604.9,
-      "value": 121980.0,
-      "deltaYen": 1000.0,
-      "change": 0.8265869423148553,
-      "unrealizedYen": 3580.0,
-      "unrealizedPercent": 3.0236527726456925,
-      "weekChange": 2.383752210180612,
-      "monthChange": 5.391396500587842,
+      "value": 121820.0,
+      "deltaYen": 840.0,
+      "change": 0.6943256052136748,
+      "unrealizedYen": 3420.0,
+      "unrealizedPercent": 2.8885093895164697,
+      "weekChange": 2.2494482296987472,
+      "monthChange": 5.253147181208395,
       "intraday": [
         {
           "label": "09:05",
@@ -527,11 +559,43 @@
         },
         {
           "label": "13:25",
-          "value": 609.9
+          "value": 608.9
         },
         {
-          "label": "13:26",
-          "value": 609.9
+          "label": "13:30",
+          "value": 608.5
+        },
+        {
+          "label": "13:35",
+          "value": 609.4
+        },
+        {
+          "label": "13:40",
+          "value": 609.6
+        },
+        {
+          "label": "13:45",
+          "value": 608.7
+        },
+        {
+          "label": "13:50",
+          "value": 608.9
+        },
+        {
+          "label": "13:55",
+          "value": 609.1
+        },
+        {
+          "label": "14:00",
+          "value": 609.5
+        },
+        {
+          "label": "14:05",
+          "value": 609.1
+        },
+        {
+          "label": "14:08",
+          "value": 609.1
         }
       ],
       "week": [
@@ -553,7 +617,7 @@
         },
         {
           "label": "12/04",
-          "value": 609.9
+          "value": 609.1
         }
       ],
       "month": [
@@ -643,7 +707,7 @@
         },
         {
           "label": "12/04",
-          "value": 609.9
+          "value": 609.1
         }
       ],
       "news": [
@@ -664,15 +728,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 242.6,
+      "price": 241.9,
       "previousClose": 252.0,
-      "value": 121300.0,
-      "deltaYen": -4700.0,
-      "change": -3.730156308128718,
-      "unrealizedYen": -17200.0,
-      "unrealizedPercent": -12.418770359741652,
-      "weekChange": -10.710344054508859,
-      "monthChange": -8.418266631475635,
+      "value": 120950.0,
+      "deltaYen": -5050.0,
+      "change": -4.007938929966515,
+      "unrealizedYen": -17550.0,
+      "unrealizedPercent": -12.671482347839577,
+      "weekChange": -10.96798563551028,
+      "monthChange": -8.682521906356765,
       "intraday": [
         {
           "label": "09:05",
@@ -840,11 +904,43 @@
         },
         {
           "label": "13:25",
-          "value": 242.7
+          "value": 242.8
         },
         {
-          "label": "13:26",
-          "value": 242.6
+          "label": "13:30",
+          "value": 242.2
+        },
+        {
+          "label": "13:35",
+          "value": 242.4
+        },
+        {
+          "label": "13:40",
+          "value": 242.3
+        },
+        {
+          "label": "13:45",
+          "value": 242.1
+        },
+        {
+          "label": "13:50",
+          "value": 241.7
+        },
+        {
+          "label": "13:55",
+          "value": 242.3
+        },
+        {
+          "label": "14:00",
+          "value": 242.0
+        },
+        {
+          "label": "14:05",
+          "value": 241.8
+        },
+        {
+          "label": "14:08",
+          "value": 241.9
         }
       ],
       "week": [
@@ -866,7 +962,7 @@
         },
         {
           "label": "12/04",
-          "value": 242.6
+          "value": 241.9
         }
       ],
       "month": [
@@ -956,7 +1052,7 @@
         },
         {
           "label": "12/04",
-          "value": 242.6
+          "value": 241.9
         }
       ],
       "news": [
@@ -977,15 +1073,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 173.1,
+      "price": 173.2,
       "previousClose": 169.6,
-      "value": 155790.01,
-      "deltaYen": 3150.01,
-      "change": 2.0636828440540267,
-      "unrealizedYen": 8550.01,
-      "unrealizedPercent": 5.806849696525443,
-      "weekChange": 2.4260391145062954,
-      "monthChange": 5.548784209460744,
+      "value": 155880.0,
+      "deltaYen": 3240.0,
+      "change": 2.1226397100484684,
+      "unrealizedYen": 8640.0,
+      "unrealizedPercent": 5.867968794769063,
+      "weekChange": 2.4852052948178605,
+      "monthChange": 5.609754236733044,
       "intraday": [
         {
           "label": "09:05",
@@ -1153,11 +1249,43 @@
         },
         {
           "label": "13:25",
-          "value": 173.1
+          "value": 172.9
         },
         {
-          "label": "13:26",
-          "value": 173.1
+          "label": "13:30",
+          "value": 172.8
+        },
+        {
+          "label": "13:35",
+          "value": 173.0
+        },
+        {
+          "label": "13:40",
+          "value": 173.0
+        },
+        {
+          "label": "13:45",
+          "value": 173.2
+        },
+        {
+          "label": "13:50",
+          "value": 173.4
+        },
+        {
+          "label": "13:55",
+          "value": 173.3
+        },
+        {
+          "label": "14:00",
+          "value": 173.3
+        },
+        {
+          "label": "14:05",
+          "value": 173.2
+        },
+        {
+          "label": "14:08",
+          "value": 173.2
         }
       ],
       "week": [
@@ -1179,7 +1307,7 @@
         },
         {
           "label": "12/04",
-          "value": 173.1
+          "value": 173.2
         }
       ],
       "month": [
@@ -1269,16 +1397,16 @@
         },
         {
           "label": "12/04",
-          "value": 173.1
+          "value": 173.2
         }
       ],
       "news": [
         {
-          "title": "【アナリスト評価】ＮＴＴ、レーティング強気を継続、目標株価203円に引上げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】ＮＴＴ、レーティング強気を継続、目標株価203円に引上げ（米系大手証券）(アイフィス株予報)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/03",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJXNHZtTzNQMlU0TzFsNkV6OGtVazJ6UmJFSmhmcllvam9HbHlVdHF4OWVROXUzZmRKSjBRVlU5dEd5SWVjdHdPRzZLeGJSYlJLVjNfTklrekNyd1dtT2pQMjRxXzlsWHVyMlVIbXozS2VZYUM2SVV6Zjkyc0kwOUdTX2czVkk?oc=5"
+          "title": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢 - 東洋経済オンライン",
+          "description": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢",
+          "source": "東洋経済オンライン",
+          "date": "2026/12/02",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5SmlZM3lBMEdzSEtGSFQxNjZ1cXZCT21OMTl0VV9wTzhZbGo3SW1wUUNQMHY2am1Pa0h1R3JEXzgwSUpSUzhQV0ljYmNCLWdTaUE?oc=5"
         }
       ]
     },
