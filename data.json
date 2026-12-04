@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/04 11:40",
+  "updated_at": "2026/12/04 13:41",
   "weather": {
     "text": "雪",
     "max": 0.8,
@@ -9,20 +9,20 @@
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 498010.01,
+    "total": 503170.01,
     "purchaseTotal": 517890.0,
-    "deltaYen": -5509.99,
-    "deltaPercent": -1.0942941690498886,
+    "deltaYen": -349.9899999999998,
+    "deltaPercent": -0.06950865904035586,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1255669.24,
+    "total": 1260829.24,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -5334.99,
-    "deltaPercent": -0.4230747108596138,
-    "unrealizedYen": -28535.73999999999,
-    "unrealizedPercent": -2.55262927056952,
+    "deltaYen": -174.98999999999978,
+    "deltaPercent": -0.013877035130960646,
+    "unrealizedYen": -23375.73999999999,
+    "unrealizedPercent": -2.0910478629684306,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1035.0,
+      "price": 1041.0,
       "previousClose": 1039.0,
-      "value": 103500.0,
-      "deltaYen": -400.0,
-      "change": -0.38498556304138454,
-      "unrealizedYen": -10250.0,
-      "unrealizedPercent": -9.010989010989011,
-      "weekChange": -5.565693430656937,
-      "monthChange": -4.8713235294117645,
+      "value": 104100.0,
+      "deltaYen": 200.0,
+      "change": 0.19249278152069227,
+      "unrealizedYen": -9650.0,
+      "unrealizedPercent": -8.483516483516484,
+      "weekChange": -5.018248175182483,
+      "monthChange": -4.319852941176472,
       "intraday": [
         {
           "label": "09:00",
@@ -162,7 +162,63 @@
         },
         {
           "label": "11:25",
-          "value": 1035.0
+          "value": 1034.0
+        },
+        {
+          "label": "11:30",
+          "value": 1034.0
+        },
+        {
+          "label": "12:30",
+          "value": 1034.5
+        },
+        {
+          "label": "12:35",
+          "value": 1034.5
+        },
+        {
+          "label": "12:40",
+          "value": 1034.0
+        },
+        {
+          "label": "12:45",
+          "value": 1033.5
+        },
+        {
+          "label": "12:50",
+          "value": 1033.5
+        },
+        {
+          "label": "12:55",
+          "value": 1033.0
+        },
+        {
+          "label": "13:00",
+          "value": 1033.5
+        },
+        {
+          "label": "13:05",
+          "value": 1033.5
+        },
+        {
+          "label": "13:10",
+          "value": 1036.5
+        },
+        {
+          "label": "13:15",
+          "value": 1038.5
+        },
+        {
+          "label": "13:20",
+          "value": 1041.5
+        },
+        {
+          "label": "13:25",
+          "value": 1041.0
+        },
+        {
+          "label": "13:26",
+          "value": 1041.0
         }
       ],
       "week": [
@@ -184,7 +240,7 @@
         },
         {
           "label": "12/04",
-          "value": 1035.0
+          "value": 1041.0
         }
       ],
       "month": [
@@ -274,7 +330,7 @@
         },
         {
           "label": "12/04",
-          "value": 1035.0
+          "value": 1041.0
         }
       ],
       "news": [
@@ -295,15 +351,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 600.1,
+      "price": 609.9,
       "previousClose": 604.9,
-      "value": 120020.0,
-      "deltaYen": -960.0,
-      "change": -0.7935236260642187,
-      "unrealizedYen": 1620.0,
-      "unrealizedPercent": 1.3682391192461993,
-      "weekChange": 0.7386206628743563,
-      "monthChange": 3.6979372606701144,
+      "value": 121980.0,
+      "deltaYen": 1000.0,
+      "change": 0.8265869423148553,
+      "unrealizedYen": 3580.0,
+      "unrealizedPercent": 3.0236527726456925,
+      "weekChange": 2.383752210180612,
+      "monthChange": 5.391396500587842,
       "intraday": [
         {
           "label": "09:05",
@@ -419,7 +475,63 @@
         },
         {
           "label": "11:25",
-          "value": 600.1
+          "value": 600.3
+        },
+        {
+          "label": "11:30",
+          "value": 600.6
+        },
+        {
+          "label": "12:30",
+          "value": 602.6
+        },
+        {
+          "label": "12:35",
+          "value": 603.1
+        },
+        {
+          "label": "12:40",
+          "value": 602.6
+        },
+        {
+          "label": "12:45",
+          "value": 603.8
+        },
+        {
+          "label": "12:50",
+          "value": 606.3
+        },
+        {
+          "label": "12:55",
+          "value": 607.8
+        },
+        {
+          "label": "13:00",
+          "value": 607.5
+        },
+        {
+          "label": "13:05",
+          "value": 608.2
+        },
+        {
+          "label": "13:10",
+          "value": 608.2
+        },
+        {
+          "label": "13:15",
+          "value": 610.3
+        },
+        {
+          "label": "13:20",
+          "value": 610.5
+        },
+        {
+          "label": "13:25",
+          "value": 609.9
+        },
+        {
+          "label": "13:26",
+          "value": 609.9
         }
       ],
       "week": [
@@ -441,7 +553,7 @@
         },
         {
           "label": "12/04",
-          "value": 600.1
+          "value": 609.9
         }
       ],
       "month": [
@@ -531,7 +643,7 @@
         },
         {
           "label": "12/04",
-          "value": 600.1
+          "value": 609.9
         }
       ],
       "news": [
@@ -552,15 +664,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 241.9,
+      "price": 242.6,
       "previousClose": 252.0,
-      "value": 120950.0,
-      "deltaYen": -5050.0,
-      "change": -4.007938929966515,
-      "unrealizedYen": -17550.0,
-      "unrealizedPercent": -12.671482347839577,
-      "weekChange": -10.96798563551028,
-      "monthChange": -8.682521906356765,
+      "value": 121300.0,
+      "deltaYen": -4700.0,
+      "change": -3.730156308128718,
+      "unrealizedYen": -17200.0,
+      "unrealizedPercent": -12.418770359741652,
+      "weekChange": -10.710344054508859,
+      "monthChange": -8.418266631475635,
       "intraday": [
         {
           "label": "09:05",
@@ -677,6 +789,62 @@
         {
           "label": "11:25",
           "value": 241.9
+        },
+        {
+          "label": "11:30",
+          "value": 241.8
+        },
+        {
+          "label": "12:30",
+          "value": 242.3
+        },
+        {
+          "label": "12:35",
+          "value": 242.0
+        },
+        {
+          "label": "12:40",
+          "value": 243.2
+        },
+        {
+          "label": "12:45",
+          "value": 243.1
+        },
+        {
+          "label": "12:50",
+          "value": 242.4
+        },
+        {
+          "label": "12:55",
+          "value": 242.3
+        },
+        {
+          "label": "13:00",
+          "value": 242.0
+        },
+        {
+          "label": "13:05",
+          "value": 241.8
+        },
+        {
+          "label": "13:10",
+          "value": 242.3
+        },
+        {
+          "label": "13:15",
+          "value": 242.2
+        },
+        {
+          "label": "13:20",
+          "value": 242.7
+        },
+        {
+          "label": "13:25",
+          "value": 242.7
+        },
+        {
+          "label": "13:26",
+          "value": 242.6
         }
       ],
       "week": [
@@ -698,7 +866,7 @@
         },
         {
           "label": "12/04",
-          "value": 241.9
+          "value": 242.6
         }
       ],
       "month": [
@@ -788,16 +956,16 @@
         },
         {
           "label": "12/04",
-          "value": 241.9
+          "value": 242.6
         }
       ],
       "news": [
         {
-          "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価228円に引下げ（日系中堅証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価228円に引下げ（日系中堅証券）(アイフィス株予報)",
-          "source": "Yahoo!ファイナンス",
+          "title": "【無料公開】日産、6つの「再建シナリオ」を大予想！ホンダと復縁なら“打倒トヨタ”の大逆転プランも浮上 - ダイヤモンド・オンライン",
+          "description": "【無料公開】日産、6つの「再建シナリオ」を大予想！ホンダと復縁なら“打倒トヨタ”の大逆転プランも浮上",
+          "source": "ダイヤモンド・オンライン",
           "date": "2026/12/03",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDg2X2RycFp6RmpMamIxQy1jRy0zbWEwWTR5THhxZHMwTTB4WEwyaDI1MVBqbVZ1cWE3bk4xQUNRaXFENDM0M2MyYTRuLWNIZ2JyeUhXSHcyZjJrTExURXd2WHpxQUtxOVJXSXVrV1F2UHN2UmV6MlFsZVNZSVRoQnFqZUNudFk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TZm9abEg0bzBreWRZMFhoVVdYVEZjclVoZEZhbVNnT1AzT1pqdkFCVTdQUWhrcmxrNlptbkxRdVZPbjZkR0ZKWkpRcEs?oc=5"
         }
       ]
     },
@@ -809,15 +977,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 170.6,
+      "price": 173.1,
       "previousClose": 169.6,
-      "value": 153540.01,
-      "deltaYen": 900.01,
-      "change": 0.5896262402804497,
-      "unrealizedYen": 6300.01,
-      "unrealizedPercent": 4.27873233711224,
-      "weekChange": 0.9467491736778744,
-      "monthChange": 4.024393965558315,
+      "value": 155790.01,
+      "deltaYen": 3150.01,
+      "change": 2.0636828440540267,
+      "unrealizedYen": 8550.01,
+      "unrealizedPercent": 5.806849696525443,
+      "weekChange": 2.4260391145062954,
+      "monthChange": 5.548784209460744,
       "intraday": [
         {
           "label": "09:05",
@@ -933,7 +1101,63 @@
         },
         {
           "label": "11:25",
-          "value": 170.6
+          "value": 170.5
+        },
+        {
+          "label": "11:30",
+          "value": 170.5
+        },
+        {
+          "label": "12:30",
+          "value": 171.8
+        },
+        {
+          "label": "12:35",
+          "value": 171.8
+        },
+        {
+          "label": "12:40",
+          "value": 171.9
+        },
+        {
+          "label": "12:45",
+          "value": 172.4
+        },
+        {
+          "label": "12:50",
+          "value": 172.8
+        },
+        {
+          "label": "12:55",
+          "value": 172.9
+        },
+        {
+          "label": "13:00",
+          "value": 172.8
+        },
+        {
+          "label": "13:05",
+          "value": 173.0
+        },
+        {
+          "label": "13:10",
+          "value": 173.2
+        },
+        {
+          "label": "13:15",
+          "value": 173.4
+        },
+        {
+          "label": "13:20",
+          "value": 173.2
+        },
+        {
+          "label": "13:25",
+          "value": 173.1
+        },
+        {
+          "label": "13:26",
+          "value": 173.1
         }
       ],
       "week": [
@@ -955,7 +1179,7 @@
         },
         {
           "label": "12/04",
-          "value": 170.6
+          "value": 173.1
         }
       ],
       "month": [
@@ -1045,16 +1269,16 @@
         },
         {
           "label": "12/04",
-          "value": 170.6
+          "value": 173.1
         }
       ],
       "news": [
         {
-          "title": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢 - 東洋経済オンライン",
-          "description": "NTTドコモは値上げに見合う通信品質を取り戻せるか､不正アクセスと障害続発で問われる経営姿勢",
-          "source": "東洋経済オンライン",
-          "date": "2026/12/02",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5SmlZM3lBMEdzSEtGSFQxNjZ1cXZCT21OMTl0VV9wTzhZbGo3SW1wUUNQMHY2am1Pa0h1R3JEXzgwSUpSUzhQV0ljYmNCLWdTaUE?oc=5"
+          "title": "【アナリスト評価】ＮＴＴ、レーティング強気を継続、目標株価203円に引上げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト評価】ＮＴＴ、レーティング強気を継続、目標株価203円に引上げ（米系大手証券）(アイフィス株予報)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/03",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJXNHZtTzNQMlU0TzFsNkV6OGtVazJ6UmJFSmhmcllvam9HbHlVdHF4OWVROXUzZmRKSjBRVlU5dEd5SWVjdHdPRzZLeGJSYlJLVjNfTklrekNyd1dtT2pQMjRxXzlsWHVyMlVIbXozS2VZYUM2SVV6Zjkyc0kwOUdTX2czVkk?oc=5"
         }
       ]
     },
