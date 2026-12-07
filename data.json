@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/07 19:44",
+  "updated_at": "2026/12/07 22:59",
   "weather": {
     "text": "雪",
     "max": 0.0,
-    "min": -5.7,
+    "min": -5.0,
     "rain": 100
   },
   "summary": {
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1255827.69,
+    "total": 1246727.72,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -2951.54,
-    "deltaPercent": -0.23447638232797977,
-    "unrealizedYen": -28377.290000000037,
-    "unrealizedPercent": -2.5384553221132466,
+    "deltaYen": -12589.97,
+    "deltaPercent": -0.9997453462279244,
+    "unrealizedYen": -37477.26000000001,
+    "unrealizedPercent": -3.352481865083727,
     "complete": true
   },
   "assets": [
@@ -1052,7 +1052,7 @@
         },
         {
           "label": "14:10",
-          "value": 235.9
+          "value": 235.8
         },
         {
           "label": "14:15",
@@ -1639,21 +1639,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 43969.0,
-      "previousClose": 43929.0,
-      "value": 591888.69,
-      "deltaYen": 538.46,
-      "change": 0.09105602221766151,
-      "unrealizedYen": -8117.28,
-      "unrealizedPercent": -1.3528672709324157,
-      "weekChange": 2.4249906820723144,
-      "monthChange": 2.8394339843293093,
+      "price": 43293.0,
+      "previousClose": 43969.0,
+      "value": 582788.72,
+      "deltaYen": -9099.97,
+      "change": -1.5374468375446315,
+      "unrealizedYen": -17217.26,
+      "unrealizedPercent": -2.86951449340393,
+      "weekChange": 0.1364666697506678,
+      "monthChange": 0.5691321315740572,
       "intraday": [],
       "week": [
-        {
-          "label": "11/30",
-          "value": 42928.0
-        },
         {
           "label": "12/01",
           "value": 43234.0
@@ -1669,13 +1665,13 @@
         {
           "label": "12/04",
           "value": 43969.0
+        },
+        {
+          "label": "12/07",
+          "value": 43293.0
         }
       ],
       "month": [
-        {
-          "label": "11/06",
-          "value": 42755.0
-        },
         {
           "label": "11/09",
           "value": 43048.0
@@ -1751,6 +1747,10 @@
         {
           "label": "12/04",
           "value": 43969.0
+        },
+        {
+          "label": "12/07",
+          "value": 43293.0
         }
       ],
       "news": [
