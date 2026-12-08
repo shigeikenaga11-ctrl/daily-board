@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/08 21:35",
+  "updated_at": "2026/12/08 23:47",
   "weather": {
     "text": "雪",
-    "max": 0.3,
-    "min": -3.8,
+    "max": 0.4,
+    "min": -5.0,
     "rain": 100
   },
   "summary": {
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1244117.71,
+    "total": 1236740.81,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -11709.98,
-    "deltaPercent": -0.9324511709086458,
-    "unrealizedYen": -40087.27000000002,
-    "unrealizedPercent": -3.5859570762567747,
+    "deltaYen": -9986.91,
+    "deltaPercent": -0.8010498074110359,
+    "unrealizedYen": -47464.169999999925,
+    "unrealizedPercent": -4.245848526980116,
     "complete": true
   },
   "assets": [
@@ -1643,21 +1643,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 43293.0,
-      "previousClose": 43969.0,
-      "value": 582788.72,
-      "deltaYen": -9099.97,
-      "change": -1.5374468375446315,
-      "unrealizedYen": -17217.26,
-      "unrealizedPercent": -2.869514733836486,
-      "weekChange": 0.1364666697506678,
-      "monthChange": 0.5691321315740572,
+      "price": 42745.0,
+      "previousClose": 43293.0,
+      "value": 575411.82,
+      "deltaYen": -7376.9,
+      "change": -1.2657935463007863,
+      "unrealizedYen": -24594.16,
+      "unrealizedPercent": -4.098985910437046,
+      "weekChange": -2.666454139721286,
+      "monthChange": -2.854480579986818,
       "intraday": [],
       "week": [
-        {
-          "label": "12/01",
-          "value": 43234.0
-        },
         {
           "label": "12/02",
           "value": 43916.0
@@ -1673,13 +1669,13 @@
         {
           "label": "12/07",
           "value": 43293.0
+        },
+        {
+          "label": "12/08",
+          "value": 42745.0
         }
       ],
       "month": [
-        {
-          "label": "11/09",
-          "value": 43048.0
-        },
         {
           "label": "11/10",
           "value": 44001.0
@@ -1755,19 +1751,13 @@
         {
           "label": "12/07",
           "value": 43293.0
-        }
-      ],
-      "news": [
+        },
         {
-          "title": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ - マネクリ",
-          "description": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ",
-          "source": "マネクリ",
-          "date": "2026/12/07",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fcjM4Y0N3a0gxZ2V6Z3Zzcjhya1phcDNZZU1nWGdRSkxESmkwX242LVFMOXFzTnhLdVRmaFdmUU9KdGMzbDVyX3dKTm9fTFV4LXVIcNIBV0FVX3lxTE5pckFoNVptS3JOUU9JbHRqSTJ3SnEtVV9RbUd1Rlo0aWM5WnkwMGxhbXE5dVVCOXA4SFZFLXBrVm5NWDVrR1RsYVBlUHNCSGxzMmRDMlRuaw?oc=5"
+          "label": "12/08",
+          "value": 42745.0
         }
       ],
-      "priceStale": true,
-      "priceAsOf": "2026/12/08 20:39"
+      "news": []
     }
   ],
   "foreign_cash": []
