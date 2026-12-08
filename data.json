@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/08 23:47",
+  "updated_at": "2026/12/09 00:43",
   "weather": {
     "text": "雪",
-    "max": 0.4,
-    "min": -5.0,
-    "rain": 100
+    "max": -1.0,
+    "min": -7.6,
+    "rain": 90
   },
   "summary": {
     "label": "日本株評価額",
@@ -41,8 +41,8 @@
       "change": -0.8547008547008517,
       "unrealizedYen": -9350.0,
       "unrealizedPercent": -8.219780219780219,
-      "weekChange": -1.833568406205921,
-      "monthChange": -5.349048050770621,
+      "weekChange": -4.3596730245231585,
+      "monthChange": -4.533091568449688,
       "intraday": [
         {
           "label": "09:05",
@@ -311,6 +311,10 @@
       ],
       "week": [
         {
+          "label": "12/01",
+          "value": 1101.0
+        },
+        {
           "label": "12/02",
           "value": 1063.5
         },
@@ -325,10 +329,6 @@
         {
           "label": "12/07",
           "value": 1053.0
-        },
-        {
-          "label": "12/08",
-          "value": 1044.0
         }
       ],
       "month": [
@@ -411,10 +411,6 @@
         {
           "label": "12/07",
           "value": 1053.0
-        },
-        {
-          "label": "12/08",
-          "value": 1044.0
         }
       ],
       "news": [
@@ -442,8 +438,8 @@
       "change": -0.3694394974023907,
       "unrealizedYen": 260.0,
       "unrealizedPercent": 0.21959253259607264,
-      "weekChange": -0.7527601358129243,
-      "monthChange": 1.5750749172352307,
+      "weekChange": -2.9181649334235282,
+      "monthChange": 1.9517248571405243,
       "intraday": [
         {
           "label": "09:05",
@@ -603,7 +599,7 @@
         },
         {
           "label": "13:15",
-          "value": 596.0
+          "value": 596.1
         },
         {
           "label": "13:20",
@@ -623,7 +619,7 @@
         },
         {
           "label": "13:40",
-          "value": 595.6
+          "value": 595.7
         },
         {
           "label": "13:45",
@@ -716,6 +712,10 @@
       ],
       "week": [
         {
+          "label": "12/01",
+          "value": 613.4
+        },
+        {
           "label": "12/02",
           "value": 597.8
         },
@@ -730,10 +730,6 @@
         {
           "label": "12/07",
           "value": 595.5
-        },
-        {
-          "label": "12/08",
-          "value": 593.3
         }
       ],
       "month": [
@@ -816,10 +812,6 @@
         {
           "label": "12/07",
           "value": 595.5
-        },
-        {
-          "label": "12/08",
-          "value": 593.3
         }
       ],
       "news": [
@@ -847,8 +839,8 @@
       "change": -1.2356186400691027,
       "unrealizedYen": -22600.0,
       "unrealizedPercent": -16.3176884289683,
-      "weekChange": -6.645187191786139,
-      "monthChange": -16.917561630194335,
+      "weekChange": -13.009633963238198,
+      "monthChange": -15.878137294536854,
       "intraday": [
         {
           "label": "09:05",
@@ -1117,6 +1109,10 @@
       ],
       "week": [
         {
+          "label": "12/01",
+          "value": 269.8
+        },
+        {
           "label": "12/02",
           "value": 248.3
         },
@@ -1131,10 +1127,6 @@
         {
           "label": "12/07",
           "value": 234.7
-        },
-        {
-          "label": "12/08",
-          "value": 231.8
         }
       ],
       "month": [
@@ -1217,10 +1209,6 @@
         {
           "label": "12/07",
           "value": 234.7
-        },
-        {
-          "label": "12/08",
-          "value": 231.8
         }
       ],
       "news": [
@@ -1248,8 +1236,8 @@
       "change": 0.11546991713879962,
       "unrealizedYen": 8819.99,
       "unrealizedPercent": 5.990216318144483,
-      "weekChange": 3.3373008002861804,
-      "monthChange": 4.963678631792767,
+      "weekChange": 2.7893156962861543,
+      "monthChange": 4.842615101564696,
       "intraday": [
         {
           "label": "09:05",
@@ -1518,6 +1506,10 @@
       ],
       "week": [
         {
+          "label": "12/01",
+          "value": 168.5
+        },
+        {
           "label": "12/02",
           "value": 167.8
         },
@@ -1532,10 +1524,6 @@
         {
           "label": "12/07",
           "value": 173.2
-        },
-        {
-          "label": "12/08",
-          "value": 173.4
         }
       ],
       "month": [
@@ -1618,10 +1606,6 @@
         {
           "label": "12/07",
           "value": 173.2
-        },
-        {
-          "label": "12/08",
-          "value": 173.4
         }
       ],
       "news": [
@@ -1757,7 +1741,15 @@
           "value": 42745.0
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ - マネクリ",
+          "description": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ",
+          "source": "マネクリ",
+          "date": "2026/12/07",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fcjM4Y0N3a0gxZ2V6Z3Zzcjhya1phcDNZZU1nWGdRSkxESmkwX242LVFMOXFzTnhLdVRmaFdmUU9KdGMzbDVyX3dKTm9fTFV4LXVIcNIBV0FVX3lxTE5pckFoNVptS3JOUU9JbHRqSTJ3SnEtVV9RbUd1Rlo0aWM5WnkwMGxhbXE5dVVCOXA4SFZFLXBrVm5NWDVrR1RsYVBlUHNCSGxzMmRDMlRuaw?oc=5"
+        }
+      ]
     }
   ],
   "foreign_cash": []
