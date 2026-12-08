@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/08 20:39",
+  "updated_at": "2026/12/08 21:35",
   "weather": {
     "text": "雪",
     "max": 0.3,
@@ -603,7 +603,7 @@
         },
         {
           "label": "13:15",
-          "value": 596.1
+          "value": 596.0
         },
         {
           "label": "13:20",
@@ -623,7 +623,7 @@
         },
         {
           "label": "13:40",
-          "value": 595.7
+          "value": 595.6
         },
         {
           "label": "13:45",
@@ -1225,11 +1225,11 @@
       ],
       "news": [
         {
-          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
-          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
-          "source": "Car Watch",
-          "date": "2026/11/11",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
+          "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価270円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価270円に引下げ（日系大手証券）(アイフィス株予報)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/08",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2pTWXVsODFhYnhGMGlCZ1otSzF5SE5xT1pkQ2g3YXlUcDQwSDg1QnU4bEpvSGZNX3lFbDVqb2NhNFV2UDE3dkVnRzdOTUlZYlViblJTVkNiUGtSNjJ5YlczYWhqMzRsMW9EWHFsNUd4TUg3SElmeEJSWlIybmZTNTQ4N2ZOdDA?oc=5"
         }
       ]
     },
@@ -1649,7 +1649,7 @@
       "deltaYen": -9099.97,
       "change": -1.5374468375446315,
       "unrealizedYen": -17217.26,
-      "unrealizedPercent": -2.86951449340393,
+      "unrealizedPercent": -2.869514733836486,
       "weekChange": 0.1364666697506678,
       "monthChange": 0.5691321315740572,
       "intraday": [],
@@ -1765,7 +1765,9 @@
           "date": "2026/12/07",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fcjM4Y0N3a0gxZ2V6Z3Zzcjhya1phcDNZZU1nWGdRSkxESmkwX242LVFMOXFzTnhLdVRmaFdmUU9KdGMzbDVyX3dKTm9fTFV4LXVIcNIBV0FVX3lxTE5pckFoNVptS3JOUU9JbHRqSTJ3SnEtVV9RbUd1Rlo0aWM5WnkwMGxhbXE5dVVCOXA4SFZFLXBrVm5NWDVrR1RsYVBlUHNCSGxzMmRDMlRuaw?oc=5"
         }
-      ]
+      ],
+      "priceStale": true,
+      "priceAsOf": "2026/12/08 20:39"
     }
   ],
   "foreign_cash": []
