@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/09 21:21",
+  "updated_at": "2026/12/09 22:54",
   "weather": {
     "text": "雪",
     "max": -0.3,
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1240360.8199999998,
+    "total": 1245193.5,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -3756.8999999999996,
-    "deltaPercent": -0.301973031941061,
-    "unrealizedYen": -43844.16000000015,
-    "unrealizedPercent": -3.9220250170324564,
+    "deltaYen": 8452.68,
+    "deltaPercent": 0.6834641392365459,
+    "unrealizedYen": -39011.47999999998,
+    "unrealizedPercent": -3.4897236145352255,
     "complete": true
   },
   "assets": [
@@ -130,7 +130,7 @@
         },
         {
           "label": "10:50",
-          "value": 1037.5
+          "value": 1037.0
         },
         {
           "label": "10:55",
@@ -1638,11 +1638,11 @@
       ],
       "news": [
         {
-          "title": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース) - Yahoo!ファイナンス",
-          "description": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/08",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXZXMm9BMGpRblBqdC1KME00VFFwZ05hV0NPdG1rMHE2VEJqRVEwb25xU3l6dEVqcEtyYzR2RFIwZjA3OUNZLXM3Tml1dEZReWFHYi1oTHdIbkRSSVZtblRLc1pkT0ZCcTN1S2wwRXExRC1BRVZyVVNPNlVBZHZfaGJwYUFYelk?oc=5"
+          "title": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "description": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
+          "source": "日本経済新聞",
+          "date": "2026/11/04",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hd2gweVp2ZnNBeHZkUXFSS0VLN3pfWjZkVUdXUXEzTEIzMGd0X2FCbTExRU5ub3lHTS1TeF9SNlhUUXljaG9ndmQycGxIbnVhR1BUM1hiZ2dxYk5HTVpsQ0dEaHVXcVhDSVE?oc=5"
         }
       ]
     },
@@ -1655,21 +1655,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 42745.0,
-      "previousClose": 43293.0,
-      "value": 575411.82,
-      "deltaYen": -7376.9,
-      "change": -1.2657935463007863,
-      "unrealizedYen": -24594.16,
-      "unrealizedPercent": -4.098985910437046,
-      "weekChange": -2.666454139721286,
-      "monthChange": -2.854480579986818,
+      "price": 43104.0,
+      "previousClose": 42745.0,
+      "value": 580244.5,
+      "deltaYen": 4832.68,
+      "change": 0.8398643116154014,
+      "unrealizedYen": -19761.48,
+      "unrealizedPercent": -3.2935475186215495,
+      "weekChange": -1.8780304582394325,
+      "monthChange": -2.1208955901721227,
       "intraday": [],
       "week": [
-        {
-          "label": "12/02",
-          "value": 43916.0
-        },
         {
           "label": "12/03",
           "value": 43929.0
@@ -1685,13 +1681,13 @@
         {
           "label": "12/08",
           "value": 42745.0
+        },
+        {
+          "label": "12/09",
+          "value": 43104.0
         }
       ],
       "month": [
-        {
-          "label": "11/10",
-          "value": 44001.0
-        },
         {
           "label": "11/11",
           "value": 44038.0
@@ -1767,15 +1763,19 @@
         {
           "label": "12/08",
           "value": 42745.0
+        },
+        {
+          "label": "12/09",
+          "value": 43104.0
         }
       ],
       "news": [
         {
-          "title": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ - マネクリ",
-          "description": "2027年米国株式市場の見通し―「AIパニック」は買い場、業績が相場をけん引する一年に。S&P500は8,500ポイントへ",
-          "source": "マネクリ",
-          "date": "2026/12/07",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fcjM4Y0N3a0gxZ2V6Z3Zzcjhya1phcDNZZU1nWGdRSkxESmkwX242LVFMOXFzTnhLdVRmaFdmUU9KdGMzbDVyX3dKTm9fTFV4LXVIcNIBV0FVX3lxTE5pckFoNVptS3JOUU9JbHRqSTJ3SnEtVV9RbUd1Rlo0aWM5WnkwMGxhbXE5dVVCOXA4SFZFLXBrVm5NWDVrR1RsYVBlUHNCSGxzMmRDMlRuaw?oc=5"
+          "title": "新NISA利用者に贈る「米国株暴落相場の研究」～リーマン・ショック級の暴落再来とAIバブル崩壊はあるのか？ - SBI証券",
+          "description": "新NISA利用者に贈る「米国株暴落相場の研究」～リーマン・ショック級の暴落再来とAIバブル崩壊はあるのか？",
+          "source": "SBI証券",
+          "date": "2026/12/09",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TVVlPRTVTRkxQWGJibWxYQXdHeTBuak1ROUIwNDNTdDVZbnFUWjJ3N2lWNzYxU25iOTNpVVBmQmJrSGdLVTZSZXZ5Zmc4Z0poeTFER2IySjk3TzF6ZDZaTm1CTlZBNHRrQklJMENRcE1kbmw1WGw5eGZhQ3E?oc=5"
         }
       ]
     }
