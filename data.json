@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/09 20:03",
+  "updated_at": "2026/12/09 21:21",
   "weather": {
     "text": "雪",
     "max": -0.3,
     "min": -7.2,
-    "rain": 98
+    "rain": 99
   },
   "summary": {
     "label": "日本株評価額",
@@ -130,7 +130,7 @@
         },
         {
           "label": "10:50",
-          "value": 1037.0
+          "value": 1037.5
         },
         {
           "label": "10:55",
@@ -1638,11 +1638,11 @@
       ],
       "news": [
         {
-          "title": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "description": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
-          "source": "日本経済新聞",
-          "date": "2026/11/04",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hd2gweVp2ZnNBeHZkUXFSS0VLN3pfWjZkVUdXUXEzTEIzMGd0X2FCbTExRU5ub3lHTS1TeF9SNlhUUXljaG9ndmQycGxIbnVhR1BUM1hiZ2dxYk5HTVpsQ0dEaHVXcVhDSVE?oc=5"
+          "title": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース) - Yahoo!ファイナンス",
+          "description": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/08",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXZXMm9BMGpRblBqdC1KME00VFFwZ05hV0NPdG1rMHE2VEJqRVEwb25xU3l6dEVqcEtyYzR2RFIwZjA3OUNZLXM3Tml1dEZReWFHYi1oTHdIbkRSSVZtblRLc1pkT0ZCcTN1S2wwRXExRC1BRVZyVVNPNlVBZHZfaGJwYUFYelk?oc=5"
         }
       ]
     },
