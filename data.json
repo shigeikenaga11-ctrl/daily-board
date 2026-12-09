@@ -1,28 +1,28 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/09 03:56",
+  "updated_at": "2026/12/09 20:03",
   "weather": {
     "text": "雪",
-    "max": -1.2,
-    "min": -7.6,
-    "rain": 90
+    "max": -0.3,
+    "min": -7.2,
+    "rain": 98
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 495019.99,
+    "total": 498640.0,
     "purchaseTotal": 517890.0,
-    "deltaYen": -2610.01,
-    "deltaPercent": -0.5244880734682396,
+    "deltaYen": 3620.0,
+    "deltaPercent": 0.7312835845016362,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1236740.81,
+    "total": 1240360.8199999998,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -9986.91,
-    "deltaPercent": -0.8010498074110359,
-    "unrealizedYen": -47464.169999999925,
-    "unrealizedPercent": -4.245848526980116,
+    "deltaYen": -3756.8999999999996,
+    "deltaPercent": -0.301973031941061,
+    "unrealizedYen": -43844.16000000015,
+    "unrealizedPercent": -3.9220250170324564,
     "complete": true
   },
   "assets": [
@@ -34,290 +34,282 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1044.0,
-      "previousClose": 1053.0,
-      "value": 104400.0,
-      "deltaYen": -900.0,
-      "change": -0.8547008547008517,
-      "unrealizedYen": -9350.0,
-      "unrealizedPercent": -8.219780219780219,
-      "weekChange": -4.3596730245231585,
-      "monthChange": -4.533091568449688,
+      "price": 1037.0,
+      "previousClose": 1044.0,
+      "value": 103700.0,
+      "deltaYen": -700.0,
+      "change": -0.6704980842911823,
+      "unrealizedYen": -10050.0,
+      "unrealizedPercent": -8.835164835164836,
+      "weekChange": -0.19249278152069227,
+      "monthChange": -5.983680870353581,
       "intraday": [
         {
           "label": "09:05",
-          "value": 1039.5
+          "value": 1031.5
         },
         {
           "label": "09:10",
-          "value": 1039.5
+          "value": 1031.5
         },
         {
           "label": "09:15",
-          "value": 1040.0
+          "value": 1034.0
         },
         {
           "label": "09:20",
-          "value": 1046.0
+          "value": 1034.5
         },
         {
           "label": "09:25",
-          "value": 1043.0
+          "value": 1035.5
         },
         {
           "label": "09:30",
-          "value": 1044.0
+          "value": 1033.5
         },
         {
           "label": "09:35",
-          "value": 1043.5
+          "value": 1032.0
         },
         {
           "label": "09:40",
-          "value": 1044.5
+          "value": 1032.5
         },
         {
           "label": "09:45",
-          "value": 1046.0
+          "value": 1033.0
         },
         {
           "label": "09:50",
-          "value": 1044.5
+          "value": 1033.0
         },
         {
           "label": "09:55",
-          "value": 1043.0
+          "value": 1036.5
         },
         {
           "label": "10:00",
-          "value": 1043.5
+          "value": 1035.5
         },
         {
           "label": "10:05",
-          "value": 1043.0
+          "value": 1036.0
         },
         {
           "label": "10:10",
-          "value": 1045.5
+          "value": 1034.5
         },
         {
           "label": "10:15",
-          "value": 1043.0
+          "value": 1035.5
         },
         {
           "label": "10:20",
-          "value": 1043.0
+          "value": 1036.0
         },
         {
           "label": "10:25",
-          "value": 1046.0
+          "value": 1035.5
         },
         {
           "label": "10:30",
-          "value": 1045.0
+          "value": 1035.5
         },
         {
           "label": "10:35",
-          "value": 1042.5
+          "value": 1036.5
         },
         {
           "label": "10:40",
-          "value": 1040.5
+          "value": 1036.5
         },
         {
           "label": "10:45",
-          "value": 1040.0
+          "value": 1036.0
         },
         {
           "label": "10:50",
-          "value": 1038.5
-        },
-        {
-          "label": "10:55",
           "value": 1037.0
         },
         {
+          "label": "10:55",
+          "value": 1039.0
+        },
+        {
           "label": "11:00",
-          "value": 1038.5
+          "value": 1040.0
         },
         {
           "label": "11:05",
-          "value": 1038.5
+          "value": 1041.5
         },
         {
           "label": "11:10",
-          "value": 1039.0
+          "value": 1041.0
         },
         {
           "label": "11:15",
-          "value": 1039.0
+          "value": 1041.5
         },
         {
           "label": "11:20",
-          "value": 1038.5
+          "value": 1041.5
         },
         {
           "label": "11:25",
-          "value": 1038.0
-        },
-        {
-          "label": "11:30",
-          "value": 1038.0
-        },
-        {
-          "label": "12:30",
           "value": 1042.5
         },
         {
+          "label": "11:30",
+          "value": 1042.5
+        },
+        {
+          "label": "12:30",
+          "value": 1039.5
+        },
+        {
           "label": "12:35",
-          "value": 1044.0
+          "value": 1039.0
         },
         {
           "label": "12:40",
-          "value": 1042.0
+          "value": 1038.0
         },
         {
           "label": "12:45",
-          "value": 1043.5
+          "value": 1038.5
         },
         {
           "label": "12:50",
-          "value": 1044.0
+          "value": 1040.0
         },
         {
           "label": "12:55",
-          "value": 1045.0
+          "value": 1041.5
         },
         {
           "label": "13:00",
-          "value": 1044.5
+          "value": 1041.0
         },
         {
           "label": "13:05",
-          "value": 1043.5
+          "value": 1042.0
         },
         {
           "label": "13:10",
-          "value": 1043.0
+          "value": 1041.0
         },
         {
           "label": "13:15",
-          "value": 1043.0
+          "value": 1041.5
         },
         {
           "label": "13:20",
-          "value": 1043.0
+          "value": 1039.5
         },
         {
           "label": "13:25",
-          "value": 1043.5
+          "value": 1039.5
         },
         {
           "label": "13:30",
-          "value": 1045.0
+          "value": 1038.0
         },
         {
           "label": "13:35",
-          "value": 1044.5
+          "value": 1038.0
         },
         {
           "label": "13:40",
-          "value": 1043.0
+          "value": 1037.5
         },
         {
           "label": "13:45",
-          "value": 1043.0
+          "value": 1037.5
         },
         {
           "label": "13:50",
-          "value": 1045.0
+          "value": 1037.5
         },
         {
           "label": "13:55",
-          "value": 1044.5
+          "value": 1037.5
         },
         {
           "label": "14:00",
-          "value": 1045.0
+          "value": 1039.0
         },
         {
           "label": "14:05",
-          "value": 1045.0
+          "value": 1039.0
         },
         {
           "label": "14:10",
-          "value": 1046.5
+          "value": 1039.0
         },
         {
           "label": "14:15",
-          "value": 1046.5
+          "value": 1039.0
         },
         {
           "label": "14:20",
-          "value": 1047.0
+          "value": 1039.0
         },
         {
           "label": "14:25",
-          "value": 1046.5
+          "value": 1039.0
         },
         {
           "label": "14:30",
-          "value": 1046.0
+          "value": 1039.5
         },
         {
           "label": "14:35",
-          "value": 1045.5
+          "value": 1040.0
         },
         {
           "label": "14:40",
-          "value": 1045.5
+          "value": 1040.0
         },
         {
           "label": "14:45",
-          "value": 1045.5
+          "value": 1039.5
         },
         {
           "label": "14:50",
-          "value": 1047.0
+          "value": 1039.0
         },
         {
           "label": "14:55",
-          "value": 1046.5
+          "value": 1040.0
         },
         {
           "label": "15:00",
-          "value": 1045.5
+          "value": 1037.5
         },
         {
           "label": "15:05",
-          "value": 1045.0
+          "value": 1036.0
         },
         {
           "label": "15:10",
-          "value": 1045.0
+          "value": 1036.0
         },
         {
           "label": "15:15",
-          "value": 1046.0
+          "value": 1034.0
         },
         {
           "label": "15:20",
-          "value": 1046.5
+          "value": 1034.0
         },
         {
           "label": "15:30",
-          "value": 1044.0
+          "value": 1037.0
         }
       ],
       "week": [
-        {
-          "label": "12/01",
-          "value": 1101.0
-        },
-        {
-          "label": "12/02",
-          "value": 1063.5
-        },
         {
           "label": "12/03",
           "value": 1039.0
@@ -329,6 +321,14 @@
         {
           "label": "12/07",
           "value": 1053.0
+        },
+        {
+          "label": "12/08",
+          "value": 1044.0
+        },
+        {
+          "label": "12/09",
+          "value": 1037.0
         }
       ],
       "month": [
@@ -411,6 +411,14 @@
         {
           "label": "12/07",
           "value": 1053.0
+        },
+        {
+          "label": "12/08",
+          "value": 1044.0
+        },
+        {
+          "label": "12/09",
+          "value": 1037.0
         }
       ],
       "news": [
@@ -431,294 +439,282 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 593.3,
-      "previousClose": 595.5,
-      "value": 118660.0,
-      "deltaYen": -440.0,
-      "change": -0.3694394974023907,
-      "unrealizedYen": 260.0,
-      "unrealizedPercent": 0.21959253259607264,
-      "weekChange": -2.9181649334235282,
-      "monthChange": 1.9517248571405243,
+      "price": 589.3,
+      "previousClose": 593.3,
+      "value": 117860.0,
+      "deltaYen": -800.0,
+      "change": -0.6741972369848637,
+      "unrealizedYen": -540.0,
+      "unrealizedPercent": -0.456083143079603,
+      "weekChange": -2.578944617534895,
+      "monthChange": 0.8902606444752603,
       "intraday": [
         {
           "label": "09:05",
-          "value": 598.2
+          "value": 592.5
         },
         {
           "label": "09:10",
-          "value": 597.2
+          "value": 592.1
         },
         {
           "label": "09:15",
-          "value": 596.3
+          "value": 594.5
         },
         {
           "label": "09:20",
-          "value": 596.4
-        },
-        {
-          "label": "09:25",
-          "value": 595.2
-        },
-        {
-          "label": "09:30",
-          "value": 596.5
-        },
-        {
-          "label": "09:35",
-          "value": 595.9
-        },
-        {
-          "label": "09:40",
-          "value": 596.2
-        },
-        {
-          "label": "09:45",
-          "value": 597.4
-        },
-        {
-          "label": "09:50",
-          "value": 596.9
-        },
-        {
-          "label": "09:55",
-          "value": 596.4
-        },
-        {
-          "label": "10:00",
-          "value": 598.6
-        },
-        {
-          "label": "10:05",
-          "value": 598.1
-        },
-        {
-          "label": "10:10",
-          "value": 597.6
-        },
-        {
-          "label": "10:15",
-          "value": 597.7
-        },
-        {
-          "label": "10:20",
-          "value": 598.1
-        },
-        {
-          "label": "10:25",
-          "value": 598.5
-        },
-        {
-          "label": "10:30",
-          "value": 599.4
-        },
-        {
-          "label": "10:35",
-          "value": 599.2
-        },
-        {
-          "label": "10:40",
-          "value": 598.1
-        },
-        {
-          "label": "10:45",
-          "value": 596.9
-        },
-        {
-          "label": "10:50",
-          "value": 596.7
-        },
-        {
-          "label": "10:55",
-          "value": 596.8
-        },
-        {
-          "label": "11:00",
-          "value": 597.0
-        },
-        {
-          "label": "11:05",
-          "value": 596.4
-        },
-        {
-          "label": "11:10",
-          "value": 596.0
-        },
-        {
-          "label": "11:15",
-          "value": 596.5
-        },
-        {
-          "label": "11:20",
-          "value": 596.6
-        },
-        {
-          "label": "11:25",
-          "value": 596.4
-        },
-        {
-          "label": "11:30",
-          "value": 596.7
-        },
-        {
-          "label": "12:30",
-          "value": 596.3
-        },
-        {
-          "label": "12:35",
-          "value": 596.4
-        },
-        {
-          "label": "12:40",
-          "value": 595.9
-        },
-        {
-          "label": "12:45",
-          "value": 595.9
-        },
-        {
-          "label": "12:50",
-          "value": 596.0
-        },
-        {
-          "label": "12:55",
-          "value": 596.7
-        },
-        {
-          "label": "13:00",
-          "value": 596.9
-        },
-        {
-          "label": "13:05",
-          "value": 596.8
-        },
-        {
-          "label": "13:10",
-          "value": 596.9
-        },
-        {
-          "label": "13:15",
-          "value": 596.0
-        },
-        {
-          "label": "13:20",
-          "value": 595.3
-        },
-        {
-          "label": "13:25",
-          "value": 595.4
-        },
-        {
-          "label": "13:30",
-          "value": 595.3
-        },
-        {
-          "label": "13:35",
-          "value": 595.4
-        },
-        {
-          "label": "13:40",
-          "value": 595.6
-        },
-        {
-          "label": "13:45",
           "value": 595.1
         },
         {
-          "label": "13:50",
-          "value": 596.2
+          "label": "09:25",
+          "value": 594.0
         },
         {
-          "label": "13:55",
-          "value": 596.1
+          "label": "09:30",
+          "value": 593.3
         },
         {
-          "label": "14:00",
-          "value": 596.2
+          "label": "09:35",
+          "value": 592.4
         },
         {
-          "label": "14:05",
-          "value": 596.5
+          "label": "09:40",
+          "value": 593.3
         },
         {
-          "label": "14:10",
-          "value": 596.9
-        },
-        {
-          "label": "14:15",
-          "value": 596.8
-        },
-        {
-          "label": "14:20",
-          "value": 596.5
-        },
-        {
-          "label": "14:25",
-          "value": 596.1
-        },
-        {
-          "label": "14:30",
-          "value": 595.5
-        },
-        {
-          "label": "14:35",
-          "value": 595.6
-        },
-        {
-          "label": "14:40",
-          "value": 595.9
-        },
-        {
-          "label": "14:45",
-          "value": 595.7
-        },
-        {
-          "label": "14:50",
-          "value": 595.5
-        },
-        {
-          "label": "14:55",
-          "value": 594.7
-        },
-        {
-          "label": "15:00",
-          "value": 593.4
-        },
-        {
-          "label": "15:05",
+          "label": "09:45",
           "value": 593.8
         },
         {
-          "label": "15:10",
+          "label": "09:50",
+          "value": 593.7
+        },
+        {
+          "label": "09:55",
           "value": 593.8
         },
         {
-          "label": "15:15",
-          "value": 593.4
-        },
-        {
-          "label": "15:20",
+          "label": "10:00",
           "value": 593.2
         },
         {
-          "label": "15:25",
-          "value": 593.3
+          "label": "10:05",
+          "value": 591.9
+        },
+        {
+          "label": "10:10",
+          "value": 590.8
+        },
+        {
+          "label": "10:15",
+          "value": 590.9
+        },
+        {
+          "label": "10:20",
+          "value": 591.1
+        },
+        {
+          "label": "10:25",
+          "value": 590.1
+        },
+        {
+          "label": "10:30",
+          "value": 590.3
+        },
+        {
+          "label": "10:35",
+          "value": 589.9
+        },
+        {
+          "label": "10:40",
+          "value": 588.6
+        },
+        {
+          "label": "10:45",
+          "value": 587.8
+        },
+        {
+          "label": "10:50",
+          "value": 587.8
+        },
+        {
+          "label": "10:55",
+          "value": 588.1
+        },
+        {
+          "label": "11:00",
+          "value": 588.6
+        },
+        {
+          "label": "11:05",
+          "value": 590.0
+        },
+        {
+          "label": "11:10",
+          "value": 589.4
+        },
+        {
+          "label": "11:15",
+          "value": 589.7
+        },
+        {
+          "label": "11:20",
+          "value": 590.4
+        },
+        {
+          "label": "11:25",
+          "value": 591.0
+        },
+        {
+          "label": "11:30",
+          "value": 590.6
+        },
+        {
+          "label": "12:30",
+          "value": 589.2
+        },
+        {
+          "label": "12:35",
+          "value": 589.8
+        },
+        {
+          "label": "12:40",
+          "value": 589.9
+        },
+        {
+          "label": "12:45",
+          "value": 589.8
+        },
+        {
+          "label": "12:50",
+          "value": 589.8
+        },
+        {
+          "label": "12:55",
+          "value": 590.1
+        },
+        {
+          "label": "13:00",
+          "value": 589.9
+        },
+        {
+          "label": "13:05",
+          "value": 590.3
+        },
+        {
+          "label": "13:10",
+          "value": 589.6
+        },
+        {
+          "label": "13:15",
+          "value": 589.9
+        },
+        {
+          "label": "13:20",
+          "value": 589.5
+        },
+        {
+          "label": "13:25",
+          "value": 589.4
+        },
+        {
+          "label": "13:30",
+          "value": 589.0
+        },
+        {
+          "label": "13:35",
+          "value": 589.0
+        },
+        {
+          "label": "13:40",
+          "value": 588.9
+        },
+        {
+          "label": "13:45",
+          "value": 588.9
+        },
+        {
+          "label": "13:50",
+          "value": 588.9
+        },
+        {
+          "label": "13:55",
+          "value": 588.8
+        },
+        {
+          "label": "14:00",
+          "value": 588.5
+        },
+        {
+          "label": "14:05",
+          "value": 589.3
+        },
+        {
+          "label": "14:10",
+          "value": 589.6
+        },
+        {
+          "label": "14:15",
+          "value": 590.0
+        },
+        {
+          "label": "14:20",
+          "value": 589.5
+        },
+        {
+          "label": "14:25",
+          "value": 589.7
+        },
+        {
+          "label": "14:30",
+          "value": 589.5
+        },
+        {
+          "label": "14:35",
+          "value": 589.8
+        },
+        {
+          "label": "14:40",
+          "value": 589.6
+        },
+        {
+          "label": "14:45",
+          "value": 589.5
+        },
+        {
+          "label": "14:50",
+          "value": 589.1
+        },
+        {
+          "label": "14:55",
+          "value": 589.5
+        },
+        {
+          "label": "15:00",
+          "value": 589.5
+        },
+        {
+          "label": "15:05",
+          "value": 589.1
+        },
+        {
+          "label": "15:10",
+          "value": 589.1
+        },
+        {
+          "label": "15:15",
+          "value": 588.9
+        },
+        {
+          "label": "15:20",
+          "value": 588.4
         },
         {
           "label": "15:30",
-          "value": 593.3
+          "value": 589.3
         }
       ],
       "week": [
-        {
-          "label": "12/01",
-          "value": 613.4
-        },
-        {
-          "label": "12/02",
-          "value": 597.8
-        },
         {
           "label": "12/03",
           "value": 604.9
@@ -730,6 +726,14 @@
         {
           "label": "12/07",
           "value": 595.5
+        },
+        {
+          "label": "12/08",
+          "value": 593.3
+        },
+        {
+          "label": "12/09",
+          "value": 589.3
         }
       ],
       "month": [
@@ -812,15 +816,23 @@
         {
           "label": "12/07",
           "value": 595.5
+        },
+        {
+          "label": "12/08",
+          "value": 593.3
+        },
+        {
+          "label": "12/09",
+          "value": 589.3
         }
       ],
       "news": [
         {
-          "title": "5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース",
-          "description": "5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド）",
-          "source": "Yahoo!ニュース",
-          "date": "2026/12/06",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbmVkblRmU3BKeHZzX0pPSm1qb0NiN0s4ZWlGSWtHMWgxdUhMYWVVekRXQXVuSjBPdEY0Yl9hWFNuM0huY2I2QnFPaUtWeHYwU2Z4QlYwdGcyVEFCbFYyYTRhZ293N2NRcGVjVjhJeFFETmE3QW5NV2RkU1RjZTQ?oc=5"
+          "title": "東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "description": "東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL",
+          "source": "日本経済新聞",
+          "date": "2026/12/09",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcEJRZnZadnNaclNnRzVrVXNNdURzdExoVXZQZU01TVJqQ2ZYNEh2VnZ0Q090N3laRkU1OURqQ2VDNXBlclRfaXlWS09vSTZqb3E2T3hsVXFYTWt2WERwbmo3QXlsZUwtZUc1bEpIcXRpenpXZzFHN2RZaWhHRUthLW41bzZqdzlMS3pwaE1oX3FSeVEtbG1JVExSUjBJb2Y3bDFDNnFjVUNnemVoWFd2WXo2dEtqLUVqeHdqS09fdjN5OUp0YTA3MnVJM2s?oc=5"
         }
       ]
     },
@@ -832,290 +844,282 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 231.8,
-      "previousClose": 234.7,
-      "value": 115900.0,
-      "deltaYen": -1450.0,
-      "change": -1.2356186400691027,
-      "unrealizedYen": -22600.0,
-      "unrealizedPercent": -16.3176884289683,
-      "weekChange": -13.009633963238198,
-      "monthChange": -15.878137294536854,
+      "price": 237.9,
+      "previousClose": 231.8,
+      "value": 118950.0,
+      "deltaYen": 3050.0,
+      "change": 2.631576314272799,
+      "unrealizedYen": -19550.0,
+      "unrealizedPercent": -14.115525669139215,
+      "weekChange": -5.595240517268108,
+      "monthChange": -14.73118498333893,
       "intraday": [
         {
           "label": "09:05",
-          "value": 230.1
+          "value": 228.4
         },
         {
           "label": "09:10",
-          "value": 229.3
+          "value": 227.7
         },
         {
           "label": "09:15",
-          "value": 230.4
+          "value": 227.0
         },
         {
           "label": "09:20",
-          "value": 231.1
+          "value": 227.2
         },
         {
           "label": "09:25",
-          "value": 230.9
+          "value": 227.6
         },
         {
           "label": "09:30",
-          "value": 231.1
+          "value": 227.2
         },
         {
           "label": "09:35",
-          "value": 231.1
+          "value": 227.3
         },
         {
           "label": "09:40",
-          "value": 232.1
+          "value": 227.5
         },
         {
           "label": "09:45",
-          "value": 232.4
+          "value": 227.8
         },
         {
           "label": "09:50",
-          "value": 232.1
+          "value": 227.6
         },
         {
           "label": "09:55",
-          "value": 232.1
+          "value": 230.0
         },
         {
           "label": "10:00",
-          "value": 232.1
+          "value": 229.9
         },
         {
           "label": "10:05",
-          "value": 232.2
+          "value": 229.4
         },
         {
           "label": "10:10",
-          "value": 232.5
+          "value": 229.6
         },
         {
           "label": "10:15",
-          "value": 231.9
+          "value": 230.0
         },
         {
           "label": "10:20",
-          "value": 232.0
+          "value": 229.5
         },
         {
           "label": "10:25",
-          "value": 232.7
+          "value": 229.3
         },
         {
           "label": "10:30",
-          "value": 232.2
+          "value": 229.4
         },
         {
           "label": "10:35",
-          "value": 231.8
+          "value": 229.7
         },
         {
           "label": "10:40",
-          "value": 231.1
+          "value": 229.5
         },
         {
           "label": "10:45",
-          "value": 231.1
+          "value": 229.9
         },
         {
           "label": "10:50",
-          "value": 230.8
+          "value": 230.1
         },
         {
           "label": "10:55",
-          "value": 230.3
-        },
-        {
-          "label": "11:00",
-          "value": 230.4
-        },
-        {
-          "label": "11:05",
           "value": 230.6
         },
         {
+          "label": "11:00",
+          "value": 231.4
+        },
+        {
+          "label": "11:05",
+          "value": 231.8
+        },
+        {
           "label": "11:10",
-          "value": 231.0
+          "value": 231.8
         },
         {
           "label": "11:15",
-          "value": 231.3
+          "value": 231.8
         },
         {
           "label": "11:20",
-          "value": 231.2
+          "value": 232.2
         },
         {
           "label": "11:25",
-          "value": 230.9
+          "value": 232.5
         },
         {
           "label": "11:30",
-          "value": 230.9
+          "value": 232.4
         },
         {
           "label": "12:30",
-          "value": 233.2
+          "value": 232.2
         },
         {
           "label": "12:35",
-          "value": 232.6
+          "value": 232.7
         },
         {
           "label": "12:40",
-          "value": 232.4
+          "value": 232.2
         },
         {
           "label": "12:45",
-          "value": 232.4
+          "value": 232.2
         },
         {
           "label": "12:50",
-          "value": 232.8
+          "value": 233.6
         },
         {
           "label": "12:55",
-          "value": 233.0
+          "value": 234.0
         },
         {
           "label": "13:00",
-          "value": 232.9
+          "value": 233.8
         },
         {
           "label": "13:05",
-          "value": 232.1
+          "value": 234.6
         },
         {
           "label": "13:10",
-          "value": 231.9
+          "value": 235.1
         },
         {
           "label": "13:15",
-          "value": 232.4
+          "value": 235.1
         },
         {
           "label": "13:20",
-          "value": 232.2
+          "value": 235.3
         },
         {
           "label": "13:25",
-          "value": 232.3
+          "value": 235.2
         },
         {
           "label": "13:30",
-          "value": 232.6
+          "value": 235.1
         },
         {
           "label": "13:35",
-          "value": 232.7
+          "value": 235.1
         },
         {
           "label": "13:40",
-          "value": 232.2
+          "value": 235.0
         },
         {
           "label": "13:45",
-          "value": 232.5
+          "value": 235.0
         },
         {
           "label": "13:50",
-          "value": 232.7
+          "value": 234.8
         },
         {
           "label": "13:55",
-          "value": 232.8
+          "value": 234.8
         },
         {
           "label": "14:00",
-          "value": 232.8
+          "value": 235.7
         },
         {
           "label": "14:05",
-          "value": 232.5
+          "value": 235.3
         },
         {
           "label": "14:10",
-          "value": 232.6
+          "value": 235.7
         },
         {
           "label": "14:15",
-          "value": 232.6
+          "value": 235.7
         },
         {
           "label": "14:20",
-          "value": 232.4
+          "value": 235.8
         },
         {
           "label": "14:25",
-          "value": 232.3
+          "value": 235.7
         },
         {
           "label": "14:30",
-          "value": 232.2
+          "value": 237.3
         },
         {
           "label": "14:35",
-          "value": 232.1
+          "value": 237.6
         },
         {
           "label": "14:40",
-          "value": 231.9
+          "value": 237.7
         },
         {
           "label": "14:45",
-          "value": 232.0
+          "value": 237.7
         },
         {
           "label": "14:50",
-          "value": 232.6
+          "value": 237.9
         },
         {
           "label": "14:55",
-          "value": 232.5
+          "value": 238.1
         },
         {
           "label": "15:00",
-          "value": 232.5
+          "value": 237.7
         },
         {
           "label": "15:05",
-          "value": 232.4
+          "value": 237.3
         },
         {
           "label": "15:10",
-          "value": 232.2
+          "value": 237.6
         },
         {
           "label": "15:15",
-          "value": 232.4
+          "value": 237.0
         },
         {
           "label": "15:20",
-          "value": 232.1
+          "value": 237.2
         },
         {
           "label": "15:30",
-          "value": 231.8
+          "value": 237.9
         }
       ],
       "week": [
-        {
-          "label": "12/01",
-          "value": 269.8
-        },
-        {
-          "label": "12/02",
-          "value": 248.3
-        },
         {
           "label": "12/03",
           "value": 252.0
@@ -1127,6 +1131,14 @@
         {
           "label": "12/07",
           "value": 234.7
+        },
+        {
+          "label": "12/08",
+          "value": 231.8
+        },
+        {
+          "label": "12/09",
+          "value": 237.9
         }
       ],
       "month": [
@@ -1209,15 +1221,23 @@
         {
           "label": "12/07",
           "value": 234.7
+        },
+        {
+          "label": "12/08",
+          "value": 231.8
+        },
+        {
+          "label": "12/09",
+          "value": 237.9
         }
       ],
       "news": [
         {
-          "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価270円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価270円に引下げ（日系大手証券）(アイフィス株予報)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/08",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2pTWXVsODFhYnhGMGlCZ1otSzF5SE5xT1pkQ2g3YXlUcDQwSDg1QnU4bEpvSGZNX3lFbDVqb2NhNFV2UDE3dkVnRzdOTUlZYlViblJTVkNiUGtSNjJ5YlczYWhqMzRsMW9EWHFsNUd4TUg3SElmeEJSWlIybmZTNTQ4N2ZOdDA?oc=5"
+          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
+          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
+          "source": "Car Watch",
+          "date": "2026/11/11",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
         }
       ]
     },
@@ -1229,71 +1249,71 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 173.4,
-      "previousClose": 173.2,
-      "value": 156059.99,
-      "deltaYen": 179.99,
-      "change": 0.11546991713879962,
-      "unrealizedYen": 8819.99,
-      "unrealizedPercent": 5.990216318144483,
-      "weekChange": 2.7893156962861543,
-      "monthChange": 4.842615101564696,
+      "price": 175.7,
+      "previousClose": 173.4,
+      "value": 158130.0,
+      "deltaYen": 2070.0,
+      "change": 1.3264111581558158,
+      "unrealizedYen": 10890.0,
+      "unrealizedPercent": 7.396086154182266,
+      "weekChange": 3.596692585614303,
+      "monthChange": 6.35593232080367,
       "intraday": [
         {
           "label": "09:05",
-          "value": 174.0
-        },
-        {
-          "label": "09:10",
-          "value": 174.4
-        },
-        {
-          "label": "09:15",
-          "value": 174.6
-        },
-        {
-          "label": "09:20",
-          "value": 174.5
-        },
-        {
-          "label": "09:25",
-          "value": 174.0
-        },
-        {
-          "label": "09:30",
-          "value": 174.4
-        },
-        {
-          "label": "09:35",
-          "value": 174.5
-        },
-        {
-          "label": "09:40",
-          "value": 174.8
-        },
-        {
-          "label": "09:45",
-          "value": 174.5
-        },
-        {
-          "label": "09:50",
           "value": 174.9
         },
         {
+          "label": "09:10",
+          "value": 174.6
+        },
+        {
+          "label": "09:15",
+          "value": 174.7
+        },
+        {
+          "label": "09:20",
+          "value": 174.7
+        },
+        {
+          "label": "09:25",
+          "value": 174.6
+        },
+        {
+          "label": "09:30",
+          "value": 174.8
+        },
+        {
+          "label": "09:35",
+          "value": 174.9
+        },
+        {
+          "label": "09:40",
+          "value": 175.2
+        },
+        {
+          "label": "09:45",
+          "value": 175.5
+        },
+        {
+          "label": "09:50",
+          "value": 175.5
+        },
+        {
           "label": "09:55",
-          "value": 175.3
+          "value": 175.5
         },
         {
           "label": "10:00",
-          "value": 175.9
+          "value": 175.5
         },
         {
           "label": "10:05",
-          "value": 176.2
+          "value": 175.4
         },
         {
           "label": "10:10",
-          "value": 175.8
+          "value": 175.5
         },
         {
           "label": "10:15",
@@ -1301,23 +1321,23 @@
         },
         {
           "label": "10:20",
-          "value": 175.8
+          "value": 175.6
         },
         {
           "label": "10:25",
-          "value": 175.9
+          "value": 175.6
         },
         {
           "label": "10:30",
-          "value": 176.0
+          "value": 175.6
         },
         {
           "label": "10:35",
-          "value": 175.8
+          "value": 175.6
         },
         {
           "label": "10:40",
-          "value": 175.6
+          "value": 175.2
         },
         {
           "label": "10:45",
@@ -1333,186 +1353,178 @@
         },
         {
           "label": "11:00",
-          "value": 175.1
+          "value": 175.3
         },
         {
           "label": "11:05",
-          "value": 174.6
+          "value": 175.6
         },
         {
           "label": "11:10",
-          "value": 174.9
+          "value": 175.4
         },
         {
           "label": "11:15",
-          "value": 175.1
+          "value": 175.5
         },
         {
           "label": "11:20",
-          "value": 175.0
+          "value": 175.5
         },
         {
           "label": "11:25",
-          "value": 174.8
+          "value": 175.6
         },
         {
           "label": "11:30",
-          "value": 174.9
+          "value": 175.5
         },
         {
           "label": "12:30",
-          "value": 174.5
+          "value": 176.1
         },
         {
           "label": "12:35",
-          "value": 174.5
+          "value": 176.0
         },
         {
           "label": "12:40",
-          "value": 173.9
+          "value": 176.0
         },
         {
           "label": "12:45",
-          "value": 173.9
+          "value": 176.3
         },
         {
           "label": "12:50",
-          "value": 174.1
+          "value": 176.0
         },
         {
           "label": "12:55",
-          "value": 174.1
+          "value": 176.1
         },
         {
           "label": "13:00",
-          "value": 174.0
+          "value": 176.0
         },
         {
           "label": "13:05",
-          "value": 173.8
+          "value": 176.0
         },
         {
           "label": "13:10",
-          "value": 173.9
+          "value": 176.0
         },
         {
           "label": "13:15",
-          "value": 173.5
+          "value": 176.2
         },
         {
           "label": "13:20",
-          "value": 173.5
+          "value": 176.2
         },
         {
           "label": "13:25",
-          "value": 173.4
+          "value": 176.3
         },
         {
           "label": "13:30",
-          "value": 173.5
+          "value": 176.2
         },
         {
           "label": "13:35",
-          "value": 173.6
+          "value": 176.4
         },
         {
           "label": "13:40",
-          "value": 173.4
+          "value": 176.2
         },
         {
           "label": "13:45",
-          "value": 173.3
+          "value": 176.3
         },
         {
           "label": "13:50",
-          "value": 173.6
+          "value": 176.2
         },
         {
           "label": "13:55",
-          "value": 173.3
+          "value": 176.4
         },
         {
           "label": "14:00",
-          "value": 173.4
+          "value": 176.3
         },
         {
           "label": "14:05",
-          "value": 173.5
+          "value": 176.3
         },
         {
           "label": "14:10",
-          "value": 173.6
+          "value": 176.4
         },
         {
           "label": "14:15",
-          "value": 173.7
+          "value": 176.4
         },
         {
           "label": "14:20",
-          "value": 173.9
+          "value": 176.5
         },
         {
           "label": "14:25",
-          "value": 173.7
+          "value": 176.5
         },
         {
           "label": "14:30",
-          "value": 173.4
+          "value": 176.3
         },
         {
           "label": "14:35",
-          "value": 173.5
+          "value": 176.3
         },
         {
           "label": "14:40",
-          "value": 173.6
+          "value": 176.2
         },
         {
           "label": "14:45",
-          "value": 173.4
+          "value": 176.2
         },
         {
           "label": "14:50",
-          "value": 173.5
+          "value": 176.1
         },
         {
           "label": "14:55",
-          "value": 173.4
+          "value": 176.1
         },
         {
           "label": "15:00",
-          "value": 173.4
+          "value": 176.0
         },
         {
           "label": "15:05",
-          "value": 173.4
+          "value": 175.8
         },
         {
           "label": "15:10",
-          "value": 173.5
+          "value": 175.9
         },
         {
           "label": "15:15",
-          "value": 173.6
+          "value": 175.7
         },
         {
           "label": "15:20",
-          "value": 173.6
+          "value": 175.7
         },
         {
           "label": "15:30",
-          "value": 173.4
+          "value": 175.7
         }
       ],
       "week": [
-        {
-          "label": "12/01",
-          "value": 168.5
-        },
-        {
-          "label": "12/02",
-          "value": 167.8
-        },
         {
           "label": "12/03",
           "value": 169.6
@@ -1524,6 +1536,14 @@
         {
           "label": "12/07",
           "value": 173.2
+        },
+        {
+          "label": "12/08",
+          "value": 173.4
+        },
+        {
+          "label": "12/09",
+          "value": 175.7
         }
       ],
       "month": [
@@ -1606,15 +1626,23 @@
         {
           "label": "12/07",
           "value": 173.2
+        },
+        {
+          "label": "12/08",
+          "value": 173.4
+        },
+        {
+          "label": "12/09",
+          "value": 175.7
         }
       ],
       "news": [
         {
-          "title": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース) - Yahoo!ファイナンス",
-          "description": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/08",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXZXMm9BMGpRblBqdC1KME00VFFwZ05hV0NPdG1rMHE2VEJqRVEwb25xU3l6dEVqcEtyYzR2RFIwZjA3OUNZLXM3Tml1dEZReWFHYi1oTHdIbkRSSVZtblRLc1pkT0ZCcTN1S2wwRXExRC1BRVZyVVNPNlVBZHZfaGJwYUFYelk?oc=5"
+          "title": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "description": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
+          "source": "日本経済新聞",
+          "date": "2026/11/04",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hd2gweVp2ZnNBeHZkUXFSS0VLN3pfWjZkVUdXUXEzTEIzMGd0X2FCbTExRU5ub3lHTS1TeF9SNlhUUXljaG9ndmQycGxIbnVhR1BUM1hiZ2dxYk5HTVpsQ0dEaHVXcVhDSVE?oc=5"
         }
       ]
     },
