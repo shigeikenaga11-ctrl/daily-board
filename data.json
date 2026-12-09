@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/09 22:54",
+  "updated_at": "2026/12/10 02:11",
   "weather": {
     "text": "雪",
-    "max": -0.3,
-    "min": -7.2,
-    "rain": 99
+    "max": -4.3,
+    "min": -11.5,
+    "rain": 39
   },
   "summary": {
     "label": "日本株評価額",
@@ -41,8 +41,8 @@
       "change": -0.6704980842911823,
       "unrealizedYen": -10050.0,
       "unrealizedPercent": -8.835164835164836,
-      "weekChange": -0.19249278152069227,
-      "monthChange": -5.983680870353581,
+      "weekChange": -1.833568406205921,
+      "monthChange": -5.349048050770621,
       "intraday": [
         {
           "label": "09:05",
@@ -311,6 +311,10 @@
       ],
       "week": [
         {
+          "label": "12/02",
+          "value": 1063.5
+        },
+        {
           "label": "12/03",
           "value": 1039.0
         },
@@ -325,10 +329,6 @@
         {
           "label": "12/08",
           "value": 1044.0
-        },
-        {
-          "label": "12/09",
-          "value": 1037.0
         }
       ],
       "month": [
@@ -415,10 +415,6 @@
         {
           "label": "12/08",
           "value": 1044.0
-        },
-        {
-          "label": "12/09",
-          "value": 1037.0
         }
       ],
       "news": [
@@ -446,8 +442,8 @@
       "change": -0.6741972369848637,
       "unrealizedYen": -540.0,
       "unrealizedPercent": -0.456083143079603,
-      "weekChange": -2.578944617534895,
-      "monthChange": 0.8902606444752603,
+      "weekChange": -0.7527601358129243,
+      "monthChange": 1.5750749172352307,
       "intraday": [
         {
           "label": "09:05",
@@ -716,6 +712,10 @@
       ],
       "week": [
         {
+          "label": "12/02",
+          "value": 597.8
+        },
+        {
           "label": "12/03",
           "value": 604.9
         },
@@ -730,10 +730,6 @@
         {
           "label": "12/08",
           "value": 593.3
-        },
-        {
-          "label": "12/09",
-          "value": 589.3
         }
       ],
       "month": [
@@ -820,10 +816,6 @@
         {
           "label": "12/08",
           "value": 593.3
-        },
-        {
-          "label": "12/09",
-          "value": 589.3
         }
       ],
       "news": [
@@ -851,8 +843,8 @@
       "change": 2.631576314272799,
       "unrealizedYen": -19550.0,
       "unrealizedPercent": -14.115525669139215,
-      "weekChange": -5.595240517268108,
-      "monthChange": -14.73118498333893,
+      "weekChange": -6.645187191786139,
+      "monthChange": -16.917561630194335,
       "intraday": [
         {
           "label": "09:05",
@@ -1121,6 +1113,10 @@
       ],
       "week": [
         {
+          "label": "12/02",
+          "value": 248.3
+        },
+        {
           "label": "12/03",
           "value": 252.0
         },
@@ -1135,10 +1131,6 @@
         {
           "label": "12/08",
           "value": 231.8
-        },
-        {
-          "label": "12/09",
-          "value": 237.9
         }
       ],
       "month": [
@@ -1225,10 +1217,6 @@
         {
           "label": "12/08",
           "value": 231.8
-        },
-        {
-          "label": "12/09",
-          "value": 237.9
         }
       ],
       "news": [
@@ -1256,8 +1244,8 @@
       "change": 1.3264111581558158,
       "unrealizedYen": 10890.0,
       "unrealizedPercent": 7.396086154182266,
-      "weekChange": 3.596692585614303,
-      "monthChange": 6.35593232080367,
+      "weekChange": 3.3373008002861804,
+      "monthChange": 4.963678631792767,
       "intraday": [
         {
           "label": "09:05",
@@ -1526,6 +1514,10 @@
       ],
       "week": [
         {
+          "label": "12/02",
+          "value": 167.8
+        },
+        {
           "label": "12/03",
           "value": 169.6
         },
@@ -1540,10 +1532,6 @@
         {
           "label": "12/08",
           "value": 173.4
-        },
-        {
-          "label": "12/09",
-          "value": 175.7
         }
       ],
       "month": [
@@ -1630,19 +1618,15 @@
         {
           "label": "12/08",
           "value": 173.4
-        },
-        {
-          "label": "12/09",
-          "value": 175.7
         }
       ],
       "news": [
         {
-          "title": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "description": "ＮＴＴ[9432]：2026年度 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
-          "source": "日本経済新聞",
-          "date": "2026/11/04",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hd2gweVp2ZnNBeHZkUXFSS0VLN3pfWjZkVUdXUXEzTEIzMGd0X2FCbTExRU5ub3lHTS1TeF9SNlhUUXljaG9ndmQycGxIbnVhR1BUM1hiZ2dxYk5HTVpsQ0dEaHVXcVhDSVE?oc=5"
+          "title": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース) - Yahoo!ファイナンス",
+          "description": "寄前【成行注文】買い越しランキング ミネベア、ＮＴＴ、アドテスト [08:36](株探ニュース)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/08",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXZXMm9BMGpRblBqdC1KME00VFFwZ05hV0NPdG1rMHE2VEJqRVEwb25xU3l6dEVqcEtyYzR2RFIwZjA3OUNZLXM3Tml1dEZReWFHYi1oTHdIbkRSSVZtblRLc1pkT0ZCcTN1S2wwRXExRC1BRVZyVVNPNlVBZHZfaGJwYUFYelk?oc=5"
         }
       ]
     },
