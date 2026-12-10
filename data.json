@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/11 03:44",
+  "updated_at": "2026/12/11 04:55",
   "weather": {
     "text": "雪",
-    "max": -2.9,
-    "min": -11.2,
+    "max": -1.8,
+    "min": -11.8,
     "rain": 51
   },
   "summary": {
@@ -419,11 +419,11 @@
       ],
       "news": [
         {
-          "title": "関税､原料高､中国勢…逆風下のマツダ･毛籠勝弘社長が語る｢原価を構造的に下げる｣経営 国内生産70万台以上の真意 - 東洋経済オンライン",
-          "description": "関税､原料高､中国勢…逆風下のマツダ･毛籠勝弘社長が語る｢原価を構造的に下げる｣経営 国内生産70万台以上の真意",
-          "source": "東洋経済オンライン",
-          "date": "2026/12/10",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04Zi1xem8xUnFxdWo2bjFFMGkzQUNEUTlDYXNqT2dwZUFtb1BKZHhzNkU2eWRWZGI3U29yM3JOVmhqekVfZEZuYjVvZ0trSndOYVYxeFk3WWt4eEtxRFBB?oc=5"
+          "title": "マツダ、2027年3月期 第1四半期決算は売上高で過去最高の1兆2857億円を記録 営業利益と当期純利益も黒字転換 - Car Watch",
+          "description": "マツダ、2027年3月期 第1四半期決算は売上高で過去最高の1兆2857億円を記録 営業利益と当期純利益も黒字転換",
+          "source": "Car Watch",
+          "date": "2026/08/04",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GMjRtYVVycmV0VG90OW9HLXBNNlBCLTBXU0pRUnNkTllXSkg5b3JJd25waGRSTHpSMVVNb0hxbEdzOHlxUGZVazlLS2xTckRjY1pLZW5xaDB5aFE1eEprTTFYOXE?oc=5"
         }
       ]
     },
