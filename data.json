@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/12 06:07",
+  "updated_at": "2026/12/12 07:17",
   "weather": {
-    "text": "雪",
-    "max": 0.2,
-    "min": -9.4,
-    "rain": 55
+    "text": "取得できません",
+    "max": null,
+    "min": null,
+    "rain": null
   },
   "summary": {
     "label": "日本株評価額",
@@ -41,8 +41,8 @@
       "change": -1.3786312161496839,
       "unrealizedYen": -13600.0,
       "unrealizedPercent": -11.956043956043956,
-      "weekChange": -1.8366360560657324,
-      "monthChange": -11.19370354175776,
+      "weekChange": -4.890788224121556,
+      "monthChange": -12.418014866637517,
       "intraday": [
         {
           "label": "09:05",
@@ -311,10 +311,6 @@
       ],
       "week": [
         {
-          "label": "12/04",
-          "value": 1034.5
-        },
-        {
           "label": "12/07",
           "value": 1053.0
         },
@@ -329,6 +325,10 @@
         {
           "label": "12/10",
           "value": 1015.5
+        },
+        {
+          "label": "12/11",
+          "value": 1001.5
         }
       ],
       "month": [
@@ -415,6 +415,10 @@
         {
           "label": "12/10",
           "value": 1015.5
+        },
+        {
+          "label": "12/11",
+          "value": 1001.5
         }
       ],
       "news": [
@@ -442,8 +446,8 @@
       "change": -1.2688249727732193,
       "unrealizedYen": -1680.0,
       "unrealizedPercent": -1.418923042915963,
-      "weekChange": -2.3136672558023763,
-      "monthChange": -0.13516620968498927,
+      "weekChange": -1.9983248386335029,
+      "monthChange": -1.4022720874764971,
       "intraday": [
         {
           "label": "09:05",
@@ -712,10 +716,6 @@
       ],
       "week": [
         {
-          "label": "12/04",
-          "value": 605.1
-        },
-        {
           "label": "12/07",
           "value": 595.5
         },
@@ -730,6 +730,10 @@
         {
           "label": "12/10",
           "value": 591.1
+        },
+        {
+          "label": "12/11",
+          "value": 583.6
         }
       ],
       "month": [
@@ -816,15 +820,19 @@
         {
           "label": "12/10",
           "value": 591.1
+        },
+        {
+          "label": "12/11",
+          "value": 583.6
         }
       ],
       "news": [
         {
-          "title": "東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "description": "東京海上ホールディングス[8766]：株主優待制度の詳細に関するお知らせ 2026年12月9日(適時開示) ：日経会社情報DIGITAL",
-          "source": "日本経済新聞",
-          "date": "2026/12/09",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTmpoMTFqOUZLaVNKa2dSUi12Z01FV2drRWRUbVJydUlCbGw4ajl5TmROOEVSeEctZzhjVEdiWEJOOTVITWdjRnpfcmZ0ek5xTTJUVTlnbzFfX00tZGVrdWRvUVpFbXpHcGc?oc=5"
+          "title": "5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド） - Yahoo!ニュース",
+          "description": "5年前「東京海上ホールディングス株」を“130万円分”購入したら「評価額600万円」に！「株価は横ばいでも配当をもらえれば」のはずが、配当も“2.5倍”で「年14万5300円」…なぜ株価4～5倍に？「保険会社の特性」も確認（ファイナンシャルフィールド）",
+          "source": "Yahoo!ニュース",
+          "date": "2026/12/06",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbmVkblRmU3BKeHZzX0pPSm1qb0NiN0s4ZWlGSWtHMWgxdUhMYWVVekRXQXVuSjBPdEY0Yl9hWFNuM0huY2I2QnFPaUtWeHYwU2Z4QlYwdGcyVEFCbFYyYTRhZ293N2NRcGVjVjhJeFFETmE3QW5NV2RkU1RjZTQ?oc=5"
         }
       ]
     },
@@ -843,8 +851,8 @@
       "change": -0.4621874384519442,
       "unrealizedYen": -20050.0,
       "unrealizedPercent": -14.476536499464125,
-      "weekChange": -1.2448132780082943,
-      "monthChange": -14.326850087059695,
+      "weekChange": 0.9373655632076261,
+      "monthChange": -14.722820624083399,
       "intraday": [
         {
           "label": "09:05",
@@ -1113,10 +1121,6 @@
       ],
       "week": [
         {
-          "label": "12/04",
-          "value": 241.0
-        },
-        {
           "label": "12/07",
           "value": 234.7
         },
@@ -1131,6 +1135,10 @@
         {
           "label": "12/10",
           "value": 238.0
+        },
+        {
+          "label": "12/11",
+          "value": 236.9
         }
       ],
       "month": [
@@ -1217,15 +1225,19 @@
         {
           "label": "12/10",
           "value": 238.0
+        },
+        {
+          "label": "12/11",
+          "value": 236.9
         }
       ],
       "news": [
         {
-          "title": "「なぜかは分からない」日産社員も認めるトヨタとの実力差、浮き彫りになった製品企画の「弱点」 - JBpress",
-          "description": "「なぜかは分からない」日産社員も認めるトヨタとの実力差、浮き彫りになった製品企画の「弱点」",
-          "source": "JBpress",
-          "date": "2026/12/10",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44OERDYlRxTDRxUDU5eGk1NzBjWWlPbmpDdGVKelJKRlpCaEd5aXI3U2NBV1U3UFBIMG5JSkd6bU40UnY2SjR3dndIbWNkczBLV1BRZ3Fn?oc=5"
+          "title": "「どうする？日産 復活への決断と覚悟」近年は業績悪化も一筋の光明… 『カンブリア宮殿』で日産自動車・イヴァン社長に迫る - 山陽新聞",
+          "description": "「どうする？日産 復活への決断と覚悟」近年は業績悪化も一筋の光明… 『カンブリア宮殿』で日産自動車・イヴァン社長に迫る",
+          "source": "山陽新聞",
+          "date": "2026/12/12",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SdnRSTVJBZkVXaV9wX3VJRUdMSEkySXIwTF9vd0IybTY4SkRVdmZyWWpibW9UOER6Zm16ZE9CaUoxSWlzVmQzam44VHd5NzNzcVhVSnFpeTFJdUQ0dG5WV3JaWQ?oc=5"
         }
       ]
     },
@@ -1244,8 +1256,8 @@
       "change": 0.45740248613046486,
       "unrealizedYen": 10890.0,
       "unrealizedPercent": 7.396086154182266,
-      "weekChange": 0.8069129086365256,
-      "monthChange": 7.829837969907438,
+      "weekChange": 1.4434180392896234,
+      "monthChange": 8.323058109740789,
       "intraday": [
         {
           "label": "09:05",
@@ -1514,10 +1526,6 @@
       ],
       "week": [
         {
-          "label": "12/04",
-          "value": 173.5
-        },
-        {
           "label": "12/07",
           "value": 173.2
         },
@@ -1532,6 +1540,10 @@
         {
           "label": "12/10",
           "value": 174.9
+        },
+        {
+          "label": "12/11",
+          "value": 175.7
         }
       ],
       "month": [
@@ -1618,6 +1630,10 @@
         {
           "label": "12/10",
           "value": 174.9
+        },
+        {
+          "label": "12/11",
+          "value": 175.7
         }
       ],
       "news": [
