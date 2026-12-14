@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/15 00:17",
+  "updated_at": "2026/12/15 01:35",
   "weather": {
-    "text": "くもり",
-    "max": -7.9,
-    "min": -17.7,
-    "rain": 100
+    "text": "取得できません",
+    "max": null,
+    "min": null,
+    "rain": null
   },
   "summary": {
     "label": "日本株評価額",
@@ -812,11 +812,11 @@
       ],
       "news": [
         {
-          "title": "東京海上HD、1株→15株分割後の初配当は122.50円 新NISA100株保有なら6回で5万7500円 - BigGo ファイナンス",
-          "description": "東京海上HD、1株→15株分割後の初配当は122.50円 新NISA100株保有なら6回で5万7500円",
-          "source": "BigGo ファイナンス",
-          "date": "2026/12/12",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPSlVOdzBuSGVaS0hzcnN0Mk5NaEJRSVllQjE3XzNzeFp6MmpDSzAzUndZSDZEVjlqYVFsOGdnTU5kVXJGZGNsZk9FZkJLNnZ3eEYtTElUeW1ET3dIRy1kTTJ5ajItSmg5MVowQ0hzRFNiU01n?oc=5"
+          "title": "東京海上HD、株主優待は防災グッズや特産品から選択。100株・3年以上保有で初回7500円。中間期増益も株価は下落 - Yahoo!ニュース",
+          "description": "東京海上HD、株主優待は防災グッズや特産品から選択。100株・3年以上保有で初回7500円。中間期増益も株価は下落",
+          "source": "Yahoo!ニュース",
+          "date": "2026/12/14",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wUEtQX0dXa0ZJLXVNYVlYQ2tRWF9BRTFNMHJNUUhGRzhDQU8yYWpfMnVyckNoT0lWSTB6Rmp4TDYzdUk0Z0xYb01VV09uXzhpNFA5R1ZIZTA1MEl2SzFJampBVHNmMGcwOE9UVmI4eHNYT1ZvTFVaSEdvbG1yeXc?oc=5"
         }
       ]
     },
