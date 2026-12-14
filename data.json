@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/14 22:52",
+  "updated_at": "2026/12/15 00:17",
   "weather": {
-    "text": "雪",
-    "max": -2.8,
-    "min": -9.6,
+    "text": "くもり",
+    "max": -7.9,
+    "min": -17.7,
     "rain": 100
   },
   "summary": {
@@ -41,8 +41,8 @@
       "change": 3.794308537194202,
       "unrealizedYen": -9800.0,
       "unrealizedPercent": -8.615384615384615,
-      "weekChange": -0.4310344827586188,
-      "monthChange": -7.927369353410096,
+      "weekChange": -4.890788224121556,
+      "monthChange": -11.293179805137289,
       "intraday": [
         {
           "label": "09:00",
@@ -315,6 +315,10 @@
       ],
       "week": [
         {
+          "label": "12/07",
+          "value": 1053.0
+        },
+        {
           "label": "12/08",
           "value": 1044.0
         },
@@ -329,10 +333,6 @@
         {
           "label": "12/11",
           "value": 1001.5
-        },
-        {
-          "label": "12/14",
-          "value": 1039.5
         }
       ],
       "month": [
@@ -411,10 +411,6 @@
         {
           "label": "12/11",
           "value": 1001.5
-        },
-        {
-          "label": "12/14",
-          "value": 1039.5
         }
       ],
       "news": [
@@ -442,8 +438,8 @@
       "change": -4.832072581552005,
       "unrealizedYen": -7320.0,
       "unrealizedPercent": -6.182428308435388,
-      "weekChange": -6.3879932847953125,
-      "monthChange": -7.030465062533953,
+      "weekChange": -1.9983248386335029,
+      "monthChange": -2.3100181225570338,
       "intraday": [
         {
           "label": "09:00",
@@ -716,6 +712,10 @@
       ],
       "week": [
         {
+          "label": "12/07",
+          "value": 595.5
+        },
+        {
           "label": "12/08",
           "value": 593.3
         },
@@ -730,10 +730,6 @@
         {
           "label": "12/11",
           "value": 583.6
-        },
-        {
-          "label": "12/14",
-          "value": 555.4
         }
       ],
       "month": [
@@ -812,10 +808,6 @@
         {
           "label": "12/11",
           "value": 583.6
-        },
-        {
-          "label": "12/14",
-          "value": 555.4
         }
       ],
       "news": [
@@ -843,8 +835,8 @@
       "change": 4.305616759609809,
       "unrealizedYen": -14950.0,
       "unrealizedPercent": -10.794221623279558,
-      "weekChange": 6.600518917310594,
-      "monthChange": -8.413633327097102,
+      "weekChange": 0.9373655632076261,
+      "monthChange": -12.194216228701315,
       "intraday": [
         {
           "label": "09:00",
@@ -1117,6 +1109,10 @@
       ],
       "week": [
         {
+          "label": "12/07",
+          "value": 234.7
+        },
+        {
           "label": "12/08",
           "value": 231.8
         },
@@ -1131,10 +1127,6 @@
         {
           "label": "12/11",
           "value": 236.9
-        },
-        {
-          "label": "12/14",
-          "value": 247.1
         }
       ],
       "month": [
@@ -1213,10 +1205,6 @@
         {
           "label": "12/11",
           "value": 236.9
-        },
-        {
-          "label": "12/14",
-          "value": 247.1
         }
       ],
       "news": [
@@ -1244,8 +1232,8 @@
       "change": 0.512240241044748,
       "unrealizedYen": 11700.01,
       "unrealizedPercent": 7.946213999703927,
-      "weekChange": 1.8454511647454819,
-      "monthChange": 4.744958309840297,
+      "weekChange": 1.4434180392896234,
+      "monthChange": 4.211145069809419,
       "intraday": [
         {
           "label": "09:00",
@@ -1518,6 +1506,10 @@
       ],
       "week": [
         {
+          "label": "12/07",
+          "value": 173.2
+        },
+        {
           "label": "12/08",
           "value": 173.4
         },
@@ -1532,10 +1524,6 @@
         {
           "label": "12/11",
           "value": 175.7
-        },
-        {
-          "label": "12/14",
-          "value": 176.6
         }
       ],
       "month": [
@@ -1614,19 +1602,15 @@
         {
           "label": "12/11",
           "value": 175.7
-        },
-        {
-          "label": "12/14",
-          "value": 176.6
         }
       ],
       "news": [
         {
-          "title": "証金残（日証金）増減ランキング12/11発表分－ＮＴＴの貸株残増加(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-          "description": "証金残（日証金）増減ランキング12/11発表分－ＮＴＴの貸株残増加(トレーダーズ・ウェブ)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/14",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ2RwbWhaYU1FQXVGMWRUa3pGa3BrNGNmVVBmMjhFNFEtYnR4amtyVHpNN3lDSTZHLUFJR2xabGl5X3lzZWhPZnp6LS0telV4amwwLURiZlZ5MWtZbm5Lc0J6TUFUN2RmbXFNd1dwZW1rX1cwbEE0dkhwcl9kM2F1NGtBd0Y0cFk?oc=5"
+          "title": "SPARK第3弾「Agentic AI Adoption Practice」を提供開始 | ニュースリリース - 株式会社NTTデータ経営研究所",
+          "description": "SPARK第3弾「Agentic AI Adoption Practice」を提供開始 | ニュースリリース",
+          "source": "株式会社NTTデータ経営研究所",
+          "date": "2026/12/10",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85eFdicGJTMkNBZzFUdzVEdkZxSDNUbXlOWVhJcGl1WENOcDgzMkI1YmFmcjJGMG11NW9IaGlLRGxKRGZVYkh3R3ZyZDh0UjhmLTc1SWE4VUNXLUxUaHRndExn?oc=5"
         }
       ]
     },
