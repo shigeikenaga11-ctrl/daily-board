@@ -1,28 +1,28 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/15 11:29",
+  "updated_at": "2026/12/16 04:25",
   "weather": {
-    "text": "雪",
-    "max": -5.6,
-    "min": -16.8,
-    "rain": 100
+    "text": "霧",
+    "max": -2.0,
+    "min": -13.3,
+    "rain": 0
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 494489.99,
+    "total": 494020.0,
     "purchaseTotal": 517890.0,
-    "deltaYen": -3030.01,
-    "deltaPercent": -0.6090227528541566,
+    "deltaYen": -3500.0,
+    "deltaPercent": -0.7034893069625342,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1227285.83,
+    "total": 1222373.55,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -2128.09,
-    "deltaPercent": -0.17309792620535808,
-    "unrealizedYen": -56919.14999999991,
-    "unrealizedPercent": -5.091632049701074,
+    "deltaYen": -7942.3,
+    "deltaPercent": -0.6455496773450492,
+    "unrealizedYen": -61831.429999999935,
+    "unrealizedPercent": -5.531053971586868,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 1038.5,
+      "price": 1036.0,
       "previousClose": 1039.5,
-      "value": 103850.0,
-      "deltaYen": -100.0,
-      "change": -0.09620009620009418,
-      "unrealizedYen": -9900.0,
-      "unrealizedPercent": -8.703296703296704,
-      "weekChange": 0.14464802314368974,
-      "monthChange": -8.015943312666074,
+      "value": 103600.0,
+      "deltaYen": -350.0,
+      "change": -0.33670033670033517,
+      "unrealizedYen": -10150.0,
+      "unrealizedPercent": -8.923076923076923,
+      "weekChange": -0.4310344827586188,
+      "monthChange": -7.927369353410096,
       "intraday": [
         {
           "label": "09:05",
@@ -146,14 +146,174 @@
         },
         {
           "label": "11:10",
+          "value": 1038.0
+        },
+        {
+          "label": "11:15",
+          "value": 1037.5
+        },
+        {
+          "label": "11:20",
+          "value": 1037.5
+        },
+        {
+          "label": "11:25",
           "value": 1038.5
         },
         {
-          "label": "11:13",
+          "label": "11:30",
           "value": 1038.5
+        },
+        {
+          "label": "12:30",
+          "value": 1039.0
+        },
+        {
+          "label": "12:35",
+          "value": 1038.5
+        },
+        {
+          "label": "12:40",
+          "value": 1039.5
+        },
+        {
+          "label": "12:45",
+          "value": 1040.5
+        },
+        {
+          "label": "12:50",
+          "value": 1039.5
+        },
+        {
+          "label": "12:55",
+          "value": 1040.0
+        },
+        {
+          "label": "13:00",
+          "value": 1038.5
+        },
+        {
+          "label": "13:05",
+          "value": 1040.5
+        },
+        {
+          "label": "13:10",
+          "value": 1040.0
+        },
+        {
+          "label": "13:15",
+          "value": 1040.0
+        },
+        {
+          "label": "13:20",
+          "value": 1040.5
+        },
+        {
+          "label": "13:25",
+          "value": 1040.0
+        },
+        {
+          "label": "13:30",
+          "value": 1040.0
+        },
+        {
+          "label": "13:35",
+          "value": 1039.5
+        },
+        {
+          "label": "13:40",
+          "value": 1040.0
+        },
+        {
+          "label": "13:45",
+          "value": 1040.0
+        },
+        {
+          "label": "13:50",
+          "value": 1039.0
+        },
+        {
+          "label": "13:55",
+          "value": 1038.0
+        },
+        {
+          "label": "14:00",
+          "value": 1038.5
+        },
+        {
+          "label": "14:05",
+          "value": 1039.5
+        },
+        {
+          "label": "14:10",
+          "value": 1040.0
+        },
+        {
+          "label": "14:15",
+          "value": 1041.0
+        },
+        {
+          "label": "14:20",
+          "value": 1040.0
+        },
+        {
+          "label": "14:25",
+          "value": 1040.0
+        },
+        {
+          "label": "14:30",
+          "value": 1040.0
+        },
+        {
+          "label": "14:35",
+          "value": 1037.5
+        },
+        {
+          "label": "14:40",
+          "value": 1037.0
+        },
+        {
+          "label": "14:45",
+          "value": 1037.5
+        },
+        {
+          "label": "14:50",
+          "value": 1037.5
+        },
+        {
+          "label": "14:55",
+          "value": 1036.5
+        },
+        {
+          "label": "15:00",
+          "value": 1036.5
+        },
+        {
+          "label": "15:05",
+          "value": 1035.5
+        },
+        {
+          "label": "15:10",
+          "value": 1035.5
+        },
+        {
+          "label": "15:15",
+          "value": 1033.5
+        },
+        {
+          "label": "15:20",
+          "value": 1033.5
+        },
+        {
+          "label": "15:30",
+          "value": 1036.0
         }
       ],
       "week": [
+        {
+          "label": "12/08",
+          "value": 1044.0
+        },
         {
           "label": "12/09",
           "value": 1037.0
@@ -169,10 +329,6 @@
         {
           "label": "12/14",
           "value": 1039.5
-        },
-        {
-          "label": "12/15",
-          "value": 1038.5
         }
       ],
       "month": [
@@ -255,19 +411,15 @@
         {
           "label": "12/14",
           "value": 1039.5
-        },
-        {
-          "label": "12/15",
-          "value": 1038.5
         }
       ],
       "news": [
         {
-          "title": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引 - Car Watch",
-          "description": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引",
-          "source": "Car Watch",
-          "date": "2026/11/09",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTkpVeFdpVG5sY3g1el9GLWcyelNHdWd1S3BEWDZFUFZUdVN5NVUxd01aaGk0NTVXT0p4ZmZoUmN5cDJPSVJ0cUdoMFRldEdLLXFvVGZpMzFwbFdaSnZPVXF4OWs?oc=5"
+          "title": "新型マツダ『CX-5』のセンターディスプレイ専用に設計、ディーフ「保護フィルム」2製品を発売 - CAR CARE PLUS",
+          "description": "新型マツダ『CX-5』のセンターディスプレイ専用に設計、ディーフ「保護フィルム」2製品を発売",
+          "source": "CAR CARE PLUS",
+          "date": "2026/12/15",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yZDRKVmJlVjQ1Rkg2cXB0VDNHVVJTRG5KYXFmUDhqZ0tBVW1SS1hHa3Q4RWg0MER2VjQ3SXdINzhyWkxpMWpEbVZTRTdFS3NmaklBYkhWQ3FvVFQ4aGJDREVB?oc=5"
         }
       ]
     },
@@ -279,15 +431,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 542.4,
+      "price": 543.6,
       "previousClose": 555.4,
-      "value": 108480.0,
-      "deltaYen": -2600.0,
-      "change": -2.3406509877453185,
-      "unrealizedYen": -9920.0,
-      "unrealizedPercent": -8.378374254381335,
-      "weekChange": -7.95858889367278,
-      "monthChange": -9.206561391413516,
+      "value": 108720.0,
+      "deltaYen": -2360.0,
+      "change": -2.1245992823302973,
+      "unrealizedYen": -9680.0,
+      "unrealizedPercent": -8.17567979967272,
+      "weekChange": -6.3879932847953125,
+      "monthChange": -7.030465062533953,
       "intraday": [
         {
           "label": "09:05",
@@ -391,14 +543,174 @@
         },
         {
           "label": "11:10",
-          "value": 542.5
+          "value": 542.6
         },
         {
-          "label": "11:14",
-          "value": 542.4
+          "label": "11:15",
+          "value": 543.0
+        },
+        {
+          "label": "11:20",
+          "value": 542.3
+        },
+        {
+          "label": "11:25",
+          "value": 542.0
+        },
+        {
+          "label": "11:30",
+          "value": 541.7
+        },
+        {
+          "label": "12:30",
+          "value": 544.6
+        },
+        {
+          "label": "12:35",
+          "value": 543.3
+        },
+        {
+          "label": "12:40",
+          "value": 543.3
+        },
+        {
+          "label": "12:45",
+          "value": 544.3
+        },
+        {
+          "label": "12:50",
+          "value": 543.4
+        },
+        {
+          "label": "12:55",
+          "value": 543.8
+        },
+        {
+          "label": "13:00",
+          "value": 544.8
+        },
+        {
+          "label": "13:05",
+          "value": 545.8
+        },
+        {
+          "label": "13:10",
+          "value": 545.4
+        },
+        {
+          "label": "13:15",
+          "value": 545.2
+        },
+        {
+          "label": "13:20",
+          "value": 544.8
+        },
+        {
+          "label": "13:25",
+          "value": 545.7
+        },
+        {
+          "label": "13:30",
+          "value": 545.7
+        },
+        {
+          "label": "13:35",
+          "value": 546.3
+        },
+        {
+          "label": "13:40",
+          "value": 546.2
+        },
+        {
+          "label": "13:45",
+          "value": 545.7
+        },
+        {
+          "label": "13:50",
+          "value": 545.5
+        },
+        {
+          "label": "13:55",
+          "value": 545.8
+        },
+        {
+          "label": "14:00",
+          "value": 546.9
+        },
+        {
+          "label": "14:05",
+          "value": 547.0
+        },
+        {
+          "label": "14:10",
+          "value": 546.8
+        },
+        {
+          "label": "14:15",
+          "value": 547.3
+        },
+        {
+          "label": "14:20",
+          "value": 547.2
+        },
+        {
+          "label": "14:25",
+          "value": 547.0
+        },
+        {
+          "label": "14:30",
+          "value": 547.5
+        },
+        {
+          "label": "14:35",
+          "value": 547.4
+        },
+        {
+          "label": "14:40",
+          "value": 547.3
+        },
+        {
+          "label": "14:45",
+          "value": 547.5
+        },
+        {
+          "label": "14:50",
+          "value": 547.4
+        },
+        {
+          "label": "14:55",
+          "value": 547.2
+        },
+        {
+          "label": "15:00",
+          "value": 546.8
+        },
+        {
+          "label": "15:05",
+          "value": 545.9
+        },
+        {
+          "label": "15:10",
+          "value": 545.3
+        },
+        {
+          "label": "15:15",
+          "value": 544.7
+        },
+        {
+          "label": "15:20",
+          "value": 544.3
+        },
+        {
+          "label": "15:30",
+          "value": 543.6
         }
       ],
       "week": [
+        {
+          "label": "12/08",
+          "value": 593.3
+        },
         {
           "label": "12/09",
           "value": 589.3
@@ -414,10 +726,6 @@
         {
           "label": "12/14",
           "value": 555.4
-        },
-        {
-          "label": "12/15",
-          "value": 542.4
         }
       ],
       "month": [
@@ -500,10 +808,6 @@
         {
           "label": "12/14",
           "value": 555.4
-        },
-        {
-          "label": "12/15",
-          "value": 542.4
         }
       ],
       "news": [
@@ -524,15 +828,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 245.9,
+      "price": 247.5,
       "previousClose": 247.1,
-      "value": 122950.0,
-      "deltaYen": -600.0,
-      "change": -0.4856358168820796,
-      "unrealizedYen": -15550.0,
-      "unrealizedPercent": -11.227439026539937,
-      "weekChange": 3.36275754739237,
-      "monthChange": -8.858411778292608,
+      "value": 123750.0,
+      "deltaYen": 200.0,
+      "change": 0.16187778227438887,
+      "unrealizedYen": -14750.0,
+      "unrealizedPercent": -10.649819494584838,
+      "weekChange": 6.600518917310594,
+      "monthChange": -8.413633327097102,
       "intraday": [
         {
           "label": "09:05",
@@ -639,11 +943,171 @@
           "value": 245.8
         },
         {
-          "label": "11:14",
-          "value": 245.9
+          "label": "11:15",
+          "value": 245.7
+        },
+        {
+          "label": "11:20",
+          "value": 245.7
+        },
+        {
+          "label": "11:25",
+          "value": 245.7
+        },
+        {
+          "label": "11:30",
+          "value": 245.8
+        },
+        {
+          "label": "12:30",
+          "value": 246.7
+        },
+        {
+          "label": "12:35",
+          "value": 246.6
+        },
+        {
+          "label": "12:40",
+          "value": 246.8
+        },
+        {
+          "label": "12:45",
+          "value": 247.3
+        },
+        {
+          "label": "12:50",
+          "value": 246.7
+        },
+        {
+          "label": "12:55",
+          "value": 247.0
+        },
+        {
+          "label": "13:00",
+          "value": 246.9
+        },
+        {
+          "label": "13:05",
+          "value": 247.0
+        },
+        {
+          "label": "13:10",
+          "value": 247.1
+        },
+        {
+          "label": "13:15",
+          "value": 247.3
+        },
+        {
+          "label": "13:20",
+          "value": 247.5
+        },
+        {
+          "label": "13:25",
+          "value": 247.6
+        },
+        {
+          "label": "13:30",
+          "value": 247.4
+        },
+        {
+          "label": "13:35",
+          "value": 248.5
+        },
+        {
+          "label": "13:40",
+          "value": 249.3
+        },
+        {
+          "label": "13:45",
+          "value": 249.5
+        },
+        {
+          "label": "13:50",
+          "value": 249.1
+        },
+        {
+          "label": "13:55",
+          "value": 248.9
+        },
+        {
+          "label": "14:00",
+          "value": 249.0
+        },
+        {
+          "label": "14:05",
+          "value": 249.4
+        },
+        {
+          "label": "14:10",
+          "value": 249.3
+        },
+        {
+          "label": "14:15",
+          "value": 249.5
+        },
+        {
+          "label": "14:20",
+          "value": 249.6
+        },
+        {
+          "label": "14:25",
+          "value": 249.7
+        },
+        {
+          "label": "14:30",
+          "value": 249.8
+        },
+        {
+          "label": "14:35",
+          "value": 249.2
+        },
+        {
+          "label": "14:40",
+          "value": 249.6
+        },
+        {
+          "label": "14:45",
+          "value": 250.0
+        },
+        {
+          "label": "14:50",
+          "value": 249.4
+        },
+        {
+          "label": "14:55",
+          "value": 249.5
+        },
+        {
+          "label": "15:00",
+          "value": 249.4
+        },
+        {
+          "label": "15:05",
+          "value": 249.5
+        },
+        {
+          "label": "15:10",
+          "value": 249.3
+        },
+        {
+          "label": "15:15",
+          "value": 248.8
+        },
+        {
+          "label": "15:20",
+          "value": 248.4
+        },
+        {
+          "label": "15:30",
+          "value": 247.5
         }
       ],
       "week": [
+        {
+          "label": "12/08",
+          "value": 231.8
+        },
         {
           "label": "12/09",
           "value": 237.9
@@ -659,10 +1123,6 @@
         {
           "label": "12/14",
           "value": 247.1
-        },
-        {
-          "label": "12/15",
-          "value": 245.9
         }
       ],
       "month": [
@@ -745,19 +1205,15 @@
         {
           "label": "12/14",
           "value": 247.1
-        },
-        {
-          "label": "12/15",
-          "value": 245.9
         }
       ],
       "news": [
         {
-          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
-          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
-          "source": "Car Watch",
-          "date": "2026/11/11",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
+          "title": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週5.5%下降。(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週5.5%下降。(アイフィス株予報)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/15",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkdNNEFvMVdWVnk0YWNnOFF5RkpGSzVoTWxXMlBWOVc2M2xIWU9VcV9odGlxeGZPWlBCcVR1QXJaeDlwNkRNUlVZYnBmak9HVFZOQS1UQTlmNDNNRnBJaWMwS0tTZW5FV1EyX1phNTBmNFVEbTJoRW50WEdnMHFjRVJHVjc0NDQ?oc=5"
         }
       ]
     },
@@ -769,15 +1225,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 176.9,
+      "price": 175.5,
       "previousClose": 176.6,
-      "value": 159209.99,
-      "deltaYen": 269.99,
-      "change": 0.16987196856419473,
-      "unrealizedYen": 11969.99,
-      "unrealizedPercent": 8.129580621322969,
-      "weekChange": 0.6829806312379727,
-      "monthChange": 4.922887006227494,
+      "value": 157950.0,
+      "deltaYen": -990.0,
+      "change": -0.6228765571913875,
+      "unrealizedYen": 10710.0,
+      "unrealizedPercent": 7.273838630806846,
+      "weekChange": 1.8454511647454819,
+      "monthChange": 4.744958309840297,
       "intraday": [
         {
           "label": "09:05",
@@ -881,14 +1337,174 @@
         },
         {
           "label": "11:10",
+          "value": 176.9
+        },
+        {
+          "label": "11:15",
+          "value": 177.2
+        },
+        {
+          "label": "11:20",
+          "value": 177.1
+        },
+        {
+          "label": "11:25",
+          "value": 176.7
+        },
+        {
+          "label": "11:30",
+          "value": 176.7
+        },
+        {
+          "label": "12:30",
+          "value": 176.6
+        },
+        {
+          "label": "12:35",
+          "value": 176.5
+        },
+        {
+          "label": "12:40",
+          "value": 176.5
+        },
+        {
+          "label": "12:45",
+          "value": 176.5
+        },
+        {
+          "label": "12:50",
+          "value": 176.5
+        },
+        {
+          "label": "12:55",
+          "value": 176.3
+        },
+        {
+          "label": "13:00",
+          "value": 176.4
+        },
+        {
+          "label": "13:05",
+          "value": 176.7
+        },
+        {
+          "label": "13:10",
+          "value": 176.7
+        },
+        {
+          "label": "13:15",
+          "value": 176.7
+        },
+        {
+          "label": "13:20",
+          "value": 176.5
+        },
+        {
+          "label": "13:25",
+          "value": 176.5
+        },
+        {
+          "label": "13:30",
+          "value": 176.5
+        },
+        {
+          "label": "13:35",
+          "value": 176.4
+        },
+        {
+          "label": "13:40",
+          "value": 176.6
+        },
+        {
+          "label": "13:45",
+          "value": 176.9
+        },
+        {
+          "label": "13:50",
+          "value": 176.9
+        },
+        {
+          "label": "13:55",
           "value": 176.8
         },
         {
-          "label": "11:14",
-          "value": 176.9
+          "label": "14:00",
+          "value": 176.8
+        },
+        {
+          "label": "14:05",
+          "value": 176.7
+        },
+        {
+          "label": "14:10",
+          "value": 176.7
+        },
+        {
+          "label": "14:15",
+          "value": 176.6
+        },
+        {
+          "label": "14:20",
+          "value": 176.6
+        },
+        {
+          "label": "14:25",
+          "value": 176.8
+        },
+        {
+          "label": "14:30",
+          "value": 176.7
+        },
+        {
+          "label": "14:35",
+          "value": 176.7
+        },
+        {
+          "label": "14:40",
+          "value": 176.6
+        },
+        {
+          "label": "14:45",
+          "value": 176.6
+        },
+        {
+          "label": "14:50",
+          "value": 176.6
+        },
+        {
+          "label": "14:55",
+          "value": 176.7
+        },
+        {
+          "label": "15:00",
+          "value": 176.6
+        },
+        {
+          "label": "15:05",
+          "value": 176.5
+        },
+        {
+          "label": "15:10",
+          "value": 176.4
+        },
+        {
+          "label": "15:15",
+          "value": 176.1
+        },
+        {
+          "label": "15:20",
+          "value": 176.3
+        },
+        {
+          "label": "15:30",
+          "value": 175.5
         }
       ],
       "week": [
+        {
+          "label": "12/08",
+          "value": 173.4
+        },
         {
           "label": "12/09",
           "value": 175.7
@@ -904,10 +1520,6 @@
         {
           "label": "12/14",
           "value": 176.6
-        },
-        {
-          "label": "12/15",
-          "value": 176.9
         }
       ],
       "month": [
@@ -990,10 +1602,6 @@
         {
           "label": "12/14",
           "value": 176.6
-        },
-        {
-          "label": "12/15",
-          "value": 176.9
         }
       ],
       "news": [
@@ -1015,21 +1623,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 42082.0,
-      "previousClose": 42015.0,
-      "value": 566486.84,
-      "deltaYen": 901.92,
-      "change": 0.15946685707486363,
-      "unrealizedYen": -33519.14,
-      "unrealizedPercent": -5.586466840168717,
-      "weekChange": -1.5510586033454232,
-      "monthChange": -5.5610412926391355,
+      "price": 41752.0,
+      "previousClose": 42082.0,
+      "value": 562044.55,
+      "deltaYen": -4442.3,
+      "change": -0.7841832612518362,
+      "unrealizedYen": -37961.43,
+      "unrealizedPercent": -6.326841963564577,
+      "weekChange": -3.136599851521904,
+      "monthChange": -4.253904189694313,
       "intraday": [],
       "week": [
-        {
-          "label": "12/08",
-          "value": 42745.0
-        },
         {
           "label": "12/09",
           "value": 43104.0
@@ -1045,13 +1649,13 @@
         {
           "label": "12/14",
           "value": 42082.0
+        },
+        {
+          "label": "12/15",
+          "value": 41752.0
         }
       ],
       "month": [
-        {
-          "label": "11/16",
-          "value": 44560.0
-        },
         {
           "label": "11/17",
           "value": 43607.0
@@ -1127,6 +1731,10 @@
         {
           "label": "12/14",
           "value": 42082.0
+        },
+        {
+          "label": "12/15",
+          "value": 41752.0
         }
       ],
       "news": [
