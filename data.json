@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/16 21:58",
+  "updated_at": "2026/12/16 23:44",
   "weather": {
     "text": "霧",
     "max": -2.0,
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1211283.55,
+    "total": 1203529.72,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -15532.3,
-    "deltaPercent": -1.2660661337233292,
-    "unrealizedYen": -72921.42999999993,
-    "unrealizedPercent": -6.52309618288456,
+    "deltaYen": -18843.82,
+    "deltaPercent": -1.5415762353625553,
+    "unrealizedYen": -80675.26000000001,
+    "unrealizedPercent": -7.216705439803086,
     "complete": true
   },
   "assets": [
@@ -114,7 +114,7 @@
         },
         {
           "label": "10:30",
-          "value": 998.4
+          "value": 998.3
         },
         {
           "label": "10:35",
@@ -423,11 +423,11 @@
       ],
       "news": [
         {
-          "title": "【アナリスト評価】マツダ、レーティング中立に引下げ、目標株価1,100円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】マツダ、レーティング中立に引下げ、目標株価1,100円に引下げ（日系大手証券）(アイフィス株予報)",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/16",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekJuNG4zLVlRcGlIZ0hPbXJudDFMVTVsV3lWN0w0T0FBV2FkZEJ4bjZuS0Z2akd4N1NRd2RtMjBNeVBXNmtxOWVXYW80RjlHc19Hb3llTWhmOXRjWVlNYWYyWmszdEFDcXdNWjZjT19HQUlvaWxqV283T2dXblFMTjllWDk0RFE?oc=5"
+          "title": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引 - Car Watch",
+          "description": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引",
+          "source": "Car Watch",
+          "date": "2026/11/09",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTkpVeFdpVG5sY3g1el9GLWcyelNHdWd1S3BEWDZFUFZUdVN5NVUxd01aaGk0NTVXT0p4ZmZoUmN5cDJPSVJ0cUdoMFRldEdLLXFvVGZpMzFwbFdaSnZPVXF4OWs?oc=5"
         }
       ]
     },
@@ -1655,21 +1655,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 41752.0,
-      "previousClose": 42082.0,
-      "value": 562044.55,
-      "deltaYen": -4442.3,
-      "change": -0.7841832612518362,
-      "unrealizedYen": -37961.43,
-      "unrealizedPercent": -6.326841963564577,
-      "weekChange": -3.136599851521904,
-      "monthChange": -4.253904189694313,
+      "price": 41176.0,
+      "previousClose": 41752.0,
+      "value": 554290.72,
+      "deltaYen": -7753.82,
+      "change": -1.3795746311553891,
+      "unrealizedYen": -45715.25,
+      "unrealizedPercent": -7.6191330880373265,
+      "weekChange": -4.605689926790846,
+      "monthChange": -4.685185185185182,
       "intraday": [],
       "week": [
-        {
-          "label": "12/09",
-          "value": 43104.0
-        },
         {
           "label": "12/10",
           "value": 43164.0
@@ -1685,13 +1681,13 @@
         {
           "label": "12/15",
           "value": 41752.0
+        },
+        {
+          "label": "12/16",
+          "value": 41176.0
         }
       ],
       "month": [
-        {
-          "label": "11/17",
-          "value": 43607.0
-        },
         {
           "label": "11/18",
           "value": 43200.0
@@ -1767,15 +1763,19 @@
         {
           "label": "12/15",
           "value": 41752.0
+        },
+        {
+          "label": "12/16",
+          "value": 41176.0
         }
       ],
       "news": [
         {
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-          "description": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "title": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+          "description": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報",
           "source": "Yahoo!ファイナンス",
           "date": "2026/12/16",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCbC10TVdGVDhYZ0FBZEdYaVd5aVJNZmRkbE0yU1FFRVZFSmdDaVZMTzVvTUJrMkFjd2xvRmtfUk5ubTlKMHk4N2FZa0Q3RkVVdEV3OQ?oc=5"
         }
       ]
     }
