@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/17 16:54",
+  "updated_at": "2026/12/17 19:19",
   "weather": {
     "text": "雪",
     "max": 2.5,
@@ -1638,11 +1638,11 @@
       ],
       "news": [
         {
-          "title": "【NTT都市開発リート投資法人 FY2026 H2 決算説明会】賃料改定率1.6%に加速、DPU3,100円を維持―EPUは予想上回るも金利・建築費のダブル圧力が中期目標の重し - BigGo ファイナンス",
-          "description": "【NTT都市開発リート投資法人 FY2026 H2 決算説明会】賃料改定率1.6%に加速、DPU3,100円を維持―EPUは予想上回るも金利・建築費のダブル圧力が中期目標の重し",
-          "source": "BigGo ファイナンス",
+          "title": "NTTデータ経営研究所、NTTドコモビジネスXと共同で「金利上昇局面における金融サービスの利用動向調査」の結果を発表 - 日本経済新聞",
+          "description": "NTTデータ経営研究所、NTTドコモビジネスXと共同で「金利上昇局面における金融サービスの利用動向調査」の結果を発表",
+          "source": "日本経済新聞",
           "date": "2026/12/17",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVb3J3bGxJaC14WUZGV0ZRblFZMGpzMGxjRG1xVFR3WEVpaGlGR2dBMVpYTnVJbjR2NWNlLXpMSy11blZJbnRYZkxpQWpETWJKbHVuaU01ZHZyNUJSRENz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTENiaGUxT1c4dy1EaEhLblduX1JRbHZlQl9pLWlnc2hyYVZjWkVldF9RbjBMSnZkRm5wb1d5M3l2TlhjcW5uRWo4b3ZjSXVCN1JCREdhSGo2dVBEQzJid2liZ010dDZEdE55OA?oc=5"
         }
       ]
     },
@@ -1660,8 +1660,8 @@
       "value": 554290.72,
       "deltaYen": -7753.82,
       "change": -1.3795746311553891,
-      "unrealizedYen": -45715.26,
-      "unrealizedPercent": -7.61913406263051,
+      "unrealizedYen": -45715.25,
+      "unrealizedPercent": -7.6191330880373265,
       "weekChange": -4.605689926790846,
       "monthChange": -4.685185185185182,
       "intraday": [],
@@ -1771,15 +1771,13 @@
       ],
       "news": [
         {
-          "title": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-          "description": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報",
-          "source": "Yahoo!ファイナンス",
-          "date": "2026/12/17",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCbC10TVdGVDhYZ0FBZEdYaVd5aVJNZmRkbE0yU1FFRVZFSmdDaVZMTzVvTUJrMkFjd2xvRmtfUk5ubTlKMHk4N2FZa0Q3RkVVdEV3OQ?oc=5"
+          "title": "S&P500見通し（12/11〜12/18）｜AI不安再燃で米3指数急落、7,000ポイント割れは年末株高への買い場となるか オラクル決算・米中会談に注目 2026年12月11日 - 外為どっとコム",
+          "description": "S&P500見通し（12/11〜12/18）｜AI不安再燃で米3指数急落、7,000ポイント割れは年末株高への買い場となるか オラクル決算・米中会談に注目 2026年12月11日",
+          "source": "外為どっとコム",
+          "date": "2026/12/11",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83VkU5cjFQNUZtRTdHUzg4aUQwUWpKRWZfN1JyUXV2X1pjMGtXRDM4V2RpQ0ptT0RfQWpGMzNHeERGNGYtUWFaeERVOWN0Q01vVW9vRDFRdGwzbEFGNFVRZ2pwVQ?oc=5"
         }
-      ],
-      "priceStale": true,
-      "priceAsOf": "2026/12/17 15:53"
+      ]
     }
   ],
   "foreign_cash": []
