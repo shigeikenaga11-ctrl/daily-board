@@ -1,9 +1,9 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/17 15:53",
+  "updated_at": "2026/12/17 16:54",
   "weather": {
     "text": "雪",
-    "max": 2.3,
+    "max": 2.5,
     "min": -15.8,
     "rain": 89
   },
@@ -98,7 +98,7 @@
         },
         {
           "label": "10:10",
-          "value": 981.6
+          "value": 981.5
         },
         {
           "label": "10:15",
@@ -423,11 +423,11 @@
       ],
       "news": [
         {
-          "title": "【アナリスト評価】マツダ、レーティング中立を据置き、目標株価1,150円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】マツダ、レーティング中立を据置き、目標株価1,150円に引下げ（米系大手証券）(アイフィス株予報)",
+          "title": "【アナリスト評価】マツダ、レーティング中立に引下げ、目標株価1,100円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト評価】マツダ、レーティング中立に引下げ、目標株価1,100円に引下げ（米系大手証券）(アイフィス株予報)",
           "source": "Yahoo!ファイナンス",
           "date": "2026/12/17",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWdGMVVzSWpRZ0M0eVM1N2tpSTZZUEN2RkRPSC1Nc19IRlA1NnI1LUhPYmJkeHE4VkFReGtIdDdkaUV2UDZ1ckFLMUV4T2h1LTEtLUl6ZmhSenFLaVdPTlkxQkJrVlE0N3AwbmtkVk5RS29NbEliX2NwOUhucGoxejRKeWRjODg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTlnYm93RlVWUWMwd3hYNE91elJOQklCZEdQLWVYZEhPcVYzdHlYNjhMdWg4WUZPeUs5VVJ5c1diYllRZWR4UXh5UWpTYVRBLUpLTmFHYngzZEpBYzFVZEpPaHk3QlZreUo0ZnRtY1JQRmtzRUU0VVNNVllETDlqQWxqVkZsOHc?oc=5"
         }
       ]
     },
@@ -1233,11 +1233,11 @@
       ],
       "news": [
         {
-          "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価290円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価290円に引下げ（米系大手証券）(アイフィス株予報)",
+          "title": "【アナリスト評価】日産自動車、レーティング弱気を継続、目標株価220円に引下げ（欧州系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト評価】日産自動車、レーティング弱気を継続、目標株価220円に引下げ（欧州系大手証券）(アイフィス株予報)",
           "source": "Yahoo!ファイナンス",
           "date": "2026/12/17",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGx0NlpyeUU0VnpUUmd5cmFQaUx0VkpMa3NCYzFKcG5qZk1yNTAtWU1aVlhaT2dKV2tqLUhFRlNpaUtOQzR6YldpLThsVHBJZlFBZzdfY2tiaTYwY2c1WUI3MDlPdTNfdmNRdjhSWDU1UTVqb0M4ZExGUFBOOVVzZUJnVWFQWUk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1AzSi1oN1RxenZTNGJybDQtSWt1NkdsMlFMT0l0Z09FczVWTHRiLVlvVkhkUlQ5Y20wd196RXhZUXR4NXVIcC1lSjJ2ZjVFaUlGZ0cta05sTVFPd0h4bmxPRnJBWmJTaEpXcDZBSTcyZ3lnZ1lNU3VoczhDS0VvaEZJR19faGs?oc=5"
         }
       ]
     },
@@ -1660,8 +1660,8 @@
       "value": 554290.72,
       "deltaYen": -7753.82,
       "change": -1.3795746311553891,
-      "unrealizedYen": -45715.25,
-      "unrealizedPercent": -7.6191330880373265,
+      "unrealizedYen": -45715.26,
+      "unrealizedPercent": -7.61913406263051,
       "weekChange": -4.605689926790846,
       "monthChange": -4.685185185185182,
       "intraday": [],
@@ -1777,7 +1777,9 @@
           "date": "2026/12/17",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCbC10TVdGVDhYZ0FBZEdYaVd5aVJNZmRkbE0yU1FFRVZFSmdDaVZMTzVvTUJrMkFjd2xvRmtfUk5ubTlKMHk4N2FZa0Q3RkVVdEV3OQ?oc=5"
         }
-      ]
+      ],
+      "priceStale": true,
+      "priceAsOf": "2026/12/17 15:53"
     }
   ],
   "foreign_cash": []
