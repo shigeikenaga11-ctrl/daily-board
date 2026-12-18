@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/18 14:04",
+  "updated_at": "2026/12/18 15:15",
   "weather": {
     "text": "雪",
     "max": 2.4,
@@ -9,20 +9,20 @@
   },
   "summary": {
     "label": "日本株評価額",
-    "total": 483830.0,
+    "total": 483660.01,
     "purchaseTotal": 517890.0,
-    "deltaYen": 4830.0,
-    "deltaPercent": 1.0083507306889352,
+    "deltaYen": 4660.01,
+    "deltaPercent": 0.9728622129436325,
     "complete": true
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1211739.3199999998,
+    "total": 1211569.33,
     "purchaseTotal": 1117895.98,
-    "deltaYen": 12139.59,
-    "deltaPercent": 1.0119700510436096,
-    "unrealizedYen": -72465.66000000015,
-    "unrealizedPercent": -6.482325842159317,
+    "deltaYen": 11969.6,
+    "deltaPercent": 0.9977994910018861,
+    "unrealizedYen": -72635.6499999999,
+    "unrealizedPercent": -6.497532087019393,
     "complete": true
   },
   "assets": [
@@ -34,15 +34,15 @@
       "qtyLabel": "100株",
       "cost": 1137.5,
       "purchaseValue": 113750.0,
-      "price": 986.5,
+      "price": 988.1,
       "previousClose": 975.2,
-      "value": 98650.0,
-      "deltaYen": 1130.0,
-      "change": 1.1587366694011392,
-      "unrealizedYen": -15100.0,
-      "unrealizedPercent": -13.274725274725274,
-      "weekChange": -5.098605098605102,
-      "monthChange": -11.880303707012063,
+      "value": 98810.0,
+      "deltaYen": 1290.0,
+      "change": 1.3228030748500208,
+      "unrealizedYen": -14940.0,
+      "unrealizedPercent": -13.134068080357142,
+      "weekChange": -4.944687293320104,
+      "monthChange": -11.73738494096137,
       "intraday": [
         {
           "label": "09:05",
@@ -226,11 +226,67 @@
         },
         {
           "label": "13:45",
-          "value": 986.1
+          "value": 986.5
         },
         {
-          "label": "13:49",
+          "label": "13:50",
+          "value": 987.3
+        },
+        {
+          "label": "13:55",
+          "value": 988.3
+        },
+        {
+          "label": "14:00",
+          "value": 988.6
+        },
+        {
+          "label": "14:05",
+          "value": 988.2
+        },
+        {
+          "label": "14:10",
+          "value": 988.2
+        },
+        {
+          "label": "14:15",
+          "value": 988.4
+        },
+        {
+          "label": "14:20",
+          "value": 988.3
+        },
+        {
+          "label": "14:25",
+          "value": 987.9
+        },
+        {
+          "label": "14:30",
           "value": 986.5
+        },
+        {
+          "label": "14:35",
+          "value": 986.9
+        },
+        {
+          "label": "14:40",
+          "value": 986.3
+        },
+        {
+          "label": "14:45",
+          "value": 987.1
+        },
+        {
+          "label": "14:50",
+          "value": 987.5
+        },
+        {
+          "label": "14:55",
+          "value": 987.2
+        },
+        {
+          "label": "15:00",
+          "value": 988.1
         }
       ],
       "week": [
@@ -252,7 +308,7 @@
         },
         {
           "label": "12/18",
-          "value": 986.5
+          "value": 988.1
         }
       ],
       "month": [
@@ -342,7 +398,7 @@
         },
         {
           "label": "12/18",
-          "value": 986.5
+          "value": 988.1
         }
       ],
       "news": [
@@ -363,15 +419,15 @@
       "qtyLabel": "200株",
       "cost": 592.0,
       "purchaseValue": 118400.0,
-      "price": 560.5,
+      "price": 560.8,
       "previousClose": 548.7,
-      "value": 112100.0,
-      "deltaYen": 2360.0,
-      "change": 2.1505376344086002,
-      "unrealizedYen": -6300.0,
-      "unrealizedPercent": -5.320945945945946,
-      "weekChange": 0.9182526758650944,
-      "monthChange": -3.578184797825368,
+      "value": 112160.0,
+      "deltaYen": 2420.0,
+      "change": 2.2052100953104947,
+      "unrealizedYen": -6240.0,
+      "unrealizedPercent": -5.270272332268792,
+      "weekChange": 0.9722655998445573,
+      "monthChange": -3.526578432907368,
       "intraday": [
         {
           "label": "09:00",
@@ -562,8 +618,64 @@
           "value": 560.6
         },
         {
-          "label": "13:49",
-          "value": 560.5
+          "label": "13:50",
+          "value": 560.7
+        },
+        {
+          "label": "13:55",
+          "value": 560.9
+        },
+        {
+          "label": "14:00",
+          "value": 561.7
+        },
+        {
+          "label": "14:05",
+          "value": 561.8
+        },
+        {
+          "label": "14:10",
+          "value": 561.8
+        },
+        {
+          "label": "14:15",
+          "value": 560.7
+        },
+        {
+          "label": "14:20",
+          "value": 560.9
+        },
+        {
+          "label": "14:25",
+          "value": 561.2
+        },
+        {
+          "label": "14:30",
+          "value": 560.3
+        },
+        {
+          "label": "14:35",
+          "value": 560.9
+        },
+        {
+          "label": "14:40",
+          "value": 560.4
+        },
+        {
+          "label": "14:45",
+          "value": 560.7
+        },
+        {
+          "label": "14:50",
+          "value": 560.6
+        },
+        {
+          "label": "14:55",
+          "value": 560.2
+        },
+        {
+          "label": "15:00",
+          "value": 560.8
         }
       ],
       "week": [
@@ -585,7 +697,7 @@
         },
         {
           "label": "12/18",
-          "value": 560.5
+          "value": 560.8
         }
       ],
       "month": [
@@ -675,7 +787,7 @@
         },
         {
           "label": "12/18",
-          "value": 560.5
+          "value": 560.8
         }
       ],
       "news": [
@@ -696,15 +808,15 @@
       "qtyLabel": "500株",
       "cost": 277.0,
       "purchaseValue": 138500.0,
-      "price": 229.0,
+      "price": 228.4,
       "previousClose": 231.9,
-      "value": 114500.0,
-      "deltaYen": -1450.0,
-      "change": -1.250539025441999,
-      "unrealizedYen": -24000.0,
-      "unrealizedPercent": -17.328519855595665,
-      "weekChange": -7.3249719370436335,
-      "monthChange": -15.216588365334605,
+      "value": 114200.0,
+      "deltaYen": -1750.0,
+      "change": -1.5092738695625885,
+      "unrealizedYen": -24300.0,
+      "unrealizedPercent": -17.54512855722586,
+      "weekChange": -7.567791074516361,
+      "monthChange": -15.43873056820656,
       "intraday": [
         {
           "label": "09:05",
@@ -891,8 +1003,64 @@
           "value": 229.0
         },
         {
-          "label": "13:49",
-          "value": 229.0
+          "label": "13:50",
+          "value": 229.2
+        },
+        {
+          "label": "13:55",
+          "value": 229.2
+        },
+        {
+          "label": "14:00",
+          "value": 229.1
+        },
+        {
+          "label": "14:05",
+          "value": 229.1
+        },
+        {
+          "label": "14:10",
+          "value": 229.1
+        },
+        {
+          "label": "14:15",
+          "value": 228.8
+        },
+        {
+          "label": "14:20",
+          "value": 228.8
+        },
+        {
+          "label": "14:25",
+          "value": 228.5
+        },
+        {
+          "label": "14:30",
+          "value": 228.4
+        },
+        {
+          "label": "14:35",
+          "value": 228.4
+        },
+        {
+          "label": "14:40",
+          "value": 228.3
+        },
+        {
+          "label": "14:45",
+          "value": 228.3
+        },
+        {
+          "label": "14:50",
+          "value": 228.5
+        },
+        {
+          "label": "14:55",
+          "value": 228.3
+        },
+        {
+          "label": "15:00",
+          "value": 228.4
         }
       ],
       "week": [
@@ -914,7 +1082,7 @@
         },
         {
           "label": "12/18",
-          "value": 229.0
+          "value": 228.4
         }
       ],
       "month": [
@@ -1004,7 +1172,7 @@
         },
         {
           "label": "12/18",
-          "value": 229.0
+          "value": 228.4
         }
       ],
       "news": [
@@ -1025,15 +1193,15 @@
       "qtyLabel": "900株",
       "cost": 163.6,
       "purchaseValue": 147240.0,
-      "price": 176.2,
+      "price": 176.1,
       "previousClose": 173.1,
-      "value": 158580.0,
-      "deltaYen": 2790.0,
-      "change": 1.7908705651312529,
-      "unrealizedYen": 11340.0,
-      "unrealizedPercent": 7.701709626064907,
-      "weekChange": -0.22650574260963952,
-      "monthChange": 3.52526445803909,
+      "value": 158490.01,
+      "deltaYen": 2700.01,
+      "change": 1.7331057790384907,
+      "unrealizedYen": 11250.01,
+      "unrealizedPercent": 7.640590527821287,
+      "weekChange": -0.2831256980290964,
+      "monthChange": 3.46651542953178,
       "intraday": [
         {
           "label": "09:05",
@@ -1220,8 +1388,64 @@
           "value": 176.3
         },
         {
-          "label": "13:49",
+          "label": "13:50",
           "value": 176.2
+        },
+        {
+          "label": "13:55",
+          "value": 176.0
+        },
+        {
+          "label": "14:00",
+          "value": 176.1
+        },
+        {
+          "label": "14:05",
+          "value": 176.1
+        },
+        {
+          "label": "14:10",
+          "value": 176.1
+        },
+        {
+          "label": "14:15",
+          "value": 176.0
+        },
+        {
+          "label": "14:20",
+          "value": 176.0
+        },
+        {
+          "label": "14:25",
+          "value": 176.0
+        },
+        {
+          "label": "14:30",
+          "value": 175.8
+        },
+        {
+          "label": "14:35",
+          "value": 176.0
+        },
+        {
+          "label": "14:40",
+          "value": 176.0
+        },
+        {
+          "label": "14:45",
+          "value": 176.1
+        },
+        {
+          "label": "14:50",
+          "value": 176.2
+        },
+        {
+          "label": "14:55",
+          "value": 176.1
+        },
+        {
+          "label": "15:00",
+          "value": 176.1
         }
       ],
       "week": [
@@ -1243,7 +1467,7 @@
         },
         {
           "label": "12/18",
-          "value": 176.2
+          "value": 176.1
         }
       ],
       "month": [
@@ -1333,7 +1557,7 @@
         },
         {
           "label": "12/18",
-          "value": 176.2
+          "value": 176.1
         }
       ],
       "news": [
@@ -1471,11 +1695,11 @@
       ],
       "news": [
         {
-          "title": "S&P500見通し（12/18〜12/25）｜AI株主導で3.2％急反発 年末株高の始まりか、対中不安の再燃か 2026年12月18日 - 外為どっとコム",
-          "description": "S&P500見通し（12/18〜12/25）｜AI株主導で3.2％急反発 年末株高の始まりか、対中不安の再燃か 2026年12月18日",
-          "source": "外為どっとコム",
+          "title": "【米国株：銘柄発掘】ナスダック100とS&P500の新規採用銘柄：アンソロピック［ANT］、早期採用制度を適用 - マネクリ",
+          "description": "【米国株：銘柄発掘】ナスダック100とS&P500の新規採用銘柄：アンソロピック［ANT］、早期採用制度を適用",
+          "source": "マネクリ",
           "date": "2026/12/18",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Wkp2WmFSbWxvVi01cmowNVkzRVo5YjQ3MDc3Q3lubURZSlM2VHZiSG5qYmlYQVJ2MlBNZ0RVTWdoLVZBb3NsSndBMTJUQUkzdl8zbS1iVGU0MWVhY2Vyb0x0OA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PQ1A2TUtZbF9pQ042dFNZRjVjNzZBVDI2R3lvRUVfNWU3dHRRaldYdHQtRGFNak9EUXl5Y2xhYzdOTmFBUWJZaHdEVHkzRFl5UzRKONIBV0FVX3lxTE4zVGJ1QlZDQUZIb21QeUlyXzJSX0RIQ1NKNm05bjBJVUV2Wjd1X1lpcy1UbmNMUzZPX3hMeUZ2RC1TeVJpX2pFZUUzVlBtaW1GZEZMbDNOZw?oc=5"
         }
       ]
     }
