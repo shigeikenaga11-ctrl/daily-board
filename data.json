@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/18 20:32",
+  "updated_at": "2026/12/18 22:12",
   "weather": {
     "text": "雪",
     "max": 2.9,
@@ -158,7 +158,7 @@
         },
         {
           "label": "11:25",
-          "value": 985.5
+          "value": 985.2
         },
         {
           "label": "11:30",
@@ -1665,7 +1665,7 @@
       "deltaYen": 7309.59,
       "change": 1.3187293569069336,
       "unrealizedYen": -38405.66,
-      "unrealizedPercent": -6.400879537900607,
+      "unrealizedPercent": -6.400879475904146,
       "weekChange": -0.7045102939426395,
       "monthChange": -3.1210087546153287,
       "intraday": [],
@@ -1781,9 +1781,7 @@
           "date": "2026/12/18",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PQ1A2TUtZbF9pQ042dFNZRjVjNzZBVDI2R3lvRUVfNWU3dHRRaldYdHQtRGFNak9EUXl5Y2xhYzdOTmFBUWJZaHdEVHkzRFl5UzRKONIBV0FVX3lxTE4zVGJ1QlZDQUZIb21QeUlyXzJSX0RIQ1NKNm05bjBJVUV2Wjd1X1lpcy1UbmNMUzZPX3hMeUZ2RC1TeVJpX2pFZUUzVlBtaW1GZEZMbDNOZw?oc=5"
         }
-      ],
-      "priceStale": true,
-      "priceAsOf": "2026/12/18 19:40"
+      ]
     }
   ],
   "foreign_cash": []
