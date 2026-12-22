@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/22 21:54",
+  "updated_at": "2026/12/22 23:29",
   "weather": {
     "text": "雪",
     "max": -0.2,
-    "min": -8.0,
+    "min": -8.9,
     "rain": 92
   },
   "summary": {
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1260805.03,
+    "total": 1264453.0899999999,
     "purchaseTotal": 1117895.98,
-    "deltaYen": 19156.9,
-    "deltaPercent": 1.542860617041319,
-    "unrealizedYen": -23399.949999999953,
-    "unrealizedPercent": -2.093213538526183,
+    "deltaYen": 12978.08,
+    "deltaPercent": 1.0370227049120222,
+    "unrealizedYen": -19751.89000000013,
+    "unrealizedPercent": -1.7668808505778983,
     "complete": true
   },
   "assets": [
@@ -1028,7 +1028,7 @@
         },
         {
           "label": "13:45",
-          "value": 249.4
+          "value": 249.5
         },
         {
           "label": "13:50",
@@ -1221,11 +1221,11 @@
       ],
       "news": [
         {
-          "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価250円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-          "description": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価250円に引下げ（米系大手証券）(アイフィス株予報)",
+          "title": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週9.5%下降。(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週9.5%下降。(アイフィス株予報)",
           "source": "Yahoo!ファイナンス",
           "date": "2026/12/22",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2FWQmJ2U3hxSkRPNldoa1A5SnFoV1A5ZmJjQWgxaEJJVlI1clZKaUZkQjdZRTZ2QXNnQjJET1U0MTRSVE1ZU0hMcWtDSjQ5bGxwUkFacGZiMThzY250LS1EalhQRlUxempiUkhRZFhNZDFZR19vRWlLNm9TRXRkVnIyaGQwb28?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHJrOXNRWHNGa21DMy0tM0dLSVlKRU9WWGhjOE9ndVdzMzZZTFU1ci13ZmgtWmdVeTFkRGRoeU1WQjlHTW9mVGNlekRENV9iU3FrQmJyZVpyYVFzV0dsZER2aVk2OEhYWGJjSDhVQmxtOVlSMERuSDBJZjZBTWdmQW1BSW5JZjg?oc=5"
         }
       ]
     },
@@ -1639,21 +1639,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 43584.0,
-      "previousClose": 42854.0,
-      "value": 586706.02,
-      "deltaYen": 9826.89,
-      "change": 1.7034582536052723,
-      "unrealizedYen": -13299.96,
-      "unrealizedPercent": -2.2166382482275964,
-      "weekChange": 4.3878137574247855,
-      "monthChange": 2.748833042576271,
+      "price": 43855.0,
+      "previousClose": 43584.0,
+      "value": 590354.08,
+      "deltaYen": 3648.07,
+      "change": 0.6217878120411191,
+      "unrealizedYen": -9651.9,
+      "unrealizedPercent": -1.608633222650989,
+      "weekChange": 6.506217213911025,
+      "monthChange": 3.6442700824805607,
       "intraday": [],
       "week": [
-        {
-          "label": "12/15",
-          "value": 41752.0
-        },
         {
           "label": "12/16",
           "value": 41176.0
@@ -1669,13 +1665,13 @@
         {
           "label": "12/21",
           "value": 43584.0
+        },
+        {
+          "label": "12/22",
+          "value": 43855.0
         }
       ],
       "month": [
-        {
-          "label": "11/24",
-          "value": 42418.0
-        },
         {
           "label": "11/25",
           "value": 42313.0
@@ -1751,6 +1747,10 @@
         {
           "label": "12/21",
           "value": 43584.0
+        },
+        {
+          "label": "12/22",
+          "value": 43855.0
         }
       ],
       "news": [
