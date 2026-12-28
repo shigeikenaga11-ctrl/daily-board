@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/28 22:29",
+  "updated_at": "2026/12/28 23:44",
   "weather": {
     "text": "雪",
     "max": -6.2,
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1285648.46,
+    "total": 1285675.38,
     "purchaseTotal": 1117895.98,
-    "deltaYen": -3840.7699999999995,
-    "deltaPercent": -0.29785204177316005,
-    "unrealizedYen": 1443.4799999999814,
-    "unrealizedPercent": 0.12912471516356838,
+    "deltaYen": -8283.07,
+    "deltaPercent": -0.6401341557760221,
+    "unrealizedYen": 1470.3999999999069,
+    "unrealizedPercent": 0.13153281041406972,
     "complete": true
   },
   "assets": [
@@ -1655,21 +1655,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 44417.0,
-      "previousClose": 44085.0,
-      "value": 597919.45,
-      "deltaYen": 4469.22,
-      "change": 0.7530906203924159,
-      "unrealizedYen": -2086.53,
-      "unrealizedPercent": -0.3477519518980479,
-      "weekChange": 1.9112518355359764,
-      "monthChange": 3.4685985836749866,
+      "price": 44419.0,
+      "previousClose": 44417.0,
+      "value": 597946.37,
+      "deltaYen": 26.92,
+      "change": 0.004502780466930645,
+      "unrealizedYen": -2059.61,
+      "unrealizedPercent": -0.3432648299380811,
+      "weekChange": 1.2860563219701193,
+      "monthChange": 2.740898367025957,
       "intraday": [],
       "week": [
-        {
-          "label": "12/21",
-          "value": 43584.0
-        },
         {
           "label": "12/22",
           "value": 43855.0
@@ -1685,13 +1681,13 @@
         {
           "label": "12/25",
           "value": 44417.0
+        },
+        {
+          "label": "12/28",
+          "value": 44419.0
         }
       ],
       "month": [
-        {
-          "label": "11/30",
-          "value": 42928.0
-        },
         {
           "label": "12/01",
           "value": 43234.0
@@ -1767,6 +1763,10 @@
         {
           "label": "12/25",
           "value": 44417.0
+        },
+        {
+          "label": "12/28",
+          "value": 44419.0
         }
       ],
       "news": [
