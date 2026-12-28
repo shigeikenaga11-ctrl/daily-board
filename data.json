@@ -1,10 +1,10 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/28 21:08",
+  "updated_at": "2026/12/28 22:29",
   "weather": {
     "text": "雪",
     "max": -6.2,
-    "min": -16.1,
+    "min": -16.9,
     "rain": 100
   },
   "summary": {
