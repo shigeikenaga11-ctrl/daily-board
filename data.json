@@ -1,9 +1,9 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/29 21:52",
+  "updated_at": "2026/12/29 22:51",
   "weather": {
     "text": "雪",
-    "max": -6.8,
+    "max": -6.6,
     "min": -20.0,
     "rain": 67
   },
@@ -17,12 +17,12 @@
   },
   "totalSummary": {
     "label": "総資産評価額",
-    "total": 1288095.35,
+    "total": 1290249.19,
     "purchaseTotal": 1117895.98,
-    "deltaYen": 2446.9,
-    "deltaPercent": 0.1903241901003342,
-    "unrealizedYen": 3890.3700000001118,
-    "unrealizedPercent": 0.3480082288157179,
+    "deltaYen": 4573.82,
+    "deltaPercent": 0.3557523233878238,
+    "unrealizedYen": 6044.209999999963,
+    "unrealizedPercent": 0.5406773177590246,
     "complete": true
   },
   "assets": [
@@ -1233,11 +1233,11 @@
       ],
       "news": [
         {
-          "title": "日産自動車、ホンダとの経営統合協議を再開したと英紙FTが報道（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
-          "description": "日産自動車、ホンダとの経営統合協議を再開したと英紙FTが報道（TBS CROSS DIG with Bloomberg）",
-          "source": "Yahoo!ニュース",
-          "date": "2026/12/24",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50bFVDbXFDblVEVGpWUWU3ZkcxRjZUcVd5TXBLeUthQmxFOURObXBRa3p3SmdzaWRoNEZFWFJUOXJtOEotd2JMeTNvTnZHZG1QZllQODFCSDVjVFBUOG92VU5ldnhFck5Fb2xCSUIzWVVkalUyNml4YmNzeFhlV3c?oc=5"
+          "title": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週5.2%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
+          "description": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週5.2%上昇。(アイフィス株予報)",
+          "source": "Yahoo!ファイナンス",
+          "date": "2026/12/29",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWZ3bGFWd1NhbTZJZkptVVNBNUNEMl9zWjNISER5WmFsZlg2Wk5NeTFLQ1FyRDF3TmU1ZHFYMFVWSmhBU2J4RW1helhLMjBMUEpPeEdDaUoxQThwZ3NjQzVKdFR5cnJPMFBPcmhLdlVSNkg4OEpEV0psZFY1QjMxb3NFZXYyY3M?oc=5"
         }
       ]
     },
@@ -1655,21 +1655,17 @@
       "qtyLabel": "134,615口",
       "cost": 44572,
       "purchaseValue": 600005.98,
-      "price": 44419.0,
-      "previousClose": 44417.0,
-      "value": 597946.37,
-      "deltaYen": 26.92,
-      "change": 0.004502780466930645,
-      "unrealizedYen": -2059.61,
-      "unrealizedPercent": -0.3432648299380811,
-      "weekChange": 1.2860563219701193,
-      "monthChange": 2.740898367025957,
+      "price": 44579.0,
+      "previousClose": 44419.0,
+      "value": 600100.21,
+      "deltaYen": 2153.84,
+      "change": 0.3602062180598331,
+      "unrealizedYen": 94.23,
+      "unrealizedPercent": 0.015704926859903205,
+      "weekChange": 2.0698340011448213,
+      "monthChange": 1.509700337007014,
       "intraday": [],
       "week": [
-        {
-          "label": "12/22",
-          "value": 43855.0
-        },
         {
           "label": "12/23",
           "value": 43675.0
@@ -1685,13 +1681,13 @@
         {
           "label": "12/28",
           "value": 44419.0
+        },
+        {
+          "label": "12/29",
+          "value": 44579.0
         }
       ],
       "month": [
-        {
-          "label": "12/01",
-          "value": 43234.0
-        },
         {
           "label": "12/02",
           "value": 43916.0
@@ -1767,6 +1763,10 @@
         {
           "label": "12/28",
           "value": 44419.0
+        },
+        {
+          "label": "12/29",
+          "value": 44579.0
         }
       ],
       "news": [
