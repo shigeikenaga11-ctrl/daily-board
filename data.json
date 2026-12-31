@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2026/12/30 23:38",
+  "updated_at": "2026/12/31 15:01",
   "weather": {
     "text": "雪",
-    "max": -5.8,
-    "min": -13.8,
-    "rain": 61
+    "max": 1.4,
+    "min": -13.2,
+    "rain": 100
   },
   "summary": {
     "label": "日本株評価額",
@@ -531,7 +531,7 @@
         },
         {
           "label": "10:40",
-          "value": 599.0
+          "value": 598.9
         },
         {
           "label": "10:45",
@@ -1654,11 +1654,11 @@
       ],
       "news": [
         {
-          "title": "連結業績概況と業績予想/セグメント別の状況 | IR資料室 | 株主通信『NTTis』 | 株主・投資家情報 - group.ntt",
-          "description": "連結業績概況と業績予想/セグメント別の状況 | IR資料室 | 株主通信『NTTis』 | 株主・投資家情報",
-          "source": "group.ntt",
-          "date": "2026/12/25",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45cENKWjNvaU9ObkVZU0FtR0RMalp0NGY5MWtYSFYweW52ejF5dFc4VUdRZFJDT2pGbklRNVgzYWhkOXhlejlKOVM2RnU1ejdma0VrWU45dWluLWhJbml3Ug?oc=5"
+          "title": "NTTデータグループ、2026年度上期連結決算は増収減益も、DC譲渡益の反動除く実質ベースでは営業増益を維持 - クラウド Watch",
+          "description": "NTTデータグループ、2026年度上期連結決算は増収減益も、DC譲渡益の反動除く実質ベースでは営業増益を維持",
+          "source": "クラウド Watch",
+          "date": "2026/11/05",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TN3NoTEx5MjZJdS1kckdTbVJEWHByRHV3anBod0R2ZnBwRk0tMFYxTTc5SGxMYnVKNlhwUW02TUtxc3VidUJQZmRUczdYemhtNUFXRlpudTNtMnR4ajF3eldGWjlkcmM?oc=5"
         }
       ]
     },
@@ -1790,7 +1790,7 @@
           "title": "2027年の米国株見通し S&P500は年末8,300予想を維持 株高基調だが分散投資は引き続き重要 野村證券ストラテジストが解説 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
           "description": "2027年の米国株見通し S&P500は年末8,300予想を維持 株高基調だが分散投資は引き続き重要 ストラテジストが解説 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
           "source": "野村證券",
-          "date": "2026/12/30",
+          "date": "2026/12/31",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAweUd5ckMxRDJvV1lnUDltN1JiUV9CaHBSZEZNNUhkRXJCZklKLVVKY2Z6V1FnaUFqTU8yLWlaU0lKNnhMaGJWRGVpdFByOVdBMEJUVDFFUjh1QWE1M21v?oc=5"
         }
       ]
