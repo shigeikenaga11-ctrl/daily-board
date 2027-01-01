@@ -1,6 +1,6 @@
 {
   "poolCash": 166309,
-  "updated_at": "2027/01/01 16:52",
+  "updated_at": "2027/01/01 18:00",
   "weather": {
     "text": "雪",
     "max": 0.8,
@@ -425,7 +425,15 @@
           "value": 1088.0
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引 - Car Watch",
+          "description": "マツダ、2027年3月期上期決算は過去最高の売上高2兆6881億円、営業利益も黒字化して591億円 新型「CX-5」が販売を牽引",
+          "source": "Car Watch",
+          "date": "2026/11/09",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTkpVeFdpVG5sY3g1el9GLWcyelNHdWd1S3BEWDZFUFZUdVN5NVUxd01aaGk0NTVXT0p4ZmZoUmN5cDJPSVJ0cUdoMFRldEdLLXFvVGZpMzFwbFdaSnZPVXF4OWs?oc=5"
+        }
+      ]
     },
     {
       "name": "東京海上HD",
@@ -523,7 +531,7 @@
         },
         {
           "label": "10:40",
-          "value": 599.0
+          "value": 598.9
         },
         {
           "label": "10:45",
@@ -826,7 +834,15 @@
           "value": 597.2
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "東京海上ホールディングス[8766]：2026年３月期 決算短信〔日本基準〕（連結） 2026年5月20日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "description": "東京海上ホールディングス[8766]：2026年３月期 決算短信〔日本基準〕（連結） 2026年5月20日(適時開示) ：日経会社情報DIGITAL",
+          "source": "日本経済新聞",
+          "date": "2026/05/20",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CUk1MZnU2VWVLMS1nMG5vcGk2bXJYN2dhenFsQ1ZKMFRHbnlwT01IVThiNXBWMXdkRVYza3RIT1F3ZzZ1Mm8tQWFFYzFXWEUyU0Z0dGdGSk96OTZVb1pFWDk5d1ZIVEtYLXc?oc=5"
+        }
+      ]
     },
     {
       "name": "日産自動車",
@@ -1227,7 +1243,15 @@
           "value": 271.3
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に - Car Watch",
+          "description": "日産、2026年度上期決算 販売台数は減少ながら売上高8.8％増の6兆720億円、営業利益も黒字化して800億円に",
+          "source": "Car Watch",
+          "date": "2026/11/11",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXRVbjRrTlctVEF0eE1iX2tXN05KeWNoMXpwSHpRNVZJZFNwZzY2SU13dENsM2VjQmI4VmtaWElsTlhva3c0X2x3RldOclFaRzFMYlFGVm5SeDUwRjZjbzdKeGo?oc=5"
+        }
+      ]
     },
     {
       "name": "NTT",
@@ -1628,7 +1652,15 @@
           "value": 187.5
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "NTTデータグループ、2026年度上期連結決算は増収減益も、DC譲渡益の反動除く実質ベースでは営業増益を維持 - クラウド Watch",
+          "description": "NTTデータグループ、2026年度上期連結決算は増収減益も、DC譲渡益の反動除く実質ベースでは営業増益を維持",
+          "source": "クラウド Watch",
+          "date": "2026/11/05",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TN3NoTEx5MjZJdS1kckdTbVJEWHByRHV3anBod0R2ZnBwRk0tMFYxTTc5SGxMYnVKNlhwUW02TUtxc3VidUJQZmRUczdYemhtNUFXRlpudTNtMnR4ajF3eldGWjlkcmM?oc=5"
+        }
+      ]
     },
     {
       "name": "eMAXIS Slim 米国株式（S&P500）",
@@ -1753,7 +1785,15 @@
           "value": 44443.0
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "2027年の米国株見通し S&P500は年末8,300予想を維持 株高基調だが分散投資は引き続き重要 野村證券ストラテジストが解説 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
+          "description": "2027年の米国株見通し S&P500は年末8,300予想を維持 株高基調だが分散投資は引き続き重要 ストラテジストが解説 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
+          "source": "野村證券",
+          "date": "2026/12/30",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAweUd5ckMxRDJvV1lnUDltN1JiUV9CaHBSZEZNNUhkRXJCZklKLVVKY2Z6V1FnaUFqTU8yLWlaU0lKNnhMaGJWRGVpdFByOVdBMEJUVDFFUjh1QWE1M21v?oc=5"
+        }
+      ]
     }
   ],
   "foreign_cash": []
