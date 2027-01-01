@@ -1,11 +1,11 @@
 {
   "poolCash": 166309,
-  "updated_at": "2027/01/01 22:53",
+  "updated_at": "2027/01/02 00:15",
   "weather": {
     "text": "雪",
-    "max": 0.8,
-    "min": -8.1,
-    "rain": 100
+    "max": -4.2,
+    "min": -8.4,
+    "rain": 84
   },
   "summary": {
     "label": "日本株評価額",
